@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-28T11:03:45Z",
+  "generated": "2026-11-28T22:47:40Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 477,
+  "count": 478,
   "items": [
     {
       "id": "2026-11-28-cftc-event-contract-data-reporting-effective-january-2027",
@@ -455,6 +455,29 @@
         "compliance-deadline",
         "payments",
         "fintech"
+      ]
+    },
+    {
+      "id": "2026-11-28-utah-ag-motion-dismiss-kalshi-criminal-case",
+      "date": "2026-11-24",
+      "published": "2026-11-24T00:00:00Z",
+      "title": "Utah Attorney General says it filed a motion to dismiss its criminal case against Kalshi without prejudice and can refile if Kalshi resumes offering prediction markets",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-11-28-utah-ag-motion-dismiss-kalshi-criminal-case",
+      "issuing_body": "Utah Attorney General",
+      "source_url": "https://attorneygeneral.utah.gov/utah-dismiss-kalshi-criminal-case/",
+      "source_label": "Utah Attorney General press release, November 24, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, sports-wagering operators, state-licensed gaming operators",
+      "tags": [
+        "kalshi",
+        "prediction-markets",
+        "event-contracts",
+        "utah",
+        "state-enforcement",
+        "criminal-charges",
+        "dismissal-without-prejudice",
+        "gaming"
       ]
     },
     {

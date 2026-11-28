@@ -5,7 +5,7 @@
     <link>https://tg3online.github.io/regrisk-radar/</link>
     <description>Daily facts-only regulatory radar — crypto, gaming, payments &amp; fintech. Verified against primary sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 11:03:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:47:40 +0000</lastBuildDate>
     <atom:link href="https://tg3online.github.io/regrisk-radar/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>CFTC event contract data reporting rule set for Federal Register publication, effective January 29, 2027</title>
@@ -338,6 +338,22 @@ RegRisk Radar is regulatory-risk intelligence provided for general informational
 Primary source: FinCEN Order FIN-2026-R002 (PDF, retrieved) — https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf
 
 Relevant to: BSA filers using Secure Data Transfer Mode, AML compliance teams at payments, fintech and digital-asset firms, and reporting companies with beneficial ownership obligations
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>Utah Attorney General says it filed a motion to dismiss its criminal case against Kalshi without prejudice and can refile if Kalshi resumes offering prediction markets</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-11-28-utah-ag-motion-dismiss-kalshi-criminal-case</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-11-28-utah-ag-motion-dismiss-kalshi-criminal-case</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Utah Attorney General</category>
+      <description>The Utah Attorney General&#x27;s office published a release dated November 24, 2026 stating that the office filed a motion on Monday in the Third District Court to dismiss the case against Kalshi without prejudice, and that this means the office can refile the charges if Kalshi resumes offering its prediction markets. The release states that the office filed 14 criminal charges against Kalshi on October 28, 2026 in the Third District Court, that Kalshi said it would geofence Utah, which blocks access to its site in the state, and that the company also committed to monitor for Utah-based IP addresses trying to reach its site. The release quotes Attorney General Derek Brown saying that Kalshi has pulled out of Utah, and if it returns, so will the charges. The release does not state that the court has ruled on the motion.
+
+Primary source: Utah Attorney General press release, November 24, 2026 — https://attorneygeneral.utah.gov/utah-dismiss-kalshi-criminal-case/
+
+Relevant to: prediction-market platforms, event-contract exchanges, sports-wagering operators, state-licensed gaming operators
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 
