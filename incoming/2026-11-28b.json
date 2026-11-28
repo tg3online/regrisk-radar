@@ -1,0 +1,28 @@
+{
+  "_note": "RegRisk Radar drop file, 2026-11-28 EVENING run. One entry. The 'b' suffix is required because incoming/2026-11-28.json from the morning run has already merged.",
+  "entries": [
+    {
+      "id": "2026-11-28-utah-ag-motion-dismiss-kalshi-criminal-case",
+      "date": "2026-11-24",
+      "published": "2026-11-24T00:00:00Z",
+      "issuing_body": "Utah Attorney General",
+      "title": "Utah Attorney General says it filed a motion to dismiss its criminal case against Kalshi without prejudice and can refile if Kalshi resumes offering prediction markets",
+      "facts": "The Utah Attorney General's office published a release dated November 24, 2026 stating that the office filed a motion on Monday in the Third District Court to dismiss the case against Kalshi without prejudice, and that this means the office can refile the charges if Kalshi resumes offering its prediction markets. The release states that the office filed 14 criminal charges against Kalshi on October 28, 2026 in the Third District Court, that Kalshi said it would geofence Utah, which blocks access to its site in the state, and that the company also committed to monitor for Utah-based IP addresses trying to reach its site. The release quotes Attorney General Derek Brown saying that Kalshi has pulled out of Utah, and if it returns, so will the charges. The release does not state that the court has ruled on the motion.",
+      "source_url": "https://attorneygeneral.utah.gov/utah-dismiss-kalshi-criminal-case/",
+      "source_label": "Utah Attorney General press release, November 24, 2026",
+      "tags": [
+        "kalshi",
+        "prediction-markets",
+        "event-contracts",
+        "utah",
+        "state-enforcement",
+        "criminal-charges",
+        "dismissal-without-prejudice",
+        "gaming"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, sports-wagering operators, state-licensed gaming operators"
+    }
+  ]
+}
