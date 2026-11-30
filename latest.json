@@ -1,8 +1,111 @@
 {
-  "generated": "2026-11-28T22:47:40Z",
+  "generated": "2026-11-30T11:28:38Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 478,
+  "count": 483,
   "items": [
+    {
+      "id": "2026-11-30-sec-corpfin-no-action-molecule-labsco-project-tokens",
+      "date": "2026-11-30",
+      "published": "2026-11-30T11:09:25Z",
+      "title": "SEC staff issues a no-action response stating it will not recommend enforcement if Project Tokens are offered and sold without Securities Act registration",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-11-30-sec-corpfin-no-action-molecule-labsco-project-tokens",
+      "issuing_body": "SEC Division of Corporation Finance",
+      "source_url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/molecule-ag-112426",
+      "source_label": "SEC Division of Corporation Finance no-action response, November 24, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "token issuers, crypto project developers, digital asset platforms, securities counsel",
+      "tags": [
+        "crypto",
+        "sec",
+        "no-action-letter",
+        "token-sales",
+        "securities-registration"
+      ]
+    },
+    {
+      "id": "2026-11-30-ndcal-robinhood-arbitration-order-primary-retrieved",
+      "date": "2026-11-30",
+      "published": "2026-11-30T11:09:25Z",
+      "title": "Court order denying Robinhood's motion to compel arbitration of sports event contract claims is retrieved, establishing the case number and a filing date of November 25, 2026",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-11-30-ndcal-robinhood-arbitration-order-primary-retrieved",
+      "issuing_body": "US District Court for the Northern District of California",
+      "source_url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_26-cv-03415/pdf/USCOURTS-cand-3_26-cv-03415-3.pdf",
+      "source_label": "Order, N.D. Cal. No. 26-cv-03415-EMC, filed November 25, 2026, via GPO govinfo United States Courts opinions",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, sports event contract operators, retail brokerages, consumer terms counsel",
+      "tags": [
+        "gaming",
+        "prediction-markets",
+        "event-contracts",
+        "arbitration",
+        "robinhood",
+        "litigation"
+      ]
+    },
+    {
+      "id": "2026-11-30-sdny-chowdhury-v-gemini-winklevoss-class-action",
+      "date": "2026-11-30",
+      "published": "2026-11-30T11:09:25Z",
+      "title": "Class action complaint filed in the Southern District of New York against three Gemini entities, Winklevoss Capital Fund and the two Winklevoss founders alleges an unlicensed sports gambling platform",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-11-30-sdny-chowdhury-v-gemini-winklevoss-class-action",
+      "issuing_body": "US District Court for the Southern District of New York",
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.678207/gov.uscourts.nysd.678207.1.0.pdf",
+      "source_label": "Class action complaint, S.D.N.Y. No. 1:26-cv-10404, filed November 25, 2026, via CourtListener RECAP",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "crypto exchanges, prediction-market platforms, sports event contract operators, litigation counsel",
+      "tags": [
+        "crypto",
+        "gaming",
+        "prediction-markets",
+        "litigation",
+        "class-action",
+        "new-york"
+      ]
+    },
+    {
+      "id": "2026-11-30-senate-banking-minority-letters-sec-crypto-tokenized-securities",
+      "date": "2026-11-30",
+      "published": "2026-11-30T11:09:25Z",
+      "title": "Senate Banking Committee minority publishes two letters asking the SEC to rescind its proposed crypto asset rule and withdraw a September 2026 tokenized securities exemption order",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-11-30-senate-banking-minority-letters-sec-crypto-tokenized-securities",
+      "issuing_body": "US Senate Committee on Banking, Housing, and Urban Affairs (minority)",
+      "source_url": "https://www.banking.senate.gov/newsroom/minority/warren-van-hollen-and-colleagues-call-on-sec-to-rescind-efforts-to-create-special-treatment-for-crypto-assets-and-tokenized-securities",
+      "source_label": "US Senate Committee on Banking, Housing, and Urban Affairs minority newsroom release, November 25, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "crypto exchanges, tokenized securities venues, broker-dealers, liquidity providers",
+      "tags": [
+        "crypto",
+        "congress",
+        "sec",
+        "tokenized-securities",
+        "rulemaking"
+      ]
+    },
+    {
+      "id": "2026-11-30-ca2-blumenthal-amicus-kalshi-coinbase-connecticut",
+      "date": "2026-11-30",
+      "published": "2026-11-30T11:09:25Z",
+      "title": "A United States Senator files an amicus brief in the Second Circuit supporting Connecticut officials in the KalshiEX and Coinbase Financial Markets appeals",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-11-30-ca2-blumenthal-amicus-kalshi-coinbase-connecticut",
+      "issuing_body": "US Court of Appeals for the Second Circuit",
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.ca2.f7823f2e-941d-43d0-9c68-2547d9b1b7ed/gov.uscourts.ca2.f7823f2e-941d-43d0-9c68-2547d9b1b7ed.76.0.pdf",
+      "source_label": "Amicus brief, US Court of Appeals for the Second Circuit, Nos. 26-2239 and 26-2297, docketed November 27, 2026, via CourtListener RECAP",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event contract operators, crypto brokerages, state licensing counsel",
+      "tags": [
+        "gaming",
+        "prediction-markets",
+        "event-contracts",
+        "appellate",
+        "connecticut",
+        "preemption"
+      ]
+    },
     {
       "id": "2026-11-28-cftc-event-contract-data-reporting-effective-january-2027",
       "date": "2026-11-28",
