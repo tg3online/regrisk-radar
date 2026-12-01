@@ -1,8 +1,70 @@
 {
-  "generated": "2026-11-30T11:28:38Z",
+  "generated": "2026-12-01T11:10:21Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 483,
+  "count": 486,
   "items": [
+    {
+      "id": "2026-12-01-fdic-rfi-information-technology-examinations",
+      "date": "2026-12-01",
+      "published": "2026-12-01T11:03:57Z",
+      "title": "FDIC asks for public comment on how its information technology examinations treat technology and emerging-technology risk, with comments due January 15, 2027",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-01-fdic-rfi-information-technology-examinations",
+      "issuing_body": "Federal Deposit Insurance Corporation",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams",
+      "source_label": "Federal Register, FDIC Request for Information, 91 FR 77464, December 1, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "banks and their technology and fintech service providers, payment companies, digital-asset service providers, compliance and examination counsel",
+      "tags": [
+        "fintech",
+        "fdic",
+        "examinations",
+        "request-for-information",
+        "emerging-technology",
+        "federal-register"
+      ]
+    },
+    {
+      "id": "2026-12-01-senate-agriculture-business-meeting-cftc-nominations",
+      "date": "2026-12-01",
+      "published": "2026-11-30T20:00:00Z",
+      "title": "Senate Agriculture Committee notices a November 30 business meeting with two CFTC commissioner nominations on its agenda",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-01-senate-agriculture-business-meeting-cftc-nominations",
+      "issuing_body": "US Senate Committee on Agriculture, Nutrition, and Forestry",
+      "source_url": "https://www.agriculture.senate.gov/hearings/business-meeting-11-30-2026",
+      "source_label": "US Senate Committee on Agriculture, Nutrition, and Forestry, business meeting notice, November 30, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "crypto derivatives venues, event-contract exchanges, futures commission merchants, designated contract markets",
+      "tags": [
+        "cftc",
+        "congress",
+        "senate",
+        "nominations",
+        "crypto-derivatives",
+        "prediction-markets"
+      ]
+    },
+    {
+      "id": "2026-12-01-crow-levin-protect-our-democracy-act-prediction-markets",
+      "date": "2026-12-01",
+      "published": "2026-11-30T16:00:00Z",
+      "title": "House members announce the PROTECT Our Democracy Act, which they say would bar the President, Vice President, Cabinet members, Members of Congress and Supreme Court Justices from trading on prediction markets",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-01-crow-levin-protect-our-democracy-act-prediction-markets",
+      "issuing_body": "Office of Representative Jason Crow, US House of Representatives",
+      "source_url": "https://crow.house.gov/media/press-releases/crow-to-introduce-legislation-to-ban-trading-on-prediction-markets-by-elected-leaders-senior-federal-officials",
+      "source_label": "Office of Rep. Jason Crow, press release, November 30, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, brokerages offering event contracts, government-ethics and compliance counsel",
+      "tags": [
+        "gaming",
+        "congress",
+        "prediction-markets",
+        "event-contracts",
+        "legislation"
+      ]
+    },
     {
       "id": "2026-11-30-sec-corpfin-no-action-molecule-labsco-project-tokens",
       "date": "2026-11-30",
