@@ -5,8 +5,40 @@
     <link>https://tg3online.github.io/regrisk-radar/</link>
     <description>Daily facts-only regulatory radar — crypto, gaming, payments &amp; fintech. Verified against primary sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:10:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:58:39 +0000</lastBuildDate>
     <atom:link href="https://tg3online.github.io/regrisk-radar/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>FDIC Chairman&#x27;s written statement says GENIUS Act section 11(g) leaves unanswered how a failed uninsured stablecoin-issuing national bank would be resolved and funded, and encourages Congress to consider technical amendments</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-01-fdic-hill-genius-act-section-11g-stablecoin-resolution</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-01-fdic-hill-genius-act-section-11g-stablecoin-resolution</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+      <category>Federal Deposit Insurance Corporation</category>
+      <description>The written statement of Travis Hill, Chairman of the Federal Deposit Insurance Corporation, submitted for the House Committee on Financial Services hearing &quot;Oversight of Prudential Regulators&quot; on December 1, 2026, states that the FDIC &quot;has also been considering potential steps to implement Section 11(g) of the GENIUS Act,&quot; citing 12 U.S.C. 5911. The statement says that &quot;Section 11(g) suggests that a payment stablecoin issuer that is an uninsured national bank will be resolved by the FDIC,&quot; that the GENIUS Act &quot;leaves many questions unanswered with respect to how such a resolution would be carried out&quot; and &quot;how its costs would be funded,&quot; and that the FDIC &quot;is considering a rulemaking that would provide transparency to market participants&quot; with respect to how it would carry out such a resolution. On funding, the statement reads: &quot;Importantly, in my view, it is critical that the DIF is not available to fund such a resolution,&quot; adding that the DIF &quot;is paid for by insured depository institutions and not by uninsured depository institutions.&quot; The statement says the Chairman &quot;would strongly encourage Congress to review this provision of the GENIUS Act and consider technical amendments&quot; in order &quot;to clarify Congress&#x27;s intent and reduce the risk of potential legal challenges due to statutory ambiguities,&quot; and that &quot;The FDIC would welcome the opportunity to engage with Congress on options for amending this provision.&quot; The statement separately records that the FDIC has issued four complementary notices of proposed rulemaking implementing the GENIUS Act and a notice on reporting forms, and that it expects to issue a final rule addressing prudential standards and application requirements prior to the statutory effective date of the GENIUS Act in January 2027. It states that under the proposal deposits held as reserves backing payment stablecoins are not insured by the FDIC on a pass-through basis, and that tokenized deposits meeting the statutory definition of deposit are treated no differently from other deposits.
+
+Primary source: House Committee on Financial Services - written statement of FDIC Chairman Travis Hill, December 1, 2026 (PDF) — https://financialservices.house.gov/UploadedFiles/HHRG-119-BA00-Wstate-HillT-20261201.pdf
+
+Relevant to: payment stablecoin issuers, banks and bank subsidiaries issuing stablecoins, custodians, payment processors, bank counsel
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>OCC Comptroller&#x27;s written statement reports a final GENIUS Act rule and asks Congress to affirm Bank Service Company Act authority to supervise and bring enforcement actions against core processors and other third-party service providers</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-01-occ-gould-bank-service-company-act-core-processors</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-01-occ-gould-bank-service-company-act-core-processors</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+      <category>Office of the Comptroller of the Currency</category>
+      <description>The written statement of Jonathan V. Gould, Comptroller of the Currency, submitted for the House Committee on Financial Services hearing &quot;Oversight of Prudential Regulators&quot; on December 1, 2026, states that &quot;The OCC recently issued its final rule implementing the GENIUS Act&quot; and that the rule &quot;provides the first clear, practical framework for payment stablecoin innovation throughout the United States&quot; with &quot;strong standards for reserve backing, redemption, and risk management.&quot; The statement makes three requests of Congress. First, that &quot;Congress should explicitly affirm the federal banking agencies&#x27; existing authority under the Bank Service Company Act&quot; to &quot;supervise and, where appropriate, take enforcement actions against core processors and other third-party service providers.&quot; Second, that &quot;Congress should clarify the OCC&#x27;s authority to pursue enforcement actions,&quot; &quot;including actions seeking civil money penalties, in federal district court.&quot; Third, that &quot;Congress should pass the FIRM Act&quot; and &quot;permanently eliminate reputation risk as a basis for financial regulation and supervision.&quot; The statement also reports that the OCC &quot;reviewed the policies and practices of the nine largest banks we supervise&quot; and that &quot;The OCC&#x27;s report found that all nine had reputation risk policies that disadvantaged customers or lawful businesses.&quot; The statement does not address resolution or insolvency of a stablecoin issuer, and gives no issuance date for the GENIUS Act final rule.
+
+Primary source: House Committee on Financial Services - written statement of Comptroller of the Currency Jonathan V. Gould, December 1, 2026 (PDF) — https://financialservices.house.gov/UploadedFiles/HHRG-119-BA00-Wstate-GouldJ-20261201.pdf
+
+Relevant to: core processors, bank technology service providers, payment stablecoin issuers, fintechs banking through national banks
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
     <item>
       <title>FDIC asks for public comment on how its information technology examinations treat technology and emerging-technology risk, with comments due January 15, 2027</title>
       <link>https://tg3online.github.io/regrisk-radar/#2026-12-01-fdic-rfi-information-technology-examinations</link>

@@ -1,8 +1,53 @@
 {
-  "generated": "2026-12-01T11:10:21Z",
+  "generated": "2026-12-01T22:58:40Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 486,
+  "count": 488,
   "items": [
+    {
+      "id": "2026-12-01-fdic-hill-genius-act-section-11g-stablecoin-resolution",
+      "date": "2026-12-01",
+      "published": "2026-12-01T15:00:00Z",
+      "title": "FDIC Chairman's written statement says GENIUS Act section 11(g) leaves unanswered how a failed uninsured stablecoin-issuing national bank would be resolved and funded, and encourages Congress to consider technical amendments",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-01-fdic-hill-genius-act-section-11g-stablecoin-resolution",
+      "issuing_body": "Federal Deposit Insurance Corporation",
+      "source_url": "https://financialservices.house.gov/UploadedFiles/HHRG-119-BA00-Wstate-HillT-20261201.pdf",
+      "source_label": "House Committee on Financial Services - written statement of FDIC Chairman Travis Hill, December 1, 2026 (PDF)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment stablecoin issuers, banks and bank subsidiaries issuing stablecoins, custodians, payment processors, bank counsel",
+      "tags": [
+        "crypto",
+        "payments",
+        "stablecoins",
+        "genius-act",
+        "fdic",
+        "resolution",
+        "congress"
+      ]
+    },
+    {
+      "id": "2026-12-01-occ-gould-bank-service-company-act-core-processors",
+      "date": "2026-12-01",
+      "published": "2026-12-01T15:00:00Z",
+      "title": "OCC Comptroller's written statement reports a final GENIUS Act rule and asks Congress to affirm Bank Service Company Act authority to supervise and bring enforcement actions against core processors and other third-party service providers",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-01-occ-gould-bank-service-company-act-core-processors",
+      "issuing_body": "Office of the Comptroller of the Currency",
+      "source_url": "https://financialservices.house.gov/UploadedFiles/HHRG-119-BA00-Wstate-GouldJ-20261201.pdf",
+      "source_label": "House Committee on Financial Services - written statement of Comptroller of the Currency Jonathan V. Gould, December 1, 2026 (PDF)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "core processors, bank technology service providers, payment stablecoin issuers, fintechs banking through national banks",
+      "tags": [
+        "payments",
+        "fintech",
+        "crypto",
+        "occ",
+        "genius-act",
+        "stablecoins",
+        "third-party-risk",
+        "congress"
+      ]
+    },
     {
       "id": "2026-12-01-fdic-rfi-information-technology-examinations",
       "date": "2026-12-01",
