@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T11:15:20Z",
+  "generated": "2026-12-02T22:57:30Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 493,
+  "count": 497,
   "items": [
     {
       "id": "2026-12-02-occ-fdta-redesignation-part-15-payment-stablecoins",
@@ -23,6 +23,48 @@
         "final-rule",
         "fdta",
         "codification"
+      ]
+    },
+    {
+      "id": "2026-12-02-sec-uyeda-fia-asia-tokenization-remarks",
+      "date": "2026-12-02",
+      "published": "2026-12-02T00:00:00Z",
+      "title": "SEC Commissioner's December 2 remarks address tokenization and the Innovation Exemption, expanded US equity trading hours from December 6, and Treasury clearing compliance dates",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-02-sec-uyeda-fia-asia-tokenization-remarks",
+      "issuing_body": "SEC (Commissioner Mark T. Uyeda, personal remarks)",
+      "source_url": "https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-2026-fia-asia-derivatives-conference-120226",
+      "source_label": "SEC speech page, Commissioner Mark T. Uyeda, December 2, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "tokenized securities platforms, exchanges, broker-dealers, transfer agents and custodians",
+      "tags": [
+        "crypto",
+        "tokenization",
+        "digital-assets",
+        "market-structure",
+        "sec",
+        "speech"
+      ]
+    },
+    {
+      "id": "2026-12-02-hfsc-future-of-financial-services-hearing",
+      "date": "2026-12-02",
+      "published": "2026-12-02T00:00:00Z",
+      "title": "House Financial Services full committee held a December 2 hearing on the future of financial services, examining novel products, technology upgrades and evolving market structures",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-02-hfsc-future-of-financial-services-hearing",
+      "issuing_body": "US House Committee on Financial Services",
+      "source_url": "https://financialservices.house.gov/calendar/EventSingle.aspx?EventID=411250",
+      "source_label": "US House Committee on Financial Services hearing notice and majority staff memorandum, December 2, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment processors, banking-as-a-service providers, fintech platforms and asset-management platforms",
+      "tags": [
+        "congress",
+        "hearing",
+        "fintech",
+        "payments",
+        "market-structure",
+        "financial-services"
       ]
     },
     {
@@ -175,6 +217,49 @@
         "michigan",
         "state-regulator",
         "grants"
+      ]
+    },
+    {
+      "id": "2026-12-02-hfsc-prudential-regulators-tokenized-deposits",
+      "date": "2026-12-01",
+      "published": "2026-12-01T00:00:00Z",
+      "title": "House Financial Services release on its December 1 prudential-regulator hearing records a tokenized-deposits exchange with the Federal Reserve's Vice Chair for Supervision",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-02-hfsc-prudential-regulators-tokenized-deposits",
+      "issuing_body": "US House Committee on Financial Services",
+      "source_url": "https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=411266",
+      "source_label": "US House Committee on Financial Services press release, December 1, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "banks exploring tokenized deposits, stablecoin issuers, custodians and digital-asset service providers",
+      "tags": [
+        "tokenized-deposits",
+        "tokenization",
+        "digital-assets",
+        "congress",
+        "prudential-regulators",
+        "banking"
+      ]
+    },
+    {
+      "id": "2026-12-02-state-ags-nara-comment-beneficial-ownership-records",
+      "date": "2026-11-30",
+      "published": "2026-11-30T22:27:50Z",
+      "title": "19 attorneys general file comment letter opposing a National Archives schedule that would permit FinCEN to destroy about 15 million beneficial ownership records",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-02-state-ags-nara-comment-beneficial-ownership-records",
+      "issuing_body": "California Office of the Attorney General",
+      "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-trump-administration%E2%80%99s-proposed-destruction",
+      "source_label": "California Office of the Attorney General press release, November 30, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "money services businesses, crypto exchanges, payment processors, fintech lenders and any Corporate Transparency Act reporting company",
+      "tags": [
+        "aml",
+        "bank-secrecy-act",
+        "beneficial-ownership",
+        "corporate-transparency-act",
+        "fincen",
+        "state-ag",
+        "recordkeeping"
       ]
     },
     {
