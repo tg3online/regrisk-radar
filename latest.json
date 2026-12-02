@@ -1,8 +1,52 @@
 {
-  "generated": "2026-12-01T22:58:40Z",
+  "generated": "2026-12-02T11:15:20Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 488,
+  "count": 493,
   "items": [
+    {
+      "id": "2026-12-02-occ-fdta-redesignation-part-15-payment-stablecoins",
+      "date": "2026-12-02",
+      "published": "2026-12-02T00:00:00Z",
+      "title": "OCC final rule redesignates its Financial Data Transparency Act regulations from 12 CFR part 15 to part 49 to clear part 15 for retitling as Payment Stablecoins, effective January 4, 2027",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-02-occ-fdta-redesignation-part-15-payment-stablecoins",
+      "issuing_body": "Office of the Comptroller of the Currency",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24423.pdf",
+      "source_label": "Federal Register, 91 FR 77501, December 2, 2026 (govinfo PDF)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment stablecoin issuers, national banks and federal savings associations, crypto custody and issuance counsel, compliance teams tracking CFR citations",
+      "tags": [
+        "crypto",
+        "stablecoins",
+        "payment-stablecoins",
+        "occ",
+        "final-rule",
+        "fdta",
+        "codification"
+      ]
+    },
+    {
+      "id": "2026-12-02-frb-regulation-j-fednow-intermediary-banks-final-rule",
+      "date": "2026-12-02",
+      "published": "2026-12-01T21:00:00Z",
+      "title": "Federal Reserve Board issues a Regulation J final rule permitting a FedNow payment order to designate an intermediary bank other than a Reserve Bank, effective 30 days after Federal Register publication",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-02-frb-regulation-j-fednow-intermediary-banks-final-rule",
+      "issuing_body": "Board of Governors of the Federal Reserve System",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/files/other20261201a1.pdf",
+      "source_label": "Federal Reserve Board, Regulation J final rule, December 1, 2026 (official attachment PDF)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "banks and credit unions using FedNow, payment processors, instant-payment service providers, correspondent and intermediary banks, payments counsel",
+      "tags": [
+        "payments",
+        "fednow",
+        "regulation-j",
+        "final-rule",
+        "instant-payments",
+        "cross-border",
+        "federal-reserve"
+      ]
+    },
     {
       "id": "2026-12-01-fdic-hill-genius-act-section-11g-stablecoin-resolution",
       "date": "2026-12-01",
@@ -67,6 +111,70 @@
         "request-for-information",
         "emerging-technology",
         "federal-register"
+      ]
+    },
+    {
+      "id": "2026-12-02-ohio-ag-crypto-kiosk-ban-hb-648",
+      "date": "2026-12-02",
+      "published": "2026-12-01T00:00:00Z",
+      "title": "Ohio Attorney General calls for an outright ban on cryptocurrency kiosks, going beyond pending House Bill 648, which would require kiosk operators to register as money transmitters",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-02-ohio-ag-crypto-kiosk-ban-hb-648",
+      "issuing_body": "Ohio Attorney General",
+      "source_url": "https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/AG-Wilson-Calls-on-General-Assembly-to-Ban-Crypto",
+      "source_label": "Ohio Attorney General news release, December 1, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "crypto kiosk and ATM operators, money transmitters, state licensing counsel, retail hosts of crypto kiosks",
+      "tags": [
+        "crypto",
+        "crypto-kiosks",
+        "money-transmission",
+        "state-ag",
+        "ohio",
+        "legislation",
+        "consumer-protection"
+      ]
+    },
+    {
+      "id": "2026-12-02-cftc-24-7-trading-roundtable-december-15",
+      "date": "2026-12-02",
+      "published": "2026-12-01T00:00:00Z",
+      "title": "CFTC sets a December 15, 2026 public roundtable on 24/7 derivatives trading, with tokenization among the listed discussion topics, and publishes the participant roster",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-02-cftc-24-7-trading-roundtable-december-15",
+      "issuing_body": "Commodity Futures Trading Commission",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9332-26",
+      "source_label": "CFTC Release 9332-26, December 1, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "derivatives exchanges and clearing houses, event-contract and prediction-market platforms, crypto trading venues, futures commission merchants",
+      "tags": [
+        "crypto",
+        "prediction-markets",
+        "tokenization",
+        "cftc",
+        "market-structure",
+        "derivatives",
+        "clearing"
+      ]
+    },
+    {
+      "id": "2026-12-02-mgcb-gambling-awareness-program-grants",
+      "date": "2026-12-02",
+      "published": "2026-12-01T00:00:00Z",
+      "title": "Michigan Gaming Control Board launches a Gambling Awareness Program making grants of up to 10,000 dollars to schools and community organizations for gambling education",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-02-mgcb-gambling-awareness-program-grants",
+      "issuing_body": "Michigan Gaming Control Board",
+      "source_url": "https://www.michigan.gov/mgcb/news/2026/12/01/mgcb-launches-gambling-awareness-program",
+      "source_label": "Michigan Gaming Control Board news release, December 1, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "Michigan-licensed casino and sports betting operators, responsible-gaming compliance teams, state gaming counsel",
+      "tags": [
+        "gaming",
+        "responsible-gaming",
+        "michigan",
+        "state-regulator",
+        "grants"
       ]
     },
     {

@@ -5,8 +5,40 @@
     <link>https://tg3online.github.io/regrisk-radar/</link>
     <description>Daily facts-only regulatory radar — crypto, gaming, payments &amp; fintech. Verified against primary sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 22:58:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:15:20 +0000</lastBuildDate>
     <atom:link href="https://tg3online.github.io/regrisk-radar/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OCC final rule redesignates its Financial Data Transparency Act regulations from 12 CFR part 15 to part 49 to clear part 15 for retitling as Payment Stablecoins, effective January 4, 2027</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-02-occ-fdta-redesignation-part-15-payment-stablecoins</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-02-occ-fdta-redesignation-part-15-payment-stablecoins</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Office of the Comptroller of the Currency</category>
+      <description>A Treasury and Office of the Comptroller of the Currency final rule titled &quot;Financial Data Transparency Act Joint Data Standards; Redesignation of Regulations&quot;, RIN 1557-AF61, Docket ID OCC-2024-0012, published at 91 FR 77501 on December 2, 2026, amends 12 CFR parts 15 and 49. The DATES caption reads: &quot;This rule is effective January 4, 2027.&quot; The rule redesignates all sections of 12 CFR part 15 as 12 CFR part 49. The document states that on October 23, 2026 the OCC published in the Federal Register regulations implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act regarding the issuance of payment stablecoins and certain related activities by entities subject to the OCC&#x27;s jurisdiction, citing 91 FR 67000, and that some of those provisions are set to be codified in title 12, part 15, to be titled Payment Stablecoins, where the Financial Data Transparency Act regulations are now codified.
+
+Primary source: Federal Register, 91 FR 77501, December 2, 2026 (govinfo PDF) — https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24423.pdf
+
+Relevant to: payment stablecoin issuers, national banks and federal savings associations, crypto custody and issuance counsel, compliance teams tracking CFR citations
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>Federal Reserve Board issues a Regulation J final rule permitting a FedNow payment order to designate an intermediary bank other than a Reserve Bank, effective 30 days after Federal Register publication</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-02-frb-regulation-j-fednow-intermediary-banks-final-rule</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-02-frb-regulation-j-fednow-intermediary-banks-final-rule</guid>
+      <pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate>
+      <category>Board of Governors of the Federal Reserve System</category>
+      <description>A Federal Reserve Board final rule titled &quot;Collection of Checks and Other Items by Federal Reserve Banks and Funds Transfers Through the Fedwire Funds Service and the FedNow Service; Regulation J&quot;, Docket No. R-1891, RIN 7100-AH23, amends 12 CFR Part 210, subpart C. As amended, section 210.45(b) provides that a sender shall not send a payment order to a Federal Reserve Bank that requires the Reserve Bank to send a payment order to an intermediary bank other than a Federal Reserve Bank unless that intermediary bank is designated in the sender&#x27;s payment order. The rule also amends sections 210.42(a) and 210.44(b)(3) and the Appendix A commentary to subpart C. The DATES caption reads that the rule is effective 30 days after publication in the Federal Register and states no calendar date. The proposal was published April 10, 2026. The rule states that cross-border participation is optional initially, that the Reserve Banks intend it to remain optional for an individual participant until at least 2028, and that at least twelve months&#x27; notice would precede any mandatory move. The document does not mention stablecoins or digital assets.
+
+Primary source: Federal Reserve Board, Regulation J final rule, December 1, 2026 (official attachment PDF) — https://www.federalreserve.gov/newsevents/pressreleases/files/other20261201a1.pdf
+
+Relevant to: banks and credit unions using FedNow, payment processors, instant-payment service providers, correspondent and intermediary banks, payments counsel
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
     <item>
       <title>FDIC Chairman&#x27;s written statement says GENIUS Act section 11(g) leaves unanswered how a failed uninsured stablecoin-issuing national bank would be resolved and funded, and encourages Congress to consider technical amendments</title>
       <link>https://tg3online.github.io/regrisk-radar/#2026-12-01-fdic-hill-genius-act-section-11g-stablecoin-resolution</link>
@@ -50,6 +82,54 @@ RegRisk Radar is regulatory-risk intelligence provided for general informational
 Primary source: Federal Register, FDIC Request for Information, 91 FR 77464, December 1, 2026 — https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams
 
 Relevant to: banks and their technology and fintech service providers, payment companies, digital-asset service providers, compliance and examination counsel
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>Ohio Attorney General calls for an outright ban on cryptocurrency kiosks, going beyond pending House Bill 648, which would require kiosk operators to register as money transmitters</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-02-ohio-ag-crypto-kiosk-ban-hb-648</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-02-ohio-ag-crypto-kiosk-ban-hb-648</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Ohio Attorney General</category>
+      <description>An Ohio Attorney General news release dated December 1, 2026 states that Attorney General Andy Wilson is calling on the General Assembly to ban cryptocurrency kiosks outright, and that while he supports House Bill 648 he says it does not go far enough. The release states that lawmakers were set to vote on House Bill 648 on Wednesday. It describes the bill as requiring Ohio crypto kiosk operators to register as money transmitters and as imposing transaction limits, required disclosures, identity verification, a 72-hour hold for new customers, and refund protections for certain fraud victims. The release states that there are more than 800 crypto kiosks statewide, in venues including gas stations, convenience stores, smoke shops, liquor stores and pawn shops, and that the Bureau of Criminal Investigation&#x27;s Electronic Fraud Investigations unit has assisted in more than 300 cases involving 5.6 million dollars in losses since 2024.
+
+Primary source: Ohio Attorney General news release, December 1, 2026 — https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/AG-Wilson-Calls-on-General-Assembly-to-Ban-Crypto
+
+Relevant to: crypto kiosk and ATM operators, money transmitters, state licensing counsel, retail hosts of crypto kiosks
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>CFTC sets a December 15, 2026 public roundtable on 24/7 derivatives trading, with tokenization among the listed discussion topics, and publishes the participant roster</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-02-cftc-24-7-trading-roundtable-december-15</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-02-cftc-24-7-trading-roundtable-december-15</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commodity Futures Trading Commission</category>
+      <description>CFTC Release 9332-26 of December 1, 2026 announces the participants for a roundtable on the viability of derivatives markets moving to 24/7 trading. The release lists the discussion topics as weekend trading, tokenization, margin, infrastructure and staffing needs, and operational readiness. The roundtable is scheduled for December 15, 2026 from 1 to 4 p.m. EST at CFTC headquarters, Three Lafayette Centre, 1155 21st St., NW, Washington, D.C., is open to the public and will be livestreamed on CFTC.gov, with dial-in details given in Release 9327-26. The release sets out three sessions: &quot;Asset Class Evaluation: What is Ready for 24/7 Trading and What is Not&quot;, moderated by the Futures Industry Association; &quot;Risk Management Needs for 24/7 Clearing&quot;, moderated by the Managed Funds Association; and &quot;Market Structure Needs for 24/7 Trading&quot;, moderated by SIFMA. The release names the participating organizations for each session and states that participants&#x27; views are their own and do not necessarily reflect those of the Commission, its staff, or the U.S. government.
+
+Primary source: CFTC Release 9332-26, December 1, 2026 — https://www.cftc.gov/PressRoom/PressReleases/9332-26
+
+Relevant to: derivatives exchanges and clearing houses, event-contract and prediction-market platforms, crypto trading venues, futures commission merchants
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>Michigan Gaming Control Board launches a Gambling Awareness Program making grants of up to 10,000 dollars to schools and community organizations for gambling education</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-02-mgcb-gambling-awareness-program-grants</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-02-mgcb-gambling-awareness-program-grants</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Michigan Gaming Control Board</category>
+      <description>A Michigan Gaming Control Board news release dated December 1, 2026, datelined Detroit, states that the Board has launched the Gambling Awareness Program, a grant initiative funding evidence-based gambling education at Michigan high schools, colleges and eligible community organizations for the current school year. The release states that grants of up to 10,000 dollars are available per eligible organization and that applications are accepted on a rolling basis while funding remains. It states that Michigan has no statewide mandate for gambling-prevention instruction. The release lists six approved curricula and states that virtual office hours will be held on Mondays, December 14, 2026, January 11 and February 8. Executive Director Henry Williams is quoted saying that the program gives organizations the funding to bring proven, evidence-based programming into their classrooms and campuses now.
+
+Primary source: Michigan Gaming Control Board news release, December 1, 2026 — https://www.michigan.gov/mgcb/news/2026/12/01/mgcb-launches-gambling-awareness-program
+
+Relevant to: Michigan-licensed casino and sports betting operators, responsible-gaming compliance teams, state gaming counsel
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 

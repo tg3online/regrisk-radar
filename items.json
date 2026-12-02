@@ -8,6 +8,50 @@
   },
   "items": [
     {
+      "id": "2026-12-02-occ-fdta-redesignation-part-15-payment-stablecoins",
+      "date": "2026-12-02",
+      "published": "2026-12-02T00:00:00Z",
+      "issuing_body": "Office of the Comptroller of the Currency",
+      "title": "OCC final rule redesignates its Financial Data Transparency Act regulations from 12 CFR part 15 to part 49 to clear part 15 for retitling as Payment Stablecoins, effective January 4, 2027",
+      "facts": "A Treasury and Office of the Comptroller of the Currency final rule titled \"Financial Data Transparency Act Joint Data Standards; Redesignation of Regulations\", RIN 1557-AF61, Docket ID OCC-2024-0012, published at 91 FR 77501 on December 2, 2026, amends 12 CFR parts 15 and 49. The DATES caption reads: \"This rule is effective January 4, 2027.\" The rule redesignates all sections of 12 CFR part 15 as 12 CFR part 49. The document states that on October 23, 2026 the OCC published in the Federal Register regulations implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act regarding the issuance of payment stablecoins and certain related activities by entities subject to the OCC's jurisdiction, citing 91 FR 67000, and that some of those provisions are set to be codified in title 12, part 15, to be titled Payment Stablecoins, where the Financial Data Transparency Act regulations are now codified.",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-02/pdf/2026-24423.pdf",
+      "source_label": "Federal Register, 91 FR 77501, December 2, 2026 (govinfo PDF)",
+      "tags": [
+        "crypto",
+        "stablecoins",
+        "payment-stablecoins",
+        "occ",
+        "final-rule",
+        "fdta",
+        "codification"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment stablecoin issuers, national banks and federal savings associations, crypto custody and issuance counsel, compliance teams tracking CFR citations"
+    },
+    {
+      "id": "2026-12-02-frb-regulation-j-fednow-intermediary-banks-final-rule",
+      "date": "2026-12-02",
+      "published": "2026-12-01T21:00:00Z",
+      "issuing_body": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve Board issues a Regulation J final rule permitting a FedNow payment order to designate an intermediary bank other than a Reserve Bank, effective 30 days after Federal Register publication",
+      "facts": "A Federal Reserve Board final rule titled \"Collection of Checks and Other Items by Federal Reserve Banks and Funds Transfers Through the Fedwire Funds Service and the FedNow Service; Regulation J\", Docket No. R-1891, RIN 7100-AH23, amends 12 CFR Part 210, subpart C. As amended, section 210.45(b) provides that a sender shall not send a payment order to a Federal Reserve Bank that requires the Reserve Bank to send a payment order to an intermediary bank other than a Federal Reserve Bank unless that intermediary bank is designated in the sender's payment order. The rule also amends sections 210.42(a) and 210.44(b)(3) and the Appendix A commentary to subpart C. The DATES caption reads that the rule is effective 30 days after publication in the Federal Register and states no calendar date. The proposal was published April 10, 2026. The rule states that cross-border participation is optional initially, that the Reserve Banks intend it to remain optional for an individual participant until at least 2028, and that at least twelve months' notice would precede any mandatory move. The document does not mention stablecoins or digital assets.",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/files/other20261201a1.pdf",
+      "source_label": "Federal Reserve Board, Regulation J final rule, December 1, 2026 (official attachment PDF)",
+      "tags": [
+        "payments",
+        "fednow",
+        "regulation-j",
+        "final-rule",
+        "instant-payments",
+        "cross-border",
+        "federal-reserve"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "banks and credit unions using FedNow, payment processors, instant-payment service providers, correspondent and intermediary banks, payments counsel"
+    },
+    {
       "id": "2026-12-01-fdic-hill-genius-act-section-11g-stablecoin-resolution",
       "date": "2026-12-01",
       "published": "2026-12-01T15:00:00Z",
@@ -72,6 +116,70 @@
       "source_type": "primary_source",
       "primary_source_status": "retrieved",
       "relevant_to": "banks and their technology and fintech service providers, payment companies, digital-asset service providers, compliance and examination counsel"
+    },
+    {
+      "id": "2026-12-02-ohio-ag-crypto-kiosk-ban-hb-648",
+      "date": "2026-12-02",
+      "published": "2026-12-01T00:00:00Z",
+      "issuing_body": "Ohio Attorney General",
+      "title": "Ohio Attorney General calls for an outright ban on cryptocurrency kiosks, going beyond pending House Bill 648, which would require kiosk operators to register as money transmitters",
+      "facts": "An Ohio Attorney General news release dated December 1, 2026 states that Attorney General Andy Wilson is calling on the General Assembly to ban cryptocurrency kiosks outright, and that while he supports House Bill 648 he says it does not go far enough. The release states that lawmakers were set to vote on House Bill 648 on Wednesday. It describes the bill as requiring Ohio crypto kiosk operators to register as money transmitters and as imposing transaction limits, required disclosures, identity verification, a 72-hour hold for new customers, and refund protections for certain fraud victims. The release states that there are more than 800 crypto kiosks statewide, in venues including gas stations, convenience stores, smoke shops, liquor stores and pawn shops, and that the Bureau of Criminal Investigation's Electronic Fraud Investigations unit has assisted in more than 300 cases involving 5.6 million dollars in losses since 2024.",
+      "source_url": "https://www.ohioattorneygeneral.gov/Media/News-Releases/December-2026/AG-Wilson-Calls-on-General-Assembly-to-Ban-Crypto",
+      "source_label": "Ohio Attorney General news release, December 1, 2026",
+      "tags": [
+        "crypto",
+        "crypto-kiosks",
+        "money-transmission",
+        "state-ag",
+        "ohio",
+        "legislation",
+        "consumer-protection"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "crypto kiosk and ATM operators, money transmitters, state licensing counsel, retail hosts of crypto kiosks"
+    },
+    {
+      "id": "2026-12-02-cftc-24-7-trading-roundtable-december-15",
+      "date": "2026-12-02",
+      "published": "2026-12-01T00:00:00Z",
+      "issuing_body": "Commodity Futures Trading Commission",
+      "title": "CFTC sets a December 15, 2026 public roundtable on 24/7 derivatives trading, with tokenization among the listed discussion topics, and publishes the participant roster",
+      "facts": "CFTC Release 9332-26 of December 1, 2026 announces the participants for a roundtable on the viability of derivatives markets moving to 24/7 trading. The release lists the discussion topics as weekend trading, tokenization, margin, infrastructure and staffing needs, and operational readiness. The roundtable is scheduled for December 15, 2026 from 1 to 4 p.m. EST at CFTC headquarters, Three Lafayette Centre, 1155 21st St., NW, Washington, D.C., is open to the public and will be livestreamed on CFTC.gov, with dial-in details given in Release 9327-26. The release sets out three sessions: \"Asset Class Evaluation: What is Ready for 24/7 Trading and What is Not\", moderated by the Futures Industry Association; \"Risk Management Needs for 24/7 Clearing\", moderated by the Managed Funds Association; and \"Market Structure Needs for 24/7 Trading\", moderated by SIFMA. The release names the participating organizations for each session and states that participants' views are their own and do not necessarily reflect those of the Commission, its staff, or the U.S. government.",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9332-26",
+      "source_label": "CFTC Release 9332-26, December 1, 2026",
+      "tags": [
+        "crypto",
+        "prediction-markets",
+        "tokenization",
+        "cftc",
+        "market-structure",
+        "derivatives",
+        "clearing"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "derivatives exchanges and clearing houses, event-contract and prediction-market platforms, crypto trading venues, futures commission merchants"
+    },
+    {
+      "id": "2026-12-02-mgcb-gambling-awareness-program-grants",
+      "date": "2026-12-02",
+      "published": "2026-12-01T00:00:00Z",
+      "issuing_body": "Michigan Gaming Control Board",
+      "title": "Michigan Gaming Control Board launches a Gambling Awareness Program making grants of up to 10,000 dollars to schools and community organizations for gambling education",
+      "facts": "A Michigan Gaming Control Board news release dated December 1, 2026, datelined Detroit, states that the Board has launched the Gambling Awareness Program, a grant initiative funding evidence-based gambling education at Michigan high schools, colleges and eligible community organizations for the current school year. The release states that grants of up to 10,000 dollars are available per eligible organization and that applications are accepted on a rolling basis while funding remains. It states that Michigan has no statewide mandate for gambling-prevention instruction. The release lists six approved curricula and states that virtual office hours will be held on Mondays, December 14, 2026, January 11 and February 8. Executive Director Henry Williams is quoted saying that the program gives organizations the funding to bring proven, evidence-based programming into their classrooms and campuses now.",
+      "source_url": "https://www.michigan.gov/mgcb/news/2026/12/01/mgcb-launches-gambling-awareness-program",
+      "source_label": "Michigan Gaming Control Board news release, December 1, 2026",
+      "tags": [
+        "gaming",
+        "responsible-gaming",
+        "michigan",
+        "state-regulator",
+        "grants"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "Michigan-licensed casino and sports betting operators, responsible-gaming compliance teams, state gaming counsel"
     },
     {
       "id": "2026-12-01-senate-agriculture-business-meeting-cftc-nominations",
