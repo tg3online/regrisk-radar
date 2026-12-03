@@ -5,7 +5,7 @@
   <id>https://tg3online.github.io/regrisk-radar/</id>
   <link href="https://tg3online.github.io/regrisk-radar/" />
   <link href="https://tg3online.github.io/regrisk-radar/atom.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-02T22:57:30Z</updated>
+  <updated>2026-12-03T11:00:07Z</updated>
   <entry>
     <title>OCC final rule redesignates its Financial Data Transparency Act regulations from 12 CFR part 15 to part 49 to clear part 15 for retitling as Payment Stablecoins, effective January 4, 2027</title>
     <id>https://tg3online.github.io/regrisk-radar/#2026-12-02-occ-fdta-redesignation-part-15-payment-stablecoins</id>
@@ -52,6 +52,40 @@ RegRisk Radar is regulatory-risk intelligence provided for general informational
 Primary source: US House Committee on Financial Services hearing notice and majority staff memorandum, December 2, 2026 — https://financialservices.house.gov/calendar/EventSingle.aspx?EventID=411250
 
 Relevant to: payment processors, banking-as-a-service providers, fintech platforms and asset-management platforms
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
+  <entry>
+    <title>OCC publishes Interpretive Letter 1199 and Bulletin 2026-62 confirming national bank authority to make non-controlling investments in venture capital funds, including funds that invest in financial technology companies</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-03-occ-interpretive-letter-1199-venture-capital-funds</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-03-occ-interpretive-letter-1199-venture-capital-funds" rel="alternate" />
+    <updated>2026-12-02T00:00:00Z</updated>
+    <published>2026-12-02T00:00:00Z</published>
+    <category term="Office of the Comptroller of the Currency" />
+    <content type="text">OCC News Release 2026-110, dated December 2, 2026 and titled &quot;OCC Clarifies Bank Authority to Invest in Venture Capital Funds,&quot; states that the OCC &quot;today confirmed national banks&#x27; authority to invest in certain venture capital funds&quot; and that it &quot;published Interpretive Letter 1199 discussing the circumstances in which a national bank may make a non-controlling investment in a venture capital fund, such as one that invests in financial technology companies.&quot; The release states that, in addition to the OCC&#x27;s non-controlling investment regulation, a national bank must ensure that there are no other legal impediments to the investment. It links Interpretive Letter 1199 and OCC Bulletin 2026-62, titled &quot;Bank Activities: National Bank Investment in Venture Capital Funds.&quot; Comptroller Jonathan V. Gould is quoted in the release stating that the letter facilitates broad funding to support the development of technologies and innovative products. The release does not mention crypto, digital assets or stablecoins and carries a Financial Technology topic tag. The interpretive letter and bulletin themselves were not retrieved for this entry.
+
+Primary source: OCC News Release NR 2026-110, December 2, 2026 — https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-110.html
+
+Relevant to: national banks and their fintech investment arms, venture funds taking bank LP capital, fintech companies raising from bank investors
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
+  <entry>
+    <title>FinCEN proposes a section 311 special measure prohibiting US correspondent accounts for United Bank Limited UAE, found to be a financial institution of primary money laundering concern, with a concurrent OFAC designation</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-03-fincen-united-bank-limited-uae-section-311-special-measure</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-03-fincen-united-bank-limited-uae-section-311-special-measure" rel="alternate" />
+    <updated>2026-12-02T00:00:00Z</updated>
+    <published>2026-12-02T00:00:00Z</published>
+    <category term="Financial Crimes Enforcement Network; Office of Foreign Assets Control" />
+    <content type="text">A FinCEN notice of proposed rulemaking titled &quot;Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern&quot; (RIN 1506-AB79, Docket Number FINCEN-2026-0331, 31 CFR Chapter X Part 1010) states that FinCEN &quot;finds that reasonable grounds exist for concluding that United Bank Limited UAE is a financial institution operating outside of the United States of primary money laundering concern,&quot; and that FinCEN &quot;proposes imposing special measure five&quot; under section 311 of the USA PATRIOT Act, codified at 31 U.S.C. 5318A. The proposed measure would prohibit US financial institutions from opening or maintaining a correspondent or payable-through account for or on behalf of that entity. The document states that the finding applies to the UAE-based branches of Pakistan-headquartered United Bank Limited and expressly excludes the Pakistan-based bank and its branches outside the UAE. The document states figures including USD 775 million in potential Iranian shadow banking moved through 18 front companies since January 2024, approximately USD 495 million of that between August 2025 and August 2026, over USD 105 million processed for Etana Trading DMCC and over USD 47 million for Shipza Shipping Limited. Comments are due 30 days after publication in the Federal Register; the pre-publication text carries a bracketed date placeholder rather than a calendar date. A Treasury press release of the same date, titled &quot;Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank,&quot; states that OFAC designated Omer Farooq Butt, a UAE-based relationship manager at the Bur Dubai branch, pursuant to Executive Order 13902, and the corresponding OFAC recent-actions entry lists that single addition to the Specially Designated Nationals list under the Iran-related program.
+
+Primary source: FinCEN notice of proposed rulemaking (pre-publication text), December 2, 2026; Treasury press release sb0702, December 2, 2026 — https://www.fincen.gov/sites/default/files/100/United-Bank-Ltd-NPRM.pdf
+
+Relevant to: banks offering correspondent and payable-through accounts, cross-border payment processors, money services businesses with UAE or Pakistan corridors, sanctions and BSA compliance teams
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 

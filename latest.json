@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T22:57:30Z",
+  "generated": "2026-12-03T11:00:07Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 497,
+  "count": 499,
   "items": [
     {
       "id": "2026-12-02-occ-fdta-redesignation-part-15-payment-stablecoins",
@@ -65,6 +65,50 @@
         "payments",
         "market-structure",
         "financial-services"
+      ]
+    },
+    {
+      "id": "2026-12-03-occ-interpretive-letter-1199-venture-capital-funds",
+      "date": "2026-12-03",
+      "published": "2026-12-02T00:00:00Z",
+      "title": "OCC publishes Interpretive Letter 1199 and Bulletin 2026-62 confirming national bank authority to make non-controlling investments in venture capital funds, including funds that invest in financial technology companies",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-03-occ-interpretive-letter-1199-venture-capital-funds",
+      "issuing_body": "Office of the Comptroller of the Currency",
+      "source_url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-110.html",
+      "source_label": "OCC News Release NR 2026-110, December 2, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "national banks and their fintech investment arms, venture funds taking bank LP capital, fintech companies raising from bank investors",
+      "tags": [
+        "fintech",
+        "national-banks",
+        "interpretive-letter",
+        "bank-investments",
+        "venture-capital",
+        "occ"
+      ]
+    },
+    {
+      "id": "2026-12-03-fincen-united-bank-limited-uae-section-311-special-measure",
+      "date": "2026-12-03",
+      "published": "2026-12-02T00:00:00Z",
+      "title": "FinCEN proposes a section 311 special measure prohibiting US correspondent accounts for United Bank Limited UAE, found to be a financial institution of primary money laundering concern, with a concurrent OFAC designation",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-03-fincen-united-bank-limited-uae-section-311-special-measure",
+      "issuing_body": "Financial Crimes Enforcement Network; Office of Foreign Assets Control",
+      "source_url": "https://www.fincen.gov/sites/default/files/100/United-Bank-Ltd-NPRM.pdf",
+      "source_label": "FinCEN notice of proposed rulemaking (pre-publication text), December 2, 2026; Treasury press release sb0702, December 2, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "banks offering correspondent and payable-through accounts, cross-border payment processors, money services businesses with UAE or Pakistan corridors, sanctions and BSA compliance teams",
+      "tags": [
+        "payments",
+        "correspondent-banking",
+        "bsa-aml",
+        "section-311",
+        "sanctions",
+        "ofac",
+        "iran",
+        "nprm"
       ]
     },
     {
