@@ -5,7 +5,24 @@
   <id>https://tg3online.github.io/regrisk-radar/</id>
   <link href="https://tg3online.github.io/regrisk-radar/" />
   <link href="https://tg3online.github.io/regrisk-radar/atom.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-03T11:00:07Z</updated>
+  <updated>2026-12-03T22:42:38Z</updated>
+  <entry>
+    <title>CFTC proposes new requirements for clearinghouses that admit retail clearing members directly, plus marketing and incentive-program standards for exchanges</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-03-cftc-nprm-retail-customer-protection-identification</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-03-cftc-nprm-retail-customer-protection-identification" rel="alternate" />
+    <updated>2026-12-03T23:05:00Z</updated>
+    <published>2026-12-03T23:05:00Z</published>
+    <category term="CFTC" />
+    <content type="text">The Commodity Futures Trading Commission announced on December 3, 2026 (Release 9333-26) that it published a Notice of Proposed Rulemaking seeking public comment on amendments to its rules designed to better protect retail participants in commodity derivatives markets, citing substantial growth in retail participation. The release states the proposal would impose new requirements on derivatives clearing organizations that accept as clearing members market participants that are not futures commission merchants and that clear their trades on a non-intermediated basis; would establish marketing regulations for designated contract markets and derivatives clearing organizations; would set standards for incentive programs offered by designated contract markets, derivatives clearing organizations and swap execution facilities; and would amend part 39 so that clearing organizations properly protect their clearing members’ property. The proposing document is captioned “Regulation Customer Protection &amp; Identification,” RIN 3038-AF84, covering 17 CFR Parts 1, 38, 39 and 40, and states that clearing organizations permitting retail market participant clearing members “have become more numerous and active in recent years in part due to the growing interest in, and availability of, prediction markets.” Chairman Michael S. Selig is quoted citing increased retail participation with the advent of “minis” and other lower-denominated contracts. Comments must be received within 60 days of the notice’s publication in the Federal Register; the pre-publication text carries a bracketed placeholder rather than a calendar date.
+
+Primary source: CFTC Press Release 9333-26 (December 3, 2026) — https://www.cftc.gov/PressRoom/PressReleases/9333-26
+
+Relevant to: prediction-market platforms, derivatives clearing organizations, exchanges, swap execution facilities, retail trading apps
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
   <entry>
     <title>OCC final rule redesignates its Financial Data Transparency Act regulations from 12 CFR part 15 to part 49 to clear part 15 for retitling as Payment Stablecoins, effective January 4, 2027</title>
     <id>https://tg3online.github.io/regrisk-radar/#2026-12-02-occ-fdta-redesignation-part-15-payment-stablecoins</id>

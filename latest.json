@@ -1,8 +1,33 @@
 {
-  "generated": "2026-12-03T11:00:07Z",
+  "generated": "2026-12-03T22:42:38Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 499,
+  "count": 500,
   "items": [
+    {
+      "id": "2026-12-03-cftc-nprm-retail-customer-protection-identification",
+      "date": "2026-12-03",
+      "published": "2026-12-03T23:05:00Z",
+      "title": "CFTC proposes new requirements for clearinghouses that admit retail clearing members directly, plus marketing and incentive-program standards for exchanges",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-03-cftc-nprm-retail-customer-protection-identification",
+      "issuing_body": "CFTC",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
+      "source_label": "CFTC Press Release 9333-26 (December 3, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, derivatives clearing organizations, exchanges, swap execution facilities, retail trading apps",
+      "tags": [
+        "crypto",
+        "gaming",
+        "fintech",
+        "cftc",
+        "prediction-markets",
+        "derivatives",
+        "clearing",
+        "retail-protection",
+        "nprm",
+        "comment-deadline"
+      ]
+    },
     {
       "id": "2026-12-02-occ-fdta-redesignation-part-15-payment-stablecoins",
       "date": "2026-12-02",

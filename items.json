@@ -8,6 +8,31 @@
   },
   "items": [
     {
+      "id": "2026-12-03-cftc-nprm-retail-customer-protection-identification",
+      "date": "2026-12-03",
+      "published": "2026-12-03T23:05:00Z",
+      "issuing_body": "CFTC",
+      "title": "CFTC proposes new requirements for clearinghouses that admit retail clearing members directly, plus marketing and incentive-program standards for exchanges",
+      "facts": "The Commodity Futures Trading Commission announced on December 3, 2026 (Release 9333-26) that it published a Notice of Proposed Rulemaking seeking public comment on amendments to its rules designed to better protect retail participants in commodity derivatives markets, citing substantial growth in retail participation. The release states the proposal would impose new requirements on derivatives clearing organizations that accept as clearing members market participants that are not futures commission merchants and that clear their trades on a non-intermediated basis; would establish marketing regulations for designated contract markets and derivatives clearing organizations; would set standards for incentive programs offered by designated contract markets, derivatives clearing organizations and swap execution facilities; and would amend part 39 so that clearing organizations properly protect their clearing members’ property. The proposing document is captioned “Regulation Customer Protection & Identification,” RIN 3038-AF84, covering 17 CFR Parts 1, 38, 39 and 40, and states that clearing organizations permitting retail market participant clearing members “have become more numerous and active in recent years in part due to the growing interest in, and availability of, prediction markets.” Chairman Michael S. Selig is quoted citing increased retail participation with the advent of “minis” and other lower-denominated contracts. Comments must be received within 60 days of the notice’s publication in the Federal Register; the pre-publication text carries a bracketed placeholder rather than a calendar date.",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
+      "source_label": "CFTC Press Release 9333-26 (December 3, 2026)",
+      "tags": [
+        "crypto",
+        "gaming",
+        "fintech",
+        "cftc",
+        "prediction-markets",
+        "derivatives",
+        "clearing",
+        "retail-protection",
+        "nprm",
+        "comment-deadline"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, derivatives clearing organizations, exchanges, swap execution facilities, retail trading apps"
+    },
+    {
       "id": "2026-12-02-occ-fdta-redesignation-part-15-payment-stablecoins",
       "date": "2026-12-02",
       "published": "2026-12-02T00:00:00Z",
