@@ -1,8 +1,52 @@
 {
-  "generated": "2026-12-04T11:00:35Z",
+  "generated": "2026-12-04T22:48:41Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 502,
+  "count": 504,
   "items": [
+    {
+      "id": "2026-12-04-cftc-final-rule-event-contracts-enumerated-activities",
+      "date": "2026-12-04",
+      "published": "2026-12-04T22:41:06Z",
+      "title": "CFTC approves final rule setting a public-interest framework for event contracts involving enumerated activities",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-04-cftc-final-rule-event-contracts-enumerated-activities",
+      "issuing_body": "Commodity Futures Trading Commission",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
+      "source_label": "CFTC Press Release 9334-26 (December 4, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, designated contract markets, swap execution facilities, derivatives clearing organizations, exchanges listing event contracts",
+      "tags": [
+        "cftc",
+        "final-rule",
+        "event-contracts",
+        "prediction-markets",
+        "gaming",
+        "public-interest-determination",
+        "regulation-40-11"
+      ]
+    },
+    {
+      "id": "2026-12-04-federal-reserve-regulation-j-fednow-intermediary-banks-fr-publication",
+      "date": "2026-12-04",
+      "published": "2026-12-04T22:41:06Z",
+      "title": "Federal Reserve's Regulation J rule on FedNow intermediary banks publishes in the Federal Register, effective January 4, 2027",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-04-federal-reserve-regulation-j-fednow-intermediary-banks-fr-publication",
+      "issuing_body": "Federal Reserve System (Board of Governors)",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24595/collection-of-checks-and-other-items-by-federal-reserve-banks-and-funds-transfers-through-the",
+      "source_label": "Federal Register, 91 FR 79471, document 2026-24595 (December 4, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "banks and credit unions on FedNow, payment service providers, money transmitters, payments operations and compliance teams",
+      "tags": [
+        "federal-reserve",
+        "regulation-j",
+        "fednow",
+        "fedwire",
+        "payments",
+        "final-rule",
+        "federal-register"
+      ]
+    },
     {
       "id": "2026-12-03-cftc-nprm-retail-customer-protection-identification",
       "date": "2026-12-03",

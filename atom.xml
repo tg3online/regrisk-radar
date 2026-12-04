@@ -5,7 +5,41 @@
   <id>https://tg3online.github.io/regrisk-radar/</id>
   <link href="https://tg3online.github.io/regrisk-radar/" />
   <link href="https://tg3online.github.io/regrisk-radar/atom.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-04T11:00:35Z</updated>
+  <updated>2026-12-04T22:48:41Z</updated>
+  <entry>
+    <title>CFTC approves final rule setting a public-interest framework for event contracts involving enumerated activities</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-04-cftc-final-rule-event-contracts-enumerated-activities</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-04-cftc-final-rule-event-contracts-enumerated-activities" rel="alternate" />
+    <updated>2026-12-04T22:41:06Z</updated>
+    <published>2026-12-04T22:41:06Z</published>
+    <category term="Commodity Futures Trading Commission" />
+    <content type="text">In press release 9334-26, dated December 4, 2026, the Commodity Futures Trading Commission announced that it &quot;today approved a final rule amending CFTC Regulation 40.11&quot; &quot;and adding Appendix F to part 40.&quot; The release states that the rule &quot;establishes a structured framework for evaluating whether such contracts involve an activity enumerated in Section 5c(c)(5)(C) of the Commodity Exchange Act&quot; -- described in the release as &quot;an activity that involves terrorism, assassination, war, gaming, or conduct&quot; &quot;that is unlawful under federal or state law&quot; -- and whether such a contract is contrary to the public interest. The release states that &quot;Event contracts that the Commission determines are contrary to the public interest&quot; &quot;may not be listed for trading or accepted for clearing on or through a CFTC-registered entity.&quot; On timing, the release states: &quot;The final rule will be effective 60 days after publication in the Federal Register.&quot; No calendar effective date has been published: the final rule document linked from the release, captioned &quot;17 CFR Part 40,&quot; &quot;RIN 3038-AF65&quot; and &quot;Prediction Markets; Public Interest Determinations,&quot; carries a DATES line reading &quot;The Final Rule is effective [INSERT DATE 60 DAYS AFTER DATE OF PUBLICATION IN THE FEDERAL REGISTER]&quot; and cites the underlying proposal as 91 FR 35806 (June 12, 2026). The release notes Commission observation of growth in the number and variety of event contracts listed by CFTC-registered entities, including contracts referencing sporting events. The release states no Commission vote tally and no compliance date separate from the effective date.
+
+Primary source: CFTC Press Release 9334-26 (December 4, 2026) — https://www.cftc.gov/PressRoom/PressReleases/9334-26
+
+Relevant to: prediction-market platforms, designated contract markets, swap execution facilities, derivatives clearing organizations, exchanges listing event contracts
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
+  <entry>
+    <title>Federal Reserve&#x27;s Regulation J rule on FedNow intermediary banks publishes in the Federal Register, effective January 4, 2027</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-04-federal-reserve-regulation-j-fednow-intermediary-banks-fr-publication</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-04-federal-reserve-regulation-j-fednow-intermediary-banks-fr-publication" rel="alternate" />
+    <updated>2026-12-04T22:41:06Z</updated>
+    <published>2026-12-04T22:41:06Z</published>
+    <category term="Federal Reserve System (Board of Governors)" />
+    <content type="text">The Federal Register record for document 2026-24595 gives the title &quot;Collection of Checks and Other Items by Federal Reserve Banks and Funds Transfers Through the Fedwire Funds Service and the FedNow Service; Regulation J,&quot; type &quot;Rule,&quot; action &quot;Final rule.&quot;, agency &quot;Federal Reserve System,&quot; and publication date December 4, 2026. The record&#x27;s citation is 91 FR 79471, at pages 79471 to 79477, with CFR references to title 12 part 210, docket number &quot;Docket No. R-1891&quot; and regulation identifier number &quot;7100-AH23.&quot; The record&#x27;s effective date field gives &quot;2027-01-04&quot; and its dates field reads &quot;Effective January 4, 2027.&quot; The abstract states that the Board is issuing final amendments to subpart C of Regulation J that &quot;permit FedNow Service participants to use intermediary banks other than Reserve Banks&quot; to send funds transfers. The record&#x27;s comment-close field is null. This Federal Register publication follows the Board&#x27;s announcement of the same final rule on December 1, 2026.
+
+Primary source: Federal Register, 91 FR 79471, document 2026-24595 (December 4, 2026) — https://www.federalregister.gov/documents/2026/12/04/2026-24595/collection-of-checks-and-other-items-by-federal-reserve-banks-and-funds-transfers-through-the
+
+Relevant to: banks and credit unions on FedNow, payment service providers, money transmitters, payments operations and compliance teams
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
   <entry>
     <title>CFTC proposes new requirements for clearinghouses that admit retail clearing members directly, plus marketing and incentive-program standards for exchanges</title>
     <id>https://tg3online.github.io/regrisk-radar/#2026-12-03-cftc-nprm-retail-customer-protection-identification</id>
