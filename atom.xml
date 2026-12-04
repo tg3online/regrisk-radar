@@ -5,7 +5,7 @@
   <id>https://tg3online.github.io/regrisk-radar/</id>
   <link href="https://tg3online.github.io/regrisk-radar/" />
   <link href="https://tg3online.github.io/regrisk-radar/atom.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-03T22:42:38Z</updated>
+  <updated>2026-12-04T11:00:35Z</updated>
   <entry>
     <title>CFTC proposes new requirements for clearinghouses that admit retail clearing members directly, plus marketing and incentive-program standards for exchanges</title>
     <id>https://tg3online.github.io/regrisk-radar/#2026-12-03-cftc-nprm-retail-customer-protection-identification</id>
@@ -18,6 +18,23 @@
 Primary source: CFTC Press Release 9333-26 (December 3, 2026) — https://www.cftc.gov/PressRoom/PressReleases/9333-26
 
 Relevant to: prediction-market platforms, derivatives clearing organizations, exchanges, swap execution facilities, retail trading apps
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
+  <entry>
+    <title>NYDFS requests information on consumer-facing agentic AI in financial services, with responses sought by February 16, 2027</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-03-nydfs-rfi-consumer-facing-agentic-ai</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-03-nydfs-rfi-consumer-facing-agentic-ai" rel="alternate" />
+    <updated>2026-12-03T00:00:00Z</updated>
+    <published>2026-12-03T00:00:00Z</published>
+    <category term="New York State Department of Financial Services" />
+    <content type="text">On December 3, 2026 the New York State Department of Financial Services announced that Acting Superintendent Kaitlin Asrow issued a request for information (RFI) on &quot;the current state of consumer-facing agentic artificial intelligence (AI) deployed by financial services providers, AI developers, and other fintech entities.&quot; The accompanying industry letter of the same date is addressed &quot;To: Entities Regulated by the New York State Department of Financial Services and Interested Stakeholders&quot; and poses 26 numbered questions across four areas: &quot;Use Cases, Benefits, and Risks,&quot; &quot;Data Use and Training,&quot; &quot;Agent Actions and Controls,&quot; and &quot;Cybersecurity Risks Posed by AI Agents.&quot; The letter states that &quot;DFS seeks responses by February 16, 2027,&quot; submitted by email with &quot;Request for Information Regarding Agentic AI&quot; in the subject line. The Department states that all regulated entities and interested stakeholders are encouraged to submit a response.
+
+Primary source: NYDFS press release, December 3, 2026 (with linked industry letter il20261203) — https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203
+
+Relevant to: fintechs and banks operating in New York, consumer-facing AI developers, compliance and cybersecurity teams
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 
@@ -103,6 +120,23 @@ RegRisk Radar is regulatory-risk intelligence provided for general informational
 Primary source: FinCEN notice of proposed rulemaking (pre-publication text), December 2, 2026; Treasury press release sb0702, December 2, 2026 — https://www.fincen.gov/sites/default/files/100/United-Bank-Ltd-NPRM.pdf
 
 Relevant to: banks offering correspondent and payable-through accounts, cross-border payment processors, money services businesses with UAE or Pakistan corridors, sanctions and BSA compliance teams
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
+  <entry>
+    <title>Treasury&#x27;s 100-day Operation Economic Outcast release states it has worked to immobilize cryptocurrency associated with the Iranian regime</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-02-treasury-operation-economic-outcast-100-days-crypto</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-02-treasury-operation-economic-outcast-100-days-crypto" rel="alternate" />
+    <updated>2026-12-02T00:00:00Z</updated>
+    <published>2026-12-02T00:00:00Z</published>
+    <category term="U.S. Department of the Treasury" />
+    <content type="text">In a December 2, 2026 press release titled &quot;100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime,&quot; the U.S. Department of the Treasury marked 100 days since it launched the campaign against the Iranian regime and stated that &quot;Treasury has worked to immobilize hundreds of millions of dollars&#x27; worth of cryptocurrency associated with the regime.&quot; The release reports further results Treasury attributes to the operation, including more than 280 sanctioned targets. The cryptocurrency statement appears in the body of the release and not in its title.
+
+Primary source: U.S. Treasury press release sb0701, December 2, 2026 — https://home.treasury.gov/news/press-releases/sb0701/
+
+Relevant to: crypto exchanges and custodians, payment processors, banks, sanctions compliance teams
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 

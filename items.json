@@ -33,6 +33,29 @@
       "relevant_to": "prediction-market platforms, derivatives clearing organizations, exchanges, swap execution facilities, retail trading apps"
     },
     {
+      "id": "2026-12-03-nydfs-rfi-consumer-facing-agentic-ai",
+      "date": "2026-12-03",
+      "published": "2026-12-03T00:00:00Z",
+      "issuing_body": "New York State Department of Financial Services",
+      "title": "NYDFS requests information on consumer-facing agentic AI in financial services, with responses sought by February 16, 2027",
+      "facts": "On December 3, 2026 the New York State Department of Financial Services announced that Acting Superintendent Kaitlin Asrow issued a request for information (RFI) on \"the current state of consumer-facing agentic artificial intelligence (AI) deployed by financial services providers, AI developers, and other fintech entities.\" The accompanying industry letter of the same date is addressed \"To: Entities Regulated by the New York State Department of Financial Services and Interested Stakeholders\" and poses 26 numbered questions across four areas: \"Use Cases, Benefits, and Risks,\" \"Data Use and Training,\" \"Agent Actions and Controls,\" and \"Cybersecurity Risks Posed by AI Agents.\" The letter states that \"DFS seeks responses by February 16, 2027,\" submitted by email with \"Request for Information Regarding Agentic AI\" in the subject line. The Department states that all regulated entities and interested stakeholders are encouraged to submit a response.",
+      "source_url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203",
+      "source_label": "NYDFS press release, December 3, 2026 (with linked industry letter il20261203)",
+      "tags": [
+        "nydfs",
+        "new-york",
+        "fintech",
+        "ai",
+        "agentic-ai",
+        "rfi",
+        "consumer-protection",
+        "cybersecurity"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "fintechs and banks operating in New York, consumer-facing AI developers, compliance and cybersecurity teams"
+    },
+    {
       "id": "2026-12-02-occ-fdta-redesignation-part-15-payment-stablecoins",
       "date": "2026-12-02",
       "published": "2026-12-02T00:00:00Z",
@@ -139,6 +162,27 @@
       "source_type": "primary_source",
       "primary_source_status": "retrieved",
       "relevant_to": "banks offering correspondent and payable-through accounts, cross-border payment processors, money services businesses with UAE or Pakistan corridors, sanctions and BSA compliance teams"
+    },
+    {
+      "id": "2026-12-02-treasury-operation-economic-outcast-100-days-crypto",
+      "date": "2026-12-02",
+      "published": "2026-12-02T00:00:00Z",
+      "issuing_body": "U.S. Department of the Treasury",
+      "title": "Treasury's 100-day Operation Economic Outcast release states it has worked to immobilize cryptocurrency associated with the Iranian regime",
+      "facts": "In a December 2, 2026 press release titled \"100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime,\" the U.S. Department of the Treasury marked 100 days since it launched the campaign against the Iranian regime and stated that \"Treasury has worked to immobilize hundreds of millions of dollars' worth of cryptocurrency associated with the regime.\" The release reports further results Treasury attributes to the operation, including more than 280 sanctioned targets. The cryptocurrency statement appears in the body of the release and not in its title.",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0701/",
+      "source_label": "U.S. Treasury press release sb0701, December 2, 2026",
+      "tags": [
+        "treasury",
+        "ofac",
+        "sanctions",
+        "iran",
+        "cryptocurrency",
+        "digital-assets"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "crypto exchanges and custodians, payment processors, banks, sanctions compliance teams"
     },
     {
       "id": "2026-12-02-frb-regulation-j-fednow-intermediary-banks-final-rule",

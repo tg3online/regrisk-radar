@@ -25,6 +25,23 @@
       ]
     },
     {
+      "id": "https://tg3online.github.io/regrisk-radar/#2026-12-03-nydfs-rfi-consumer-facing-agentic-ai",
+      "url": "https://tg3online.github.io/regrisk-radar/#2026-12-03-nydfs-rfi-consumer-facing-agentic-ai",
+      "title": "NYDFS requests information on consumer-facing agentic AI in financial services, with responses sought by February 16, 2027",
+      "content_text": "On December 3, 2026 the New York State Department of Financial Services announced that Acting Superintendent Kaitlin Asrow issued a request for information (RFI) on \"the current state of consumer-facing agentic artificial intelligence (AI) deployed by financial services providers, AI developers, and other fintech entities.\" The accompanying industry letter of the same date is addressed \"To: Entities Regulated by the New York State Department of Financial Services and Interested Stakeholders\" and poses 26 numbered questions across four areas: \"Use Cases, Benefits, and Risks,\" \"Data Use and Training,\" \"Agent Actions and Controls,\" and \"Cybersecurity Risks Posed by AI Agents.\" The letter states that \"DFS seeks responses by February 16, 2027,\" submitted by email with \"Request for Information Regarding Agentic AI\" in the subject line. The Department states that all regulated entities and interested stakeholders are encouraged to submit a response.\n\nPrimary source: NYDFS press release, December 3, 2026 (with linked industry letter il20261203) — https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203\n\nRelevant to: fintechs and banks operating in New York, consumer-facing AI developers, compliance and cybersecurity teams\n\nFor operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/\n\nRegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.",
+      "date_published": "2026-12-03T00:00:00Z",
+      "tags": [
+        "nydfs",
+        "new-york",
+        "fintech",
+        "ai",
+        "agentic-ai",
+        "rfi",
+        "consumer-protection",
+        "cybersecurity"
+      ]
+    },
+    {
       "id": "https://tg3online.github.io/regrisk-radar/#2026-12-02-occ-fdta-redesignation-part-15-payment-stablecoins",
       "url": "https://tg3online.github.io/regrisk-radar/#2026-12-02-occ-fdta-redesignation-part-15-payment-stablecoins",
       "title": "OCC final rule redesignates its Financial Data Transparency Act regulations from 12 CFR part 15 to part 49 to clear part 15 for retitling as Payment Stablecoins, effective January 4, 2027",
@@ -100,6 +117,21 @@
         "ofac",
         "iran",
         "nprm"
+      ]
+    },
+    {
+      "id": "https://tg3online.github.io/regrisk-radar/#2026-12-02-treasury-operation-economic-outcast-100-days-crypto",
+      "url": "https://tg3online.github.io/regrisk-radar/#2026-12-02-treasury-operation-economic-outcast-100-days-crypto",
+      "title": "Treasury's 100-day Operation Economic Outcast release states it has worked to immobilize cryptocurrency associated with the Iranian regime",
+      "content_text": "In a December 2, 2026 press release titled \"100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime,\" the U.S. Department of the Treasury marked 100 days since it launched the campaign against the Iranian regime and stated that \"Treasury has worked to immobilize hundreds of millions of dollars' worth of cryptocurrency associated with the regime.\" The release reports further results Treasury attributes to the operation, including more than 280 sanctioned targets. The cryptocurrency statement appears in the body of the release and not in its title.\n\nPrimary source: U.S. Treasury press release sb0701, December 2, 2026 — https://home.treasury.gov/news/press-releases/sb0701/\n\nRelevant to: crypto exchanges and custodians, payment processors, banks, sanctions compliance teams\n\nFor operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/\n\nRegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.",
+      "date_published": "2026-12-02T00:00:00Z",
+      "tags": [
+        "treasury",
+        "ofac",
+        "sanctions",
+        "iran",
+        "cryptocurrency",
+        "digital-assets"
       ]
     },
     {
