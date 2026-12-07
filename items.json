@@ -52,6 +52,28 @@
       "relevant_to": "banks and credit unions on FedNow, payment service providers, money transmitters, payments operations and compliance teams"
     },
     {
+      "id": "2026-12-04-fincen-mexc-global-funds-transmittal-effective-date-extension",
+      "date": "2026-12-04",
+      "published": "2026-12-04T00:00:00Z",
+      "issuing_body": "Financial Crimes Enforcement Network (FinCEN)",
+      "title": "FinCEN extends effective date of MEXC Global funds-transmittal prohibition to January 9, 2027",
+      "facts": "FinCEN issued an order dated December 4, 2026, titled “Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date,” signed by Acting Director Jenna H. Casanova. The order states that “The effective date of the order issued November 10, 2026, at 91 FR 72420, is extended to January 9, 2027,” a 30-day extension from the original effective date of December 10, 2026, and that “All other provisions of the November 6, 2026, Order remain unchanged.” The underlying order, published November 10, 2026 at 91 FR 72420 under section 9714(a) of the Combating Russian Money Laundering Act as amended by the National Defense Authorization Act for Fiscal Year 2022, found MEXC Global, a Seychelles-incorporated convertible virtual currency exchanger, to be a financial institution operating outside the United States of primary money laundering concern in connection with Russian illicit finance, and prohibits certain transmittals of funds involving MEXC Global by any covered financial institution. The extension document states that it was submitted to the Office of the Federal Register and was pending placement on public display, and that the version published in the Federal Register is the official document.",
+      "source_url": "https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf",
+      "source_label": "FinCEN order (PDF), “Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date”",
+      "tags": [
+        "crypto",
+        "payments",
+        "fincen",
+        "aml",
+        "special-measure",
+        "virtual-currency",
+        "effective-date"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "crypto exchanges, banks and money services businesses with virtual-asset exposure, AML and sanctions compliance teams"
+    },
+    {
       "id": "2026-12-03-cftc-nprm-retail-customer-protection-identification",
       "date": "2026-12-03",
       "published": "2026-12-03T23:05:00Z",
@@ -227,6 +249,27 @@
       "source_type": "primary_source",
       "primary_source_status": "retrieved",
       "relevant_to": "crypto exchanges and custodians, payment processors, banks, sanctions compliance teams"
+    },
+    {
+      "id": "2026-12-02-occ-interpretive-letter-1199-venture-capital-fund-investments",
+      "date": "2026-12-02",
+      "published": "2026-12-02T00:00:00Z",
+      "issuing_body": "Office of the Comptroller of the Currency (OCC)",
+      "title": "OCC publishes Interpretive Letter 1199 on national bank investments in venture capital funds and rescinds Bulletin 2021-54",
+      "facts": "In News Release 2026-110, dated December 2, 2026 and titled “OCC Clarifies Bank Authority to Invest in Venture Capital Funds,” the OCC stated that it confirmed national banks have authority to invest in certain venture capital funds and published Interpretive Letter 1199, which discusses when a national bank may make a non-controlling investment in a venture capital fund, “such as one that invests in financial technology companies.” The release states that, beyond the OCC’s non-controlling investment regulation, “a national bank must ensure that there are no other legal impediments to the investment.” OCC Bulletin 2026-62 of the same date, addressed to chief executive officers of all national banks, federal savings associations, and federal branches and agencies, states that under 12 CFR 5.36(e)-(f) such an investment must be convenient and useful to the bank’s business and not a mere passive investment unrelated to banking, and names section 13 of the Bank Holding Company Act (the Volcker Rule) as an example of another possible legal impediment. The bulletin states: “This bulletin rescinds OCC Bulletin 2021-54, ‘Investments: Venture Capital Funds,’ issued on November 23, 2021.” No effective date, deadline or comment period is printed on either document.",
+      "source_url": "https://www.occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-110.html",
+      "source_label": "OCC News Release 2026-110",
+      "tags": [
+        "fintech",
+        "banking",
+        "occ",
+        "bank-powers",
+        "guidance",
+        "venture-capital"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "national banks and federal savings associations, bank-fintech investors, venture funds with bank investors"
     },
     {
       "id": "2026-12-02-frb-regulation-j-fednow-intermediary-banks-final-rule",

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T22:48:41Z",
+  "generated": "2026-12-07T22:53:09Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 504,
+  "count": 506,
   "items": [
     {
       "id": "2026-12-04-cftc-final-rule-event-contracts-enumerated-activities",
@@ -45,6 +45,28 @@
         "payments",
         "final-rule",
         "federal-register"
+      ]
+    },
+    {
+      "id": "2026-12-04-fincen-mexc-global-funds-transmittal-effective-date-extension",
+      "date": "2026-12-04",
+      "published": "2026-12-04T00:00:00Z",
+      "title": "FinCEN extends effective date of MEXC Global funds-transmittal prohibition to January 9, 2027",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-04-fincen-mexc-global-funds-transmittal-effective-date-extension",
+      "issuing_body": "Financial Crimes Enforcement Network (FinCEN)",
+      "source_url": "https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf",
+      "source_label": "FinCEN order (PDF), “Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date”",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "crypto exchanges, banks and money services businesses with virtual-asset exposure, AML and sanctions compliance teams",
+      "tags": [
+        "crypto",
+        "payments",
+        "fincen",
+        "aml",
+        "special-measure",
+        "virtual-currency",
+        "effective-date"
       ]
     },
     {
@@ -222,6 +244,27 @@
         "iran",
         "cryptocurrency",
         "digital-assets"
+      ]
+    },
+    {
+      "id": "2026-12-02-occ-interpretive-letter-1199-venture-capital-fund-investments",
+      "date": "2026-12-02",
+      "published": "2026-12-02T00:00:00Z",
+      "title": "OCC publishes Interpretive Letter 1199 on national bank investments in venture capital funds and rescinds Bulletin 2021-54",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-02-occ-interpretive-letter-1199-venture-capital-fund-investments",
+      "issuing_body": "Office of the Comptroller of the Currency (OCC)",
+      "source_url": "https://www.occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-110.html",
+      "source_label": "OCC News Release 2026-110",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "national banks and federal savings associations, bank-fintech investors, venture funds with bank investors",
+      "tags": [
+        "fintech",
+        "banking",
+        "occ",
+        "bank-powers",
+        "guidance",
+        "venture-capital"
       ]
     },
     {
