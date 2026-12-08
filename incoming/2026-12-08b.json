@@ -1,0 +1,30 @@
+{
+  "_note": "RegRisk Radar drop file - 2026-12-08 PM (evening) run. 'b' suffix per RADAR.md. 1 entry. Facts-only, public-safe fields only; no gated fields.",
+  "entries": [
+    {
+      "id": "2026-12-08-sec-nprm-broker-dealer-financial-responsibility-crypto-assets",
+      "date": "2026-12-08",
+      "published": "2026-12-08T22:41:48Z",
+      "issuing_body": "U.S. Securities and Exchange Commission",
+      "title": "SEC proposes amendments to broker-dealer financial responsibility rules for crypto assets, plus a new customer protection rule for non-security crypto assets",
+      "facts": "On December 8, 2026 the Securities and Exchange Commission announced, in press release 2026-126, that it \"today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework\" for the application of the broker-dealer financial responsibility requirements to \"tokenized securities and non-security crypto assets.\" According to the announcement, the proposal \"would update the net capital, customer protection, books and records, reporting, notification, and securities count rules,\" and \"would also establish a customer protection rule specifically for non-security crypto assets.\" The announcement states that the proposal would \"clarify how these broker-dealer financial responsibility rules apply to tokenized securities and non-security crypto assets\" and would \"reduce existing regulatory uncertainty that may have deterred market participants.\" On timing, it states: \"The public comment period will remain open for 60 days following the publication of the proposing release in the Federal Register.\" The announcement carries no Federal Register publication date, citation or RIN, so the comment period is expressed relative to publication rather than as a calendar date. The proposing release is posted at https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf.",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "source_label": "SEC press release 2026-126 (sec.gov)",
+      "tags": [
+        "crypto",
+        "fintech",
+        "sec",
+        "nprm",
+        "broker-dealer",
+        "custody",
+        "net-capital",
+        "customer-protection",
+        "tokenized-securities",
+        "comment-deadline"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "broker-dealers, crypto custodians and trading platforms, tokenized-securities issuers, exchanges"
+    }
+  ]
+}
