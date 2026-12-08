@@ -1,8 +1,33 @@
 {
-  "generated": "2026-12-07T22:53:09Z",
+  "generated": "2026-12-08T22:45:39Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 506,
+  "count": 507,
   "items": [
+    {
+      "id": "2026-12-08-sec-nprm-broker-dealer-financial-responsibility-crypto-assets",
+      "date": "2026-12-08",
+      "published": "2026-12-08T22:41:48Z",
+      "title": "SEC proposes amendments to broker-dealer financial responsibility rules for crypto assets, plus a new customer protection rule for non-security crypto assets",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-08-sec-nprm-broker-dealer-financial-responsibility-crypto-assets",
+      "issuing_body": "U.S. Securities and Exchange Commission",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "source_label": "SEC press release 2026-126 (sec.gov)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "broker-dealers, crypto custodians and trading platforms, tokenized-securities issuers, exchanges",
+      "tags": [
+        "crypto",
+        "fintech",
+        "sec",
+        "nprm",
+        "broker-dealer",
+        "custody",
+        "net-capital",
+        "customer-protection",
+        "tokenized-securities",
+        "comment-deadline"
+      ]
+    },
     {
       "id": "2026-12-04-cftc-final-rule-event-contracts-enumerated-activities",
       "date": "2026-12-04",

@@ -5,8 +5,24 @@
     <link>https://tg3online.github.io/regrisk-radar/</link>
     <description>Daily facts-only regulatory radar — crypto, gaming, payments &amp; fintech. Verified against primary sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 22:53:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:45:39 +0000</lastBuildDate>
     <atom:link href="https://tg3online.github.io/regrisk-radar/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>SEC proposes amendments to broker-dealer financial responsibility rules for crypto assets, plus a new customer protection rule for non-security crypto assets</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-08-sec-nprm-broker-dealer-financial-responsibility-crypto-assets</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-08-sec-nprm-broker-dealer-financial-responsibility-crypto-assets</guid>
+      <pubDate>Tue, 08 Dec 2026 22:41:48 +0000</pubDate>
+      <category>U.S. Securities and Exchange Commission</category>
+      <description>On December 8, 2026 the Securities and Exchange Commission announced, in press release 2026-126, that it &quot;today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework&quot; for the application of the broker-dealer financial responsibility requirements to &quot;tokenized securities and non-security crypto assets.&quot; According to the announcement, the proposal &quot;would update the net capital, customer protection, books and records, reporting, notification, and securities count rules,&quot; and &quot;would also establish a customer protection rule specifically for non-security crypto assets.&quot; The announcement states that the proposal would &quot;clarify how these broker-dealer financial responsibility rules apply to tokenized securities and non-security crypto assets&quot; and would &quot;reduce existing regulatory uncertainty that may have deterred market participants.&quot; On timing, it states: &quot;The public comment period will remain open for 60 days following the publication of the proposing release in the Federal Register.&quot; The announcement carries no Federal Register publication date, citation or RIN, so the comment period is expressed relative to publication rather than as a calendar date. The proposing release is posted at https://www.sec.gov/files/rules/proposed/2026/34-107081.pdf.
+
+Primary source: SEC press release 2026-126 (sec.gov) — https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets
+
+Relevant to: broker-dealers, crypto custodians and trading platforms, tokenized-securities issuers, exchanges
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
     <item>
       <title>CFTC approves final rule setting a public-interest framework for event contracts involving enumerated activities</title>
       <link>https://tg3online.github.io/regrisk-radar/#2026-12-04-cftc-final-rule-event-contracts-enumerated-activities</link>
