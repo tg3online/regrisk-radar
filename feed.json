@@ -6,6 +6,40 @@
   "description": "Daily facts-only regulatory radar — crypto, gaming, payments & fintech. Verified against primary sources.",
   "items": [
     {
+      "id": "https://tg3online.github.io/regrisk-radar/#2026-12-09-cftc-prediction-markets-public-interest-fr-publication",
+      "url": "https://tg3online.github.io/regrisk-radar/#2026-12-09-cftc-prediction-markets-public-interest-fr-publication",
+      "title": "CFTC prediction-markets public-interest rule published in the Federal Register, effective February 8, 2027",
+      "content_text": "The CFTC final rule \"Prediction Markets; Public Interest Determinations\" was published in the Federal Register on December 9, 2026 as document 2026-25000 (RIN 3038-AF65, 17 CFR part 40). The rule's DATES section states: \"The final rule is effective February 8, 2027.\" The rule's summary states that the Commission is adopting amendments specifying the types of event contracts that may be subject to a determination that they are contrary to the public interest, setting out factors for that determination, adding a definition of the term \"gaming\", and adding a rule addressing when event contracts \"involve\" an underlying activity. The Commission approved the rule on December 4, 2026; CFTC release 9334-26 states that it amends CFTC Regulation 40.11 and adds Appendix F to part 40, and that contracts found contrary to the public interest \"may not be listed for trading or accepted for clearing\" on a CFTC-registered entity.\n\nPrimary source: Federal Register final rule, document 2026-25000, December 9, 2026 (GPO PDF) — https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-25000.pdf\n\nRelevant to: prediction-market platforms, designated contract markets, derivatives clearing organizations, sportsbooks, exchanges listing event contracts\n\nFor operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/\n\nRegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.",
+      "date_published": "2026-12-09T10:54:41Z",
+      "tags": [
+        "cftc",
+        "final-rule",
+        "prediction-markets",
+        "event-contracts",
+        "gaming",
+        "public-interest-determination",
+        "federal-register",
+        "effective-date"
+      ]
+    },
+    {
+      "id": "https://tg3online.github.io/regrisk-radar/#2026-12-09-ncua-ppsi-stablecoin-officials-system-of-records",
+      "url": "https://tg3online.github.io/regrisk-radar/#2026-12-09-ncua-ppsi-stablecoin-officials-system-of-records",
+      "title": "NCUA creates a records system to vet prospective permitted payment stablecoin issuer officials under the GENIUS Act, comments due January 8, 2027",
+      "content_text": "The National Credit Union Administration published a notice of a new Privacy Act system of records in the Federal Register on December 9, 2026 as document 2026-24947, under the action heading \"Notice of a new system of records\". The system is the \"Prospective Permitted Payment Stablecoin Issuer (PPSI) Officials System, NCUA-30\". The notice states that NCUA will collect information to meet its obligations under the \"Guiding and Establishing National Innovation for U.S. Stablecoins Act\" (GENIUS Act), cited in the notice at 12 U.S.C. 5901 et seq., in order to evaluate the competence, experience and integrity of officers, directors and principal shareholders of prospective and licensed permitted payment stablecoin issuers and, as needed, of their parent federally insured credit unions. The notice states that the system \"will be effective immediately\", that written comments are due \"on or before January 8, 2027\", and that routine uses take effect January 8, 2027.\n\nPrimary source: Federal Register notice, document 2026-24947, December 9, 2026 (GPO PDF) — https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24947.pdf\n\nRelevant to: stablecoin issuers, federally insured credit unions, payment companies seeking permitted payment stablecoin issuer status\n\nFor operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/\n\nRegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.",
+      "date_published": "2026-12-09T10:54:41Z",
+      "tags": [
+        "ncua",
+        "genius-act",
+        "stablecoins",
+        "permitted-payment-stablecoin-issuer",
+        "privacy-act",
+        "system-of-records",
+        "federal-register",
+        "comment-deadline"
+      ]
+    },
+    {
       "id": "https://tg3online.github.io/regrisk-radar/#2026-12-08-sec-nprm-broker-dealer-financial-responsibility-crypto-assets",
       "url": "https://tg3online.github.io/regrisk-radar/#2026-12-08-sec-nprm-broker-dealer-financial-responsibility-crypto-assets",
       "title": "SEC proposes amendments to broker-dealer financial responsibility rules for crypto assets, plus a new customer protection rule for non-security crypto assets",

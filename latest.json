@@ -1,8 +1,54 @@
 {
-  "generated": "2026-12-08T22:45:39Z",
+  "generated": "2026-12-09T11:01:16Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 507,
+  "count": 509,
   "items": [
+    {
+      "id": "2026-12-09-cftc-prediction-markets-public-interest-fr-publication",
+      "date": "2026-12-09",
+      "published": "2026-12-09T10:54:41Z",
+      "title": "CFTC prediction-markets public-interest rule published in the Federal Register, effective February 8, 2027",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-09-cftc-prediction-markets-public-interest-fr-publication",
+      "issuing_body": "Commodity Futures Trading Commission (CFTC)",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-25000.pdf",
+      "source_label": "Federal Register final rule, document 2026-25000, December 9, 2026 (GPO PDF)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, designated contract markets, derivatives clearing organizations, sportsbooks, exchanges listing event contracts",
+      "tags": [
+        "cftc",
+        "final-rule",
+        "prediction-markets",
+        "event-contracts",
+        "gaming",
+        "public-interest-determination",
+        "federal-register",
+        "effective-date"
+      ]
+    },
+    {
+      "id": "2026-12-09-ncua-ppsi-stablecoin-officials-system-of-records",
+      "date": "2026-12-09",
+      "published": "2026-12-09T10:54:41Z",
+      "title": "NCUA creates a records system to vet prospective permitted payment stablecoin issuer officials under the GENIUS Act, comments due January 8, 2027",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-09-ncua-ppsi-stablecoin-officials-system-of-records",
+      "issuing_body": "National Credit Union Administration (NCUA)",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24947.pdf",
+      "source_label": "Federal Register notice, document 2026-24947, December 9, 2026 (GPO PDF)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "stablecoin issuers, federally insured credit unions, payment companies seeking permitted payment stablecoin issuer status",
+      "tags": [
+        "ncua",
+        "genius-act",
+        "stablecoins",
+        "permitted-payment-stablecoin-issuer",
+        "privacy-act",
+        "system-of-records",
+        "federal-register",
+        "comment-deadline"
+      ]
+    },
     {
       "id": "2026-12-08-sec-nprm-broker-dealer-financial-responsibility-crypto-assets",
       "date": "2026-12-08",
