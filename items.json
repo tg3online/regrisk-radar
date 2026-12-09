@@ -8,6 +8,26 @@
   },
   "items": [
     {
+      "id": "2026-12-09-ofac-cjng-money-exchange-business-designation",
+      "date": "2026-12-09",
+      "published": "2026-12-09T22:58:00Z",
+      "issuing_body": "Treasury/OFAC",
+      "title": "OFAC designates a Jalisco-based money exchange business among CJNG-linked individuals and entities",
+      "facts": "The Office of Foreign Assets Control's Recent Actions listing dated December 9, 2026, titled \"Counter Terrorism and Counter Narcotics Designations\", adds 23 individuals and 10 entities to the Specially Designated Nationals List and updates one existing entry, under programs including SDGT and ILLICIT-DRUGS-EO14059. Among the designated entities is Centro Cambiario Tio Sam S.A. de C.V. Treasury release sb0708 of the same date states that \"Medrano owns Jalisco-based money exchange business, Centro Cambiario Tio Sam S.A. de C.V.\" and that \"OFAC designated Centro Cambiario Tio Sam S.A. de C.V. and Siderco S.A. de C.V. pursuant to E.O. 14059 and E.O. 13224\". The release's Sanctions Implications section states that \"financial institutions and other persons may risk exposure to sanctions for engaging in certain transactions\", and that OFAC can prohibit or impose strict conditions on opening or maintaining a correspondent account in the United States. The SDN entries for this action list no digital currency address identifiers.",
+      "source_url": "https://ofac.treasury.gov/recent-actions/20261209",
+      "source_label": "OFAC Recent Actions, December 9, 2026 (U.S. Department of the Treasury)",
+      "tags": [
+        "ofac",
+        "sanctions",
+        "payments",
+        "money-services-business",
+        "us-federal"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment processors, money services businesses, remittance providers, banks with Mexico corridor exposure"
+    },
+    {
       "id": "2026-12-09-cftc-prediction-markets-public-interest-fr-publication",
       "date": "2026-12-09",
       "published": "2026-12-09T10:54:41Z",

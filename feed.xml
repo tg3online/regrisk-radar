@@ -5,8 +5,24 @@
     <link>https://tg3online.github.io/regrisk-radar/</link>
     <description>Daily facts-only regulatory radar — crypto, gaming, payments &amp; fintech. Verified against primary sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:01:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:45:58 +0000</lastBuildDate>
     <atom:link href="https://tg3online.github.io/regrisk-radar/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OFAC designates a Jalisco-based money exchange business among CJNG-linked individuals and entities</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-09-ofac-cjng-money-exchange-business-designation</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-09-ofac-cjng-money-exchange-business-designation</guid>
+      <pubDate>Wed, 09 Dec 2026 22:58:00 +0000</pubDate>
+      <category>Treasury/OFAC</category>
+      <description>The Office of Foreign Assets Control&#x27;s Recent Actions listing dated December 9, 2026, titled &quot;Counter Terrorism and Counter Narcotics Designations&quot;, adds 23 individuals and 10 entities to the Specially Designated Nationals List and updates one existing entry, under programs including SDGT and ILLICIT-DRUGS-EO14059. Among the designated entities is Centro Cambiario Tio Sam S.A. de C.V. Treasury release sb0708 of the same date states that &quot;Medrano owns Jalisco-based money exchange business, Centro Cambiario Tio Sam S.A. de C.V.&quot; and that &quot;OFAC designated Centro Cambiario Tio Sam S.A. de C.V. and Siderco S.A. de C.V. pursuant to E.O. 14059 and E.O. 13224&quot;. The release&#x27;s Sanctions Implications section states that &quot;financial institutions and other persons may risk exposure to sanctions for engaging in certain transactions&quot;, and that OFAC can prohibit or impose strict conditions on opening or maintaining a correspondent account in the United States. The SDN entries for this action list no digital currency address identifiers.
+
+Primary source: OFAC Recent Actions, December 9, 2026 (U.S. Department of the Treasury) — https://ofac.treasury.gov/recent-actions/20261209
+
+Relevant to: payment processors, money services businesses, remittance providers, banks with Mexico corridor exposure
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
     <item>
       <title>CFTC prediction-markets public-interest rule published in the Federal Register, effective February 8, 2027</title>
       <link>https://tg3online.github.io/regrisk-radar/#2026-12-09-cftc-prediction-markets-public-interest-fr-publication</link>

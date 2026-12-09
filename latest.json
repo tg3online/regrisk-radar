@@ -1,8 +1,28 @@
 {
-  "generated": "2026-12-09T11:01:16Z",
+  "generated": "2026-12-09T22:45:58Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 509,
+  "count": 510,
   "items": [
+    {
+      "id": "2026-12-09-ofac-cjng-money-exchange-business-designation",
+      "date": "2026-12-09",
+      "published": "2026-12-09T22:58:00Z",
+      "title": "OFAC designates a Jalisco-based money exchange business among CJNG-linked individuals and entities",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-09-ofac-cjng-money-exchange-business-designation",
+      "issuing_body": "Treasury/OFAC",
+      "source_url": "https://ofac.treasury.gov/recent-actions/20261209",
+      "source_label": "OFAC Recent Actions, December 9, 2026 (U.S. Department of the Treasury)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment processors, money services businesses, remittance providers, banks with Mexico corridor exposure",
+      "tags": [
+        "ofac",
+        "sanctions",
+        "payments",
+        "money-services-business",
+        "us-federal"
+      ]
+    },
     {
       "id": "2026-12-09-cftc-prediction-markets-public-interest-fr-publication",
       "date": "2026-12-09",
