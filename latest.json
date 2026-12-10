@@ -1,8 +1,53 @@
 {
-  "generated": "2026-12-09T22:45:58Z",
+  "generated": "2026-12-10T11:06:24Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 510,
+  "count": 512,
   "items": [
+    {
+      "id": "2026-12-10-dol-ebsa-erisa-prudence-safe-harbor-designated-investment-alternatives",
+      "date": "2026-12-10",
+      "published": "2026-12-10T00:00:00Z",
+      "title": "Labor Department finalizes an ERISA prudence safe harbor for plan investment menus, with alternative assets defined to include vehicles investing in digital assets",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-10-dol-ebsa-erisa-prudence-safe-harbor-designated-investment-alternatives",
+      "issuing_body": "U.S. Department of Labor, Employee Benefits Security Administration",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25049.htm",
+      "source_label": "Federal Register via GovInfo - 91 FR 81280, FR Doc. 2026-25049 (final rule)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "crypto asset managers, digital-asset fund sponsors, retirement plan providers and recordkeepers",
+      "tags": [
+        "crypto",
+        "digital-assets",
+        "retirement-plans",
+        "erisa",
+        "dol",
+        "final-rule",
+        "effective-date"
+      ]
+    },
+    {
+      "id": "2026-12-10-cfpb-regulation-z-2027-annual-threshold-adjustments",
+      "date": "2026-12-10",
+      "published": "2026-12-10T00:00:00Z",
+      "title": "CFPB sets Regulation Z annual dollar thresholds for 2027, leaving the credit-card minimum interest charge unchanged",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-10-cfpb-regulation-z-2027-annual-threshold-adjustments",
+      "issuing_body": "Consumer Financial Protection Bureau",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25165.htm",
+      "source_label": "Federal Register via GovInfo - 91 FR 80837, FR Doc. 2026-25165 (final rule)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "card issuers, consumer lenders, fintech lending and BNPL platforms",
+      "tags": [
+        "payments",
+        "fintech",
+        "consumer-credit",
+        "credit-cards",
+        "regulation-z",
+        "cfpb",
+        "final-rule",
+        "effective-date"
+      ]
+    },
     {
       "id": "2026-12-09-ofac-cjng-money-exchange-business-designation",
       "date": "2026-12-09",

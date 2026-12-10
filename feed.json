@@ -6,6 +6,39 @@
   "description": "Daily facts-only regulatory radar — crypto, gaming, payments & fintech. Verified against primary sources.",
   "items": [
     {
+      "id": "https://tg3online.github.io/regrisk-radar/#2026-12-10-dol-ebsa-erisa-prudence-safe-harbor-designated-investment-alternatives",
+      "url": "https://tg3online.github.io/regrisk-radar/#2026-12-10-dol-ebsa-erisa-prudence-safe-harbor-designated-investment-alternatives",
+      "title": "Labor Department finalizes an ERISA prudence safe harbor for plan investment menus, with alternative assets defined to include vehicles investing in digital assets",
+      "content_text": "The Department of Labor's Employee Benefits Security Administration published a final rule, \"Fiduciary Duties in Selecting Designated Investment Alternatives\" (RIN 1210-AC38, 29 CFR Part 2550), in the Federal Register on December 10, 2026 as FR Doc. 2026-25049, beginning at 91 FR 81280. The ACTION line reads \"Final rule\" and the DATES section states: \"This final rule is effective February 16, 2027.\" The rule addresses the ERISA section 404(a)(1)(B) duty of prudence in selecting designated investment alternatives for participant-directed individual account plans, \"including asset allocation funds that hold alternative assets.\" The preamble's list of alternative assets, quoted from Executive Order 14330, includes \"holdings in actively managed investment vehicles that are investing in digital assets,\" and the preamble states at 91 FR 81284 that digital assets include \"cryptocurrencies such as Bitcoin and other tokens.\" The preamble also states that the rule creates no per se rule for vehicles investing in digital assets, and describes paragraph (c) as providing that ERISA \"does not require or restrict any specific type of designated investment alternative\" except where the alternative would be illegal.\n\nPrimary source: Federal Register via GovInfo - 91 FR 81280, FR Doc. 2026-25049 (final rule) — https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25049.htm\n\nRelevant to: crypto asset managers, digital-asset fund sponsors, retirement plan providers and recordkeepers\n\nFor operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/\n\nRegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "tags": [
+        "crypto",
+        "digital-assets",
+        "retirement-plans",
+        "erisa",
+        "dol",
+        "final-rule",
+        "effective-date"
+      ]
+    },
+    {
+      "id": "https://tg3online.github.io/regrisk-radar/#2026-12-10-cfpb-regulation-z-2027-annual-threshold-adjustments",
+      "url": "https://tg3online.github.io/regrisk-radar/#2026-12-10-cfpb-regulation-z-2027-annual-threshold-adjustments",
+      "title": "CFPB sets Regulation Z annual dollar thresholds for 2027, leaving the credit-card minimum interest charge unchanged",
+      "content_text": "The Consumer Financial Protection Bureau published a final rule, \"Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)\" (12 CFR Part 1026), in the Federal Register on December 10, 2026 as FR Doc. 2026-25165 at 91 FR 80837-80844. The ACTION line reads \"Final rule; official interpretation\" and the DATES section states: \"This final rule is effective January 1, 2027.\" The rule revises the annual dollar amounts for Truth in Lending Act provisions, including HOEPA and Dodd-Frank Act provisions, based on the Consumer Price Index as of June 1, 2026. The credit-card minimum interest charge \"will remain unchanged at $1.00 for the year 2027,\" the HOEPA \"total loan amount threshold figure is $28,643,\" and \"the adjusted points-and-fees dollar trigger under Sec. 1026.32(a)(1)(ii)(B) is $1,432.\"\n\nPrimary source: Federal Register via GovInfo - 91 FR 80837, FR Doc. 2026-25165 (final rule) — https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25165.htm\n\nRelevant to: card issuers, consumer lenders, fintech lending and BNPL platforms\n\nFor operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/\n\nRegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.",
+      "date_published": "2026-12-10T00:00:00Z",
+      "tags": [
+        "payments",
+        "fintech",
+        "consumer-credit",
+        "credit-cards",
+        "regulation-z",
+        "cfpb",
+        "final-rule",
+        "effective-date"
+      ]
+    },
+    {
       "id": "https://tg3online.github.io/regrisk-radar/#2026-12-09-ofac-cjng-money-exchange-business-designation",
       "url": "https://tg3online.github.io/regrisk-radar/#2026-12-09-ofac-cjng-money-exchange-business-designation",
       "title": "OFAC designates a Jalisco-based money exchange business among CJNG-linked individuals and entities",
