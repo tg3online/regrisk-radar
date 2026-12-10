@@ -5,7 +5,7 @@
     <link>https://tg3online.github.io/regrisk-radar/</link>
     <description>Daily facts-only regulatory radar — crypto, gaming, payments &amp; fintech. Verified against primary sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:06:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:50:41 +0000</lastBuildDate>
     <atom:link href="https://tg3online.github.io/regrisk-radar/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Labor Department finalizes an ERISA prudence safe harbor for plan investment menus, with alternative assets defined to include vehicles investing in digital assets</title>
@@ -34,6 +34,22 @@ RegRisk Radar is regulatory-risk intelligence provided for general informational
 Primary source: Federal Register via GovInfo - 91 FR 80837, FR Doc. 2026-25165 (final rule) — https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25165.htm
 
 Relevant to: card issuers, consumer lenders, fintech lending and BNPL platforms
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>SEC proposes recordkeeping-rule amendments and an off-channel communications safe harbor; proposing release includes a section on using crypto networks as a source for derived records</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-10-sec-recordkeeping-crypto-networks-proposal</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-10-sec-recordkeeping-crypto-networks-proposal</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>U.S. Securities and Exchange Commission</category>
+      <description>SEC press release 2026-127, dated December 10, 2026, states that the Commission &quot;today proposed amendments to modernize the recordkeeping rule&quot; under the Investment Advisers Act of 1940. According to the release, the proposed amendments would narrow the scope of written communications advisers must make and maintain as records, &quot;permit advisers to satisfy recordkeeping obligations by assembling data or information into a usable format&quot; and promptly providing it to the Commission upon request, update the electronic records storage provision, and &quot;explicitly permit advisers to outsource recordkeeping functions to third-party service providers.&quot; The release states the proposal &quot;contains a carefully targeted “safe harbor” for certain “off-channel communications”&quot; that would be available to investment advisers, broker-dealers, security-based swap entities, municipal advisors and nationally recognized statistical rating organizations that adopt and implement policies and procedures reasonably designed to detect and prevent off-channel communications and satisfy the proposal&#x27;s other conditions. The release states that &quot;The public comment period will remain open for 60 days after publication in the Federal Register.&quot; The proposing release cover reads &quot;Release Nos. 34-107098; IA-7044; File No. S7-2026-42&quot; and &quot;RIN 3235-AN66.&quot; The proposing release&#x27;s table of contents lists a section titled &quot;Use of Crypto Networks as Source for Derived Records&quot; at printed page 137, and its discussion of developments affecting advisers&#x27; recordkeeping obligations refers to &quot;blockchain or other distributed ledger technology networks (“crypto networks”) containing a log of transactions.&quot; The text of that section was not retrieved.
+
+Primary source: SEC Press Release 2026-127 (December 10, 2026) — https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel
+
+Relevant to: investment advisers and broker-dealers with digital-asset activity, crypto trading platforms, compliance and recordkeeping teams
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 

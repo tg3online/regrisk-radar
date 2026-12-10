@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T11:06:24Z",
+  "generated": "2026-12-10T22:50:42Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 512,
+  "count": 513,
   "items": [
     {
       "id": "2026-12-10-dol-ebsa-erisa-prudence-safe-harbor-designated-investment-alternatives",
@@ -46,6 +46,28 @@
         "cfpb",
         "final-rule",
         "effective-date"
+      ]
+    },
+    {
+      "id": "2026-12-10-sec-recordkeeping-crypto-networks-proposal",
+      "date": "2026-12-10",
+      "published": "2026-12-10T00:00:00Z",
+      "title": "SEC proposes recordkeeping-rule amendments and an off-channel communications safe harbor; proposing release includes a section on using crypto networks as a source for derived records",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-10-sec-recordkeeping-crypto-networks-proposal",
+      "issuing_body": "U.S. Securities and Exchange Commission",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "source_label": "SEC Press Release 2026-127 (December 10, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "investment advisers and broker-dealers with digital-asset activity, crypto trading platforms, compliance and recordkeeping teams",
+      "tags": [
+        "sec",
+        "proposed-rule",
+        "recordkeeping",
+        "crypto",
+        "investment-advisers",
+        "broker-dealers",
+        "comment-period"
       ]
     },
     {

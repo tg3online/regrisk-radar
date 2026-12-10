@@ -53,6 +53,28 @@
       "relevant_to": "card issuers, consumer lenders, fintech lending and BNPL platforms"
     },
     {
+      "id": "2026-12-10-sec-recordkeeping-crypto-networks-proposal",
+      "date": "2026-12-10",
+      "published": "2026-12-10T00:00:00Z",
+      "issuing_body": "U.S. Securities and Exchange Commission",
+      "title": "SEC proposes recordkeeping-rule amendments and an off-channel communications safe harbor; proposing release includes a section on using crypto networks as a source for derived records",
+      "facts": "SEC press release 2026-127, dated December 10, 2026, states that the Commission \"today proposed amendments to modernize the recordkeeping rule\" under the Investment Advisers Act of 1940. According to the release, the proposed amendments would narrow the scope of written communications advisers must make and maintain as records, \"permit advisers to satisfy recordkeeping obligations by assembling data or information into a usable format\" and promptly providing it to the Commission upon request, update the electronic records storage provision, and \"explicitly permit advisers to outsource recordkeeping functions to third-party service providers.\" The release states the proposal \"contains a carefully targeted “safe harbor” for certain “off-channel communications”\" that would be available to investment advisers, broker-dealers, security-based swap entities, municipal advisors and nationally recognized statistical rating organizations that adopt and implement policies and procedures reasonably designed to detect and prevent off-channel communications and satisfy the proposal's other conditions. The release states that \"The public comment period will remain open for 60 days after publication in the Federal Register.\" The proposing release cover reads \"Release Nos. 34-107098; IA-7044; File No. S7-2026-42\" and \"RIN 3235-AN66.\" The proposing release's table of contents lists a section titled \"Use of Crypto Networks as Source for Derived Records\" at printed page 137, and its discussion of developments affecting advisers' recordkeeping obligations refers to \"blockchain or other distributed ledger technology networks (“crypto networks”) containing a log of transactions.\" The text of that section was not retrieved.",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "source_label": "SEC Press Release 2026-127 (December 10, 2026)",
+      "tags": [
+        "sec",
+        "proposed-rule",
+        "recordkeeping",
+        "crypto",
+        "investment-advisers",
+        "broker-dealers",
+        "comment-period"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "investment advisers and broker-dealers with digital-asset activity, crypto trading platforms, compliance and recordkeeping teams"
+    },
+    {
       "id": "2026-12-09-ofac-cjng-money-exchange-business-designation",
       "date": "2026-12-09",
       "published": "2026-12-09T22:58:00Z",
