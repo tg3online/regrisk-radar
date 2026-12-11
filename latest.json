@@ -1,8 +1,75 @@
 {
-  "generated": "2026-12-10T22:50:42Z",
+  "generated": "2026-12-11T11:05:43Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 513,
+  "count": 516,
   "items": [
+    {
+      "id": "2026-12-11-fdic-genius-act-payment-stablecoin-final-rule-board-agenda",
+      "date": "2026-12-11",
+      "published": "2026-12-11T11:02:00Z",
+      "title": "FDIC Board agenda for December 10, 2026 carried a GENIUS Act payment-stablecoin final rule; trade coverage reports the Board approved it",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-11-fdic-genius-act-payment-stablecoin-final-rule-board-agenda",
+      "issuing_body": "FDIC",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25188/sunshine-act-meetings-notice-of-meeting-to-be-held-with-less-than-seven-days-advance-notice",
+      "source_label": "Federal Register - FDIC Sunshine Act meeting notice, 91 FR 81496 (Dec. 11, 2026)",
+      "source_type": "mixed",
+      "primary_source_status": "retrieved",
+      "relevant_to": "banks and bank subsidiaries issuing payment stablecoins, stablecoin issuers, payment processors",
+      "tags": [
+        "fdic",
+        "stablecoin",
+        "payment-stablecoins",
+        "genius-act",
+        "final-rule",
+        "payments",
+        "crypto"
+      ]
+    },
+    {
+      "id": "2026-12-11-nevada-scotus-cert-nadex-crypto-com-sports-event-contracts",
+      "date": "2026-12-11",
+      "published": "2026-12-11T11:02:00Z",
+      "title": "Nevada state respondents urge the U.S. Supreme Court to grant review in No. 26-344 on whether the Commodity Exchange Act preempts state law for sports event contracts",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-11-nevada-scotus-cert-nadex-crypto-com-sports-event-contracts",
+      "issuing_body": "Nevada Gaming Control Board and Nevada Attorney General (U.S. Supreme Court filing)",
+      "source_url": "https://www.supremecourt.gov/DocketPDF/26/26-344/434815/20261207163727539_26-344%20-%20CDNA%20v.%20Nevada%20-%20Brief%20for%20State%20Respondents.pdf",
+      "source_label": "U.S. Supreme Court docket No. 26-344 - Brief for the State Respondents",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, sportsbooks, exchanges offering sports event contracts",
+      "tags": [
+        "gaming",
+        "prediction-markets",
+        "event-contracts",
+        "sports-event-contracts",
+        "scotus",
+        "preemption",
+        "commodity-exchange-act",
+        "nevada"
+      ]
+    },
+    {
+      "id": "2026-12-11-fsoc-nonbank-designation-guidance-2026-annual-report",
+      "date": "2026-12-11",
+      "published": "2026-12-11T11:02:00Z",
+      "title": "FSOC issues interpretive guidance replacing its nonbank financial company designations guidance and approves its 2026 annual report",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-11-fsoc-nonbank-designation-guidance-2026-annual-report",
+      "issuing_body": "U.S. Treasury / Financial Stability Oversight Council",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0710",
+      "source_label": "U.S. Department of the Treasury press release, FSOC (Dec. 10, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "nonbank financial companies, fintech lenders, payment companies",
+      "tags": [
+        "fsoc",
+        "treasury",
+        "nonbank-designation",
+        "dodd-frank",
+        "fintech",
+        "digital-assets",
+        "genius-act"
+      ]
+    },
     {
       "id": "2026-12-10-dol-ebsa-erisa-prudence-safe-harbor-designated-investment-alternatives",
       "date": "2026-12-10",

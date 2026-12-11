@@ -8,6 +8,73 @@
   },
   "items": [
     {
+      "id": "2026-12-11-fdic-genius-act-payment-stablecoin-final-rule-board-agenda",
+      "date": "2026-12-11",
+      "published": "2026-12-11T11:02:00Z",
+      "issuing_body": "FDIC",
+      "title": "FDIC Board agenda for December 10, 2026 carried a GENIUS Act payment-stablecoin final rule; trade coverage reports the Board approved it",
+      "facts": "An FDIC Sunshine Act notice published in the Federal Register on December 11, 2026 (document 2026-25188, 91 FR 81496) announced a Board meeting at 10:00 a.m. on December 10, 2026, and listed as Discussion Agenda item 2: \"Final Rule: Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions.\" The notice was filed December 9, 2026 and dated December 8, 2026. It records the meeting and its agenda and does not record an outcome. Two independent bylined trade and industry outlets report that the Board approved the final rule at that meeting, that the rule takes effect on January 18, 2027, and that FDIC insurance on an issuer's reserve deposits does not pass through to stablecoin holders. The FDIC's own press release and Financial Institution Letter for the rule were not retrievable at the time of publication, so the approval and the effective date are reported here as coverage and not as agency-confirmed. The same meeting agenda also listed a combined regulatory capital final rule, the 2027 operating budget and a policy statement on the Uniform Financial Institutions Rating System.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25188/sunshine-act-meetings-notice-of-meeting-to-be-held-with-less-than-seven-days-advance-notice",
+      "source_label": "Federal Register - FDIC Sunshine Act meeting notice, 91 FR 81496 (Dec. 11, 2026)",
+      "tags": [
+        "fdic",
+        "stablecoin",
+        "payment-stablecoins",
+        "genius-act",
+        "final-rule",
+        "payments",
+        "crypto"
+      ],
+      "source_type": "mixed",
+      "primary_source_status": "retrieved",
+      "relevant_to": "banks and bank subsidiaries issuing payment stablecoins, stablecoin issuers, payment processors"
+    },
+    {
+      "id": "2026-12-11-nevada-scotus-cert-nadex-crypto-com-sports-event-contracts",
+      "date": "2026-12-11",
+      "published": "2026-12-11T11:02:00Z",
+      "issuing_body": "Nevada Gaming Control Board and Nevada Attorney General (U.S. Supreme Court filing)",
+      "title": "Nevada state respondents urge the U.S. Supreme Court to grant review in No. 26-344 on whether the Commodity Exchange Act preempts state law for sports event contracts",
+      "facts": "In North American Derivatives Exchange, Inc., dba Crypto.com Derivatives North America v. Nevada, et al., No. 26-344, on petition for a writ of certiorari to the United States Court of Appeals for the Ninth Circuit, the Brief for the State Respondents states the question presented as \"Whether the Commodity Exchange Act, 7 U.S.C. 1 et seq., preempts the application of Nevada law to sports event contracts offered on petitioner's market.\" The brief states \"State respondents agree that the Court should grant certiorari in this case\" and \"The petition for a writ of certiorari thus should be granted.\" Counsel listed for the state respondents include Nevada Attorney General Aaron D. Ford and Solicitor General Heidi Parry Stern. A Nevada Gaming Control Board press release dated December 7, 2026, headlined \"NGCB Asks U.S. Supreme Court to Grant Review in Crypto.com Case,\" states that the Board \"today urged the U.S. Supreme Court to grant the petition\" filed by North American Derivatives Exchange, Inc., doing business as Crypto.com and OG.com, and that the Board \"has asked the Supreme Court to grant immediate review because of the importance of the issue.\" The brief states that the Ninth Circuit ruled below in favor of Nevada.",
+      "source_url": "https://www.supremecourt.gov/DocketPDF/26/26-344/434815/20261207163727539_26-344%20-%20CDNA%20v.%20Nevada%20-%20Brief%20for%20State%20Respondents.pdf",
+      "source_label": "U.S. Supreme Court docket No. 26-344 - Brief for the State Respondents",
+      "tags": [
+        "gaming",
+        "prediction-markets",
+        "event-contracts",
+        "sports-event-contracts",
+        "scotus",
+        "preemption",
+        "commodity-exchange-act",
+        "nevada"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, sportsbooks, exchanges offering sports event contracts"
+    },
+    {
+      "id": "2026-12-11-fsoc-nonbank-designation-guidance-2026-annual-report",
+      "date": "2026-12-11",
+      "published": "2026-12-11T11:02:00Z",
+      "issuing_body": "U.S. Treasury / Financial Stability Oversight Council",
+      "title": "FSOC issues interpretive guidance replacing its nonbank financial company designations guidance and approves its 2026 annual report",
+      "facts": "A U.S. Treasury release dated December 10, 2026, titled \"Financial Stability Oversight Council Issues Guidance on Nonbank Financial Company Designations and Releases 2026 Annual Report,\" states that the Council's updated guidance \"replaces the nonbank financial company designations guidance\" and \"sets forth the Council's process for considering whether to designate a nonbank financial company\" for Federal Reserve supervision and prudential standards under section 113 of the Dodd-Frank Act. The release states that the guidance \"will become effective 30 days after publication in the Federal Register\" and that it \"was proposed for public comment in March 2026.\" According to the release, the guidance restores key elements of the 2019 guidance and adds an activities-based approach before entity-specific designation, a cost-benefit analysis before a final designation, economic growth and economic security considerations, and a pre-designation off-ramp. The release states \"The Council also approved its 2026 annual report,\" describes the report as monitoring risks across markets \"including short-term funding, corporate credit, household credit, residential real estate, and digital assets\" and financial institutions, and lists implementation of the GENIUS Act among the report's priorities.",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0710",
+      "source_label": "U.S. Department of the Treasury press release, FSOC (Dec. 10, 2026)",
+      "tags": [
+        "fsoc",
+        "treasury",
+        "nonbank-designation",
+        "dodd-frank",
+        "fintech",
+        "digital-assets",
+        "genius-act"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "nonbank financial companies, fintech lenders, payment companies"
+    },
+    {
       "id": "2026-12-10-dol-ebsa-erisa-prudence-safe-harbor-designated-investment-alternatives",
       "date": "2026-12-10",
       "published": "2026-12-10T00:00:00Z",
