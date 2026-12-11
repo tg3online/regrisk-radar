@@ -8,6 +8,28 @@
   },
   "items": [
     {
+      "id": "2026-12-11-nebraska-ag-kalshi-event-contracts",
+      "date": "2026-12-11",
+      "published": "2026-12-11T15:15:31Z",
+      "issuing_body": "Nebraska Attorney General (District Court of Lancaster County, Nebraska)",
+      "title": "Nebraska Attorney General sues Kalshi over sports and event-contract wagers under the Racetrack Gaming Act",
+      "facts": "The Nebraska Attorney General filed a complaint captioned State of Nebraska, ex rel. Michael T. Hilgers, Attorney General v. Kalshi Inc. and KalshiEX LLC in the District Court of Lancaster County, Nebraska. The document carries the e-filing stamp “Case Number: D02CI260004642” and “Filing Date: 12/11/2026 09:15:31 AM CST,” and its signature block reads “Respectfully submitted this 11th day of December, 2026.” Count I alleges violation of the Racetrack Gaming Act, Neb. Rev. Stat. section 9-1102; Counts II and III allege violation of Neb. Rev. Stat. section 28-1102 or, alternatively, section 28-1103. The complaint states that Kalshi “operates a designated contract market on which it offers the ‘event contracts’ challenged in this action” and that “Kalshi calls its products ‘event contracts,’ but many of its offerings are gambling, plain and simple.” It further states: “That is online sports betting. And it is illegal in Nebraska.” The prayer for relief seeks declarations that the wagers violate the cited statutes and asks that Kalshi be enjoined “Temporarily and permanently” from offering or facilitating them to persons physically located in Nebraska; it requests no monetary penalty or restitution. The complaint demands a jury trial on triable issues. The terms “CFTC,” “preempt” and “preemption” do not appear in the document; the Commodity Exchange Act is referenced once, in a passage stating that the court is not asked to adjudicate a claim arising under the Commodity Exchange Act.",
+      "source_url": "https://ago.nebraska.gov/sites/default/files/doc/2026.12.11%20-%20Complaint.pdf",
+      "source_label": "Nebraska Attorney General — complaint, State of Nebraska ex rel. Hilgers v. Kalshi Inc. and KalshiEX LLC (ago.nebraska.gov)",
+      "tags": [
+        "gaming",
+        "prediction-markets",
+        "event-contracts",
+        "state-ag",
+        "nebraska",
+        "enforcement",
+        "injunction"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, designated contract markets, sports-betting operators, state licensing and compliance teams"
+    },
+    {
       "id": "2026-12-11-fdic-genius-act-payment-stablecoin-final-rule-board-agenda",
       "date": "2026-12-11",
       "published": "2026-12-11T11:02:00Z",
@@ -140,6 +162,29 @@
       "source_type": "primary_source",
       "primary_source_status": "retrieved",
       "relevant_to": "investment advisers and broker-dealers with digital-asset activity, crypto trading platforms, compliance and recordkeeping teams"
+    },
+    {
+      "id": "2026-12-11-ftc-rocket-money-negative-option",
+      "date": "2026-12-11",
+      "published": "2026-12-10T00:00:00Z",
+      "issuing_body": "Federal Trade Commission (joined by Florida, Maryland, North Carolina, Pennsylvania and Utah)",
+      "title": "FTC and five states announce $27.5 million settlement with Rocket Money over savings claims and subscription cancellation",
+      "facts": "In a press release dated December 10, 2026, the Federal Trade Commission announced an action, “joined by Florida, Maryland, North Carolina, Pennsylvania and Utah,” against the “Maryland-based fintech app Rocket Money.” The subheadline states: “Under settlement terms, Rocket Money must pay $27.5 million and stop unlawful conduct.” According to the release, the complaint alleges Rocket Money advertised that its app “saved users on average over $700 per year,” while users on average saved “only a fraction of that amount” and “most users saved nothing at all.” It alleges enrollment flows led consumers into a Premium subscription and an auto-renewing service called Auto Negotiations, and that the Premium cancellation flow “required consumers to navigate as many as fifteen screens.” The release states that the order prohibits misrepresenting savings or “the terms of its negative option offerings,” charging without “express informed consent,” and debiting accounts on a recurring basis without “a valid written preauthorization.” The FTC states it “filed the complaint and final order in the U.S. District Court for the District of Maryland Southern Division” and that “The Commission vote authorizing the staff to file the complaint and stipulated final order was 2-0.” The matter is listed under FTC file number 232-3024.",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
+      "source_label": "Federal Trade Commission — press release, December 10, 2026 (ftc.gov)",
+      "tags": [
+        "fintech",
+        "payments",
+        "negative-option",
+        "subscription-cancellation",
+        "ftc",
+        "state-ags",
+        "enforcement",
+        "settlement"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "fintech and personal-finance apps, subscription and recurring-billing operators, payment processors, consumer-protection compliance teams"
     },
     {
       "id": "2026-12-09-ofac-cjng-money-exchange-business-designation",

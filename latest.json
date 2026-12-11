@@ -1,8 +1,30 @@
 {
-  "generated": "2026-12-11T11:05:43Z",
+  "generated": "2026-12-11T22:45:36Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 516,
+  "count": 518,
   "items": [
+    {
+      "id": "2026-12-11-nebraska-ag-kalshi-event-contracts",
+      "date": "2026-12-11",
+      "published": "2026-12-11T15:15:31Z",
+      "title": "Nebraska Attorney General sues Kalshi over sports and event-contract wagers under the Racetrack Gaming Act",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-11-nebraska-ag-kalshi-event-contracts",
+      "issuing_body": "Nebraska Attorney General (District Court of Lancaster County, Nebraska)",
+      "source_url": "https://ago.nebraska.gov/sites/default/files/doc/2026.12.11%20-%20Complaint.pdf",
+      "source_label": "Nebraska Attorney General — complaint, State of Nebraska ex rel. Hilgers v. Kalshi Inc. and KalshiEX LLC (ago.nebraska.gov)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, designated contract markets, sports-betting operators, state licensing and compliance teams",
+      "tags": [
+        "gaming",
+        "prediction-markets",
+        "event-contracts",
+        "state-ag",
+        "nebraska",
+        "enforcement",
+        "injunction"
+      ]
+    },
     {
       "id": "2026-12-11-fdic-genius-act-payment-stablecoin-final-rule-board-agenda",
       "date": "2026-12-11",
@@ -135,6 +157,29 @@
         "investment-advisers",
         "broker-dealers",
         "comment-period"
+      ]
+    },
+    {
+      "id": "2026-12-11-ftc-rocket-money-negative-option",
+      "date": "2026-12-11",
+      "published": "2026-12-10T00:00:00Z",
+      "title": "FTC and five states announce $27.5 million settlement with Rocket Money over savings claims and subscription cancellation",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-11-ftc-rocket-money-negative-option",
+      "issuing_body": "Federal Trade Commission (joined by Florida, Maryland, North Carolina, Pennsylvania and Utah)",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
+      "source_label": "Federal Trade Commission — press release, December 10, 2026 (ftc.gov)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "fintech and personal-finance apps, subscription and recurring-billing operators, payment processors, consumer-protection compliance teams",
+      "tags": [
+        "fintech",
+        "payments",
+        "negative-option",
+        "subscription-cancellation",
+        "ftc",
+        "state-ags",
+        "enforcement",
+        "settlement"
       ]
     },
     {
