@@ -1,0 +1,47 @@
+{
+  "_note": "RegRisk Radar drop file, evening run 2026-12-12. 'b' suffix per RADAR.md because incoming/2026-12-12.json already merged this morning. Facts-only, public-safe fields only; no gated-layer field present.",
+  "entries": [
+    {
+      "id": "2026-12-12-titus-cra-resolution-cftc-prediction-markets-rule",
+      "date": "2026-12-12",
+      "published": "2026-12-12T22:52:00Z",
+      "issuing_body": "U.S. House, Office of Rep. Dina Titus",
+      "title": "Congressional Review Act resolution introduced to overturn the CFTC prediction-markets rule",
+      "facts": "A release dated December 11, 2026 from the office of Representative Dina Titus (NV-01) states that she introduced a joint resolution of disapproval under the Congressional Review Act to overturn the Commodity Futures Trading Commission rule permitting sports-related event contracts for prediction markets. The resolution text posted by the office is headed 119th Congress, 2d Session with the H. J. Res. number left blank, and resolves that Congress disapproves the rule submitted by the Commodity Futures Trading Commission relating to 'Prediction Markets; Public Interest Determinations', published at 91 Fed. Reg. 80646 (December 9, 2026), and that such rule shall have no force or effect. The release states that the CFTC finalized that rule on Friday, December 4, 2026. The sponsor line names Ms. Titus and prints no cosponsors, and the referral committee is left blank. No resolution number has been confirmed from a congressional source.",
+      "source_url": "https://titus.house.gov/news/documentsingle.aspx?DocumentID=5944",
+      "source_label": "U.S. House, Office of Rep. Dina Titus - press release, December 11, 2026",
+      "tags": [
+        "prediction-markets",
+        "event-contracts",
+        "congressional-review-act",
+        "CFTC",
+        "legislation",
+        "gaming"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, sportsbook operators, derivatives brokers"
+    },
+    {
+      "id": "2026-12-12-michigan-sb-1252-prediction-markets-sports-betting",
+      "date": "2026-12-12",
+      "published": "2026-12-12T22:52:00Z",
+      "issuing_body": "Michigan Senate",
+      "title": "Michigan bill would treat event-contract exchange through prediction markets as sports betting",
+      "facts": "Michigan Senate Bill 1252 of 2026 was introduced on December 9, 2026 by Senator Jeff Irwin with seven cosponsors and was referred the same day to the Senate Committee on Regulatory Affairs, with no later action recorded on the Legislature's bill status page. The official short description reads 'Gaming: other; taxation of prediction markets; provide for. Amends sec. 3 of 2019 PA 149 (MCL 432.403).' The introduced text amends the section 3 definitions of the Lawful Sports Betting Act: it defines 'event contract' to include a binary outcome that is tied to a specific future event, defines 'prediction market' as a physical or electronic platform through which a person may buy, sell, or exchange event contracts, and brings the exchange of event contracts through prediction markets within the definition of 'sports betting'. The retrieved introduced text amends the definitions only and sets out no tax rate.",
+      "source_url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1252",
+      "source_label": "Michigan Legislature - Senate Bill 1252 of 2026 bill status page",
+      "tags": [
+        "prediction-markets",
+        "event-contracts",
+        "state-legislation",
+        "Michigan",
+        "sports-betting",
+        "gaming"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, sportsbook operators, online gaming licensees"
+    }
+  ]
+}
