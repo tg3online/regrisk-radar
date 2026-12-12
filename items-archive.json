@@ -1,0 +1,69 @@
+{
+  "_note": "Rotated RegRisk Radar entries older than the 180-day live window. Full history; never read by the renderer or the connector.",
+  "items": [
+    {
+      "id": "2026-06-15-coalition-v-kentucky-tax",
+      "date": "2026-06-15",
+      "published": "2026-06-15T09:10:00Z",
+      "issuing_body": "Coalition for Fair Markets (NADEX, Kalshi, Polymarket/QCX)",
+      "title": "Prediction-market coalition sues Kentucky over 14.25% tax on event-contract trading",
+      "facts": "On 2026-06-12, the Coalition for Fair Markets — comprising Crypto.com's NADEX, Kalshi, and Polymarket's U.S. exchange QCX — filed suit in Franklin Circuit Court to block Kentucky from implementing a 14.25% tax on prediction-market transaction fees set to take effect Jan. 1, 2027.",
+      "source_url": "https://sbcamericas.com/2026/06/15/kentucky-prediction-markets-lawsuit/",
+      "source_label": "SBC Americas (reporting the Coalition for Fair Markets filing; first reported by the Associated Press)",
+      "tags": [
+        "Kentucky",
+        "prediction-markets",
+        "event-contracts",
+        "state-tax",
+        "preemption",
+        "gaming",
+        "crypto"
+      ],
+      "source_type": "coverage_reporting_filing",
+      "primary_source_status": "cited_by_coverage_not_retrieved",
+      "relevant_to": "prediction-market platforms, licensed gaming operators, payment processors"
+    },
+    {
+      "id": "2026-06-15-nevada-gcb-contempt-kalshi",
+      "date": "2026-06-15",
+      "published": "2026-06-15T09:05:00Z",
+      "issuing_body": "Nevada Gaming Control Board",
+      "title": "Nevada gaming regulator seeks to hold Kalshi in contempt over prediction-market geofencing",
+      "facts": "On 2026-06-12 the Nevada Gaming Control Board petitioned the First Judicial District Court in Carson City to find KalshiEx LLC in contempt for allegedly not complying with a May 18 order requiring it to geofence its website so it cannot offer sports-, election-, or entertainment-related event contracts to anyone located in Nevada.",
+      "source_url": "https://www.reviewjournal.com/business/casinos-gaming/nevada-gaming-regulators-ask-judge-to-find-kalshi-in-contempt-of-court-3838501/",
+      "source_label": "Las Vegas Review-Journal (reporting the Nevada GCB court filing)",
+      "tags": [
+        "Nevada",
+        "prediction-markets",
+        "event-contracts",
+        "enforcement",
+        "geofencing",
+        "gaming",
+        "crypto"
+      ],
+      "source_type": "coverage_reporting_filing",
+      "primary_source_status": "cited_by_coverage_not_retrieved",
+      "relevant_to": "prediction-market platforms, geolocation/compliance vendors, sportsbooks"
+    },
+    {
+      "id": "2026-06-15-cftc-v-new-mexico",
+      "date": "2026-06-15",
+      "published": "2026-06-15T09:00:00Z",
+      "issuing_body": "CFTC",
+      "title": "CFTC sues New Mexico over prediction-market preemption (8th state)",
+      "facts": "On 2026-06-12 the CFTC filed suit against the State of New Mexico, seeking a declaratory judgment that federal law grants it exclusive authority over event contracts and a permanent injunction barring the state from enforcing preempted gaming laws against CFTC registrants. New Mexico joins AZ, CT, IL, NY, MN, RI, and WI.",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9251-26",
+      "source_label": "CFTC Press Release 9251-26",
+      "tags": [
+        "CFTC",
+        "prediction-markets",
+        "preemption",
+        "gaming",
+        "crypto"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, sportsbooks, exchanges, CFTC registrants"
+    }
+  ]
+}

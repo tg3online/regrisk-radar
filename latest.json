@@ -1,8 +1,73 @@
 {
-  "generated": "2026-12-11T22:45:36Z",
+  "generated": "2026-12-12T10:56:20Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
   "count": 518,
   "items": [
+    {
+      "id": "2026-12-12-sec-off-channel-communications-fr-publication",
+      "date": "2026-12-12",
+      "published": "2026-12-12T11:07:00Z",
+      "title": "SEC off-channel communications safe harbor and adviser recordkeeping proposal set for December 14 Federal Register publication, comments due February 12, 2027",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-12-sec-off-channel-communications-fr-publication",
+      "issuing_body": "Securities and Exchange Commission",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+      "source_label": "Federal Register - SEC proposed rule, 91 FR 82466 (Dec. 14, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "broker-dealers, investment advisers, security-based swap dealers, municipal advisors",
+      "tags": [
+        "fintech",
+        "SEC",
+        "recordkeeping",
+        "off-channel-communications",
+        "proposed-rule",
+        "comment-deadline"
+      ]
+    },
+    {
+      "id": "2026-12-12-fdic-ppsi-reporting-forms-comment-request",
+      "date": "2026-12-12",
+      "published": "2026-12-12T11:06:00Z",
+      "title": "FDIC requests comment on weekly and quarterly reporting forms for permitted payment stablecoin issuers, due January 13, 2027",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-12-fdic-ppsi-reporting-forms-comment-request",
+      "issuing_body": "Federal Deposit Insurance Corporation",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25362/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised",
+      "source_label": "Federal Register - FDIC notice and request for comment, 91 FR 82453 (Dec. 14, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "permitted payment stablecoin issuers, banks, regulatory reporting and compliance teams",
+      "tags": [
+        "crypto",
+        "payments",
+        "stablecoin",
+        "FDIC",
+        "reporting",
+        "GENIUS Act",
+        "comment-deadline"
+      ]
+    },
+    {
+      "id": "2026-12-12-fdic-genius-act-payment-stablecoin-final-rule",
+      "date": "2026-12-12",
+      "published": "2026-12-12T11:05:00Z",
+      "title": "FDIC adopts GENIUS Act final rule on payment stablecoin issuance by bank subsidiaries, effective January 18, 2027",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-12-fdic-genius-act-payment-stablecoin-final-rule",
+      "issuing_body": "Federal Deposit Insurance Corporation",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+      "source_label": "Federal Register - FDIC final rule, 91 FR 82356 (Dec. 14, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "stablecoin issuers, banks and their subsidiaries, digital-asset custodians, payment processors",
+      "tags": [
+        "crypto",
+        "payments",
+        "stablecoin",
+        "FDIC",
+        "final-rule",
+        "GENIUS Act",
+        "banking"
+      ]
+    },
     {
       "id": "2026-12-11-nebraska-ag-kalshi-event-contracts",
       "date": "2026-12-11",
@@ -11604,70 +11669,6 @@
         "prediction-markets",
         "event-contracts",
         "preliminary-injunction",
-        "preemption",
-        "gaming",
-        "crypto"
-      ]
-    },
-    {
-      "id": "2026-06-15-coalition-v-kentucky-tax",
-      "date": "2026-06-15",
-      "published": "2026-06-15T09:10:00Z",
-      "title": "Prediction-market coalition sues Kentucky over 14.25% tax on event-contract trading",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-15-coalition-v-kentucky-tax",
-      "issuing_body": "Coalition for Fair Markets (NADEX, Kalshi, Polymarket/QCX)",
-      "source_url": "https://sbcamericas.com/2026/06/15/kentucky-prediction-markets-lawsuit/",
-      "source_label": "SBC Americas (reporting the Coalition for Fair Markets filing; first reported by the Associated Press)",
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "prediction-market platforms, licensed gaming operators, payment processors",
-      "tags": [
-        "Kentucky",
-        "prediction-markets",
-        "event-contracts",
-        "state-tax",
-        "preemption",
-        "gaming",
-        "crypto"
-      ]
-    },
-    {
-      "id": "2026-06-15-nevada-gcb-contempt-kalshi",
-      "date": "2026-06-15",
-      "published": "2026-06-15T09:05:00Z",
-      "title": "Nevada gaming regulator seeks to hold Kalshi in contempt over prediction-market geofencing",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-15-nevada-gcb-contempt-kalshi",
-      "issuing_body": "Nevada Gaming Control Board",
-      "source_url": "https://www.reviewjournal.com/business/casinos-gaming/nevada-gaming-regulators-ask-judge-to-find-kalshi-in-contempt-of-court-3838501/",
-      "source_label": "Las Vegas Review-Journal (reporting the Nevada GCB court filing)",
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "prediction-market platforms, geolocation/compliance vendors, sportsbooks",
-      "tags": [
-        "Nevada",
-        "prediction-markets",
-        "event-contracts",
-        "enforcement",
-        "geofencing",
-        "gaming",
-        "crypto"
-      ]
-    },
-    {
-      "id": "2026-06-15-cftc-v-new-mexico",
-      "date": "2026-06-15",
-      "published": "2026-06-15T09:00:00Z",
-      "title": "CFTC sues New Mexico over prediction-market preemption (8th state)",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-15-cftc-v-new-mexico",
-      "issuing_body": "CFTC",
-      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9251-26",
-      "source_label": "CFTC Press Release 9251-26",
-      "source_type": "primary_source",
-      "primary_source_status": "retrieved",
-      "relevant_to": "prediction-market platforms, sportsbooks, exchanges, CFTC registrants",
-      "tags": [
-        "CFTC",
-        "prediction-markets",
         "preemption",
         "gaming",
         "crypto"

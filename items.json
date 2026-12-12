@@ -8,6 +8,71 @@
   },
   "items": [
     {
+      "id": "2026-12-12-sec-off-channel-communications-fr-publication",
+      "date": "2026-12-12",
+      "published": "2026-12-12T11:07:00Z",
+      "issuing_body": "Securities and Exchange Commission",
+      "title": "SEC off-channel communications safe harbor and adviser recordkeeping proposal set for December 14 Federal Register publication, comments due February 12, 2027",
+      "facts": "The SEC has proposed amendments to the recordkeeping rules under the Investment Advisers Act and the Securities Exchange Act that would add a safe harbor for off-channel communications for investment advisers, broker-dealers, security-based swap dealers, major security-based swap participants, municipal advisors and nationally recognized statistical rating organizations, and would modernize the investment adviser recordkeeping rule. The Federal Register record (document 2026-25395, Release Nos. 34-107098 and IA-7044, File No. S7-2026-42, RIN 3235-AN66, amending 17 CFR parts 240 and 275) gives a publication date of December 14, 2026 at 91 FR 82466 and states that comments should be received on or before February 12, 2027.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+      "source_label": "Federal Register - SEC proposed rule, 91 FR 82466 (Dec. 14, 2026)",
+      "tags": [
+        "fintech",
+        "SEC",
+        "recordkeeping",
+        "off-channel-communications",
+        "proposed-rule",
+        "comment-deadline"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "broker-dealers, investment advisers, security-based swap dealers, municipal advisors"
+    },
+    {
+      "id": "2026-12-12-fdic-ppsi-reporting-forms-comment-request",
+      "date": "2026-12-12",
+      "published": "2026-12-12T11:06:00Z",
+      "issuing_body": "Federal Deposit Insurance Corporation",
+      "title": "FDIC requests comment on weekly and quarterly reporting forms for permitted payment stablecoin issuers, due January 13, 2027",
+      "facts": "The FDIC has issued a notice and request for comment on new weekly and quarterly reporting forms and instructions for FDIC-supervised permitted payment stablecoin issuers. The forms relate to reporting requirements in 12 CFR part 350, which implements provisions of the GENIUS Act, and the notice states that the associated information collection has already been submitted to the Office of Management and Budget under OMB No. 3064-0225. The Federal Register record (document 2026-25362) gives a publication date of December 14, 2026 at 91 FR 82453 and states that comments must be received by January 13, 2027.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25362/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised",
+      "source_label": "Federal Register - FDIC notice and request for comment, 91 FR 82453 (Dec. 14, 2026)",
+      "tags": [
+        "crypto",
+        "payments",
+        "stablecoin",
+        "FDIC",
+        "reporting",
+        "GENIUS Act",
+        "comment-deadline"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "permitted payment stablecoin issuers, banks, regulatory reporting and compliance teams"
+    },
+    {
+      "id": "2026-12-12-fdic-genius-act-payment-stablecoin-final-rule",
+      "date": "2026-12-12",
+      "published": "2026-12-12T11:05:00Z",
+      "issuing_body": "Federal Deposit Insurance Corporation",
+      "title": "FDIC adopts GENIUS Act final rule on payment stablecoin issuance by bank subsidiaries, effective January 18, 2027",
+      "facts": "The FDIC has adopted a final rule implementing requirements under the GENIUS Act. The rule establishes procedures for FDIC-supervised insured depository institutions to apply for approval to issue payment stablecoins through subsidiaries, with approved subsidiaries becoming FDIC-supervised permitted payment stablecoin issuers (PPSIs). It sets prudential, risk management, disclosure and reporting requirements for PPSIs, codifies requirements for PPSIs and insured depository institutions that provide payment-stablecoin custodial and safekeeping services, adjusts bank capital rules for insured depository institutions consolidated with PPSI subsidiaries, and clarifies deposit insurance coverage for deposits identified as reserve assets for payment stablecoins as well as the treatment of tokenized deposits. The Federal Register record (document 2026-25361, RIN 3064-AG19 and 3064-AG20, amending 12 CFR parts 303, 324, 330 and 350) gives a publication date of December 14, 2026 at 91 FR 82356 and states that the final rule is effective on January 18, 2027.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+      "source_label": "Federal Register - FDIC final rule, 91 FR 82356 (Dec. 14, 2026)",
+      "tags": [
+        "crypto",
+        "payments",
+        "stablecoin",
+        "FDIC",
+        "final-rule",
+        "GENIUS Act",
+        "banking"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "stablecoin issuers, banks and their subsidiaries, digital-asset custodians, payment processors"
+    },
+    {
       "id": "2026-12-11-nebraska-ag-kalshi-event-contracts",
       "date": "2026-12-11",
       "published": "2026-12-11T15:15:31Z",
@@ -11612,70 +11677,6 @@
       "source_type": "coverage_reporting_filing",
       "primary_source_status": "cited_by_coverage_not_retrieved",
       "relevant_to": "prediction-market platforms, crypto exchanges, brokerages"
-    },
-    {
-      "id": "2026-06-15-coalition-v-kentucky-tax",
-      "date": "2026-06-15",
-      "published": "2026-06-15T09:10:00Z",
-      "issuing_body": "Coalition for Fair Markets (NADEX, Kalshi, Polymarket/QCX)",
-      "title": "Prediction-market coalition sues Kentucky over 14.25% tax on event-contract trading",
-      "facts": "On 2026-06-12, the Coalition for Fair Markets — comprising Crypto.com's NADEX, Kalshi, and Polymarket's U.S. exchange QCX — filed suit in Franklin Circuit Court to block Kentucky from implementing a 14.25% tax on prediction-market transaction fees set to take effect Jan. 1, 2027.",
-      "source_url": "https://sbcamericas.com/2026/06/15/kentucky-prediction-markets-lawsuit/",
-      "source_label": "SBC Americas (reporting the Coalition for Fair Markets filing; first reported by the Associated Press)",
-      "tags": [
-        "Kentucky",
-        "prediction-markets",
-        "event-contracts",
-        "state-tax",
-        "preemption",
-        "gaming",
-        "crypto"
-      ],
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "prediction-market platforms, licensed gaming operators, payment processors"
-    },
-    {
-      "id": "2026-06-15-nevada-gcb-contempt-kalshi",
-      "date": "2026-06-15",
-      "published": "2026-06-15T09:05:00Z",
-      "issuing_body": "Nevada Gaming Control Board",
-      "title": "Nevada gaming regulator seeks to hold Kalshi in contempt over prediction-market geofencing",
-      "facts": "On 2026-06-12 the Nevada Gaming Control Board petitioned the First Judicial District Court in Carson City to find KalshiEx LLC in contempt for allegedly not complying with a May 18 order requiring it to geofence its website so it cannot offer sports-, election-, or entertainment-related event contracts to anyone located in Nevada.",
-      "source_url": "https://www.reviewjournal.com/business/casinos-gaming/nevada-gaming-regulators-ask-judge-to-find-kalshi-in-contempt-of-court-3838501/",
-      "source_label": "Las Vegas Review-Journal (reporting the Nevada GCB court filing)",
-      "tags": [
-        "Nevada",
-        "prediction-markets",
-        "event-contracts",
-        "enforcement",
-        "geofencing",
-        "gaming",
-        "crypto"
-      ],
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "prediction-market platforms, geolocation/compliance vendors, sportsbooks"
-    },
-    {
-      "id": "2026-06-15-cftc-v-new-mexico",
-      "date": "2026-06-15",
-      "published": "2026-06-15T09:00:00Z",
-      "issuing_body": "CFTC",
-      "title": "CFTC sues New Mexico over prediction-market preemption (8th state)",
-      "facts": "On 2026-06-12 the CFTC filed suit against the State of New Mexico, seeking a declaratory judgment that federal law grants it exclusive authority over event contracts and a permanent injunction barring the state from enforcing preempted gaming laws against CFTC registrants. New Mexico joins AZ, CT, IL, NY, MN, RI, and WI.",
-      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9251-26",
-      "source_label": "CFTC Press Release 9251-26",
-      "tags": [
-        "CFTC",
-        "prediction-markets",
-        "preemption",
-        "gaming",
-        "crypto"
-      ],
-      "source_type": "primary_source",
-      "primary_source_status": "retrieved",
-      "relevant_to": "prediction-market platforms, sportsbooks, exchanges, CFTC registrants"
     }
   ]
 }
