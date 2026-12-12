@@ -1,8 +1,50 @@
 {
-  "generated": "2026-12-12T10:56:20Z",
+  "generated": "2026-12-12T22:52:42Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 518,
+  "count": 520,
   "items": [
+    {
+      "id": "2026-12-12-titus-cra-resolution-cftc-prediction-markets-rule",
+      "date": "2026-12-12",
+      "published": "2026-12-12T22:52:00Z",
+      "title": "Congressional Review Act resolution introduced to overturn the CFTC prediction-markets rule",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-12-titus-cra-resolution-cftc-prediction-markets-rule",
+      "issuing_body": "U.S. House, Office of Rep. Dina Titus",
+      "source_url": "https://titus.house.gov/news/documentsingle.aspx?DocumentID=5944",
+      "source_label": "U.S. House, Office of Rep. Dina Titus - press release, December 11, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, sportsbook operators, derivatives brokers",
+      "tags": [
+        "prediction-markets",
+        "event-contracts",
+        "congressional-review-act",
+        "CFTC",
+        "legislation",
+        "gaming"
+      ]
+    },
+    {
+      "id": "2026-12-12-michigan-sb-1252-prediction-markets-sports-betting",
+      "date": "2026-12-12",
+      "published": "2026-12-12T22:52:00Z",
+      "title": "Michigan bill would treat event-contract exchange through prediction markets as sports betting",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-12-michigan-sb-1252-prediction-markets-sports-betting",
+      "issuing_body": "Michigan Senate",
+      "source_url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1252",
+      "source_label": "Michigan Legislature - Senate Bill 1252 of 2026 bill status page",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, sportsbook operators, online gaming licensees",
+      "tags": [
+        "prediction-markets",
+        "event-contracts",
+        "state-legislation",
+        "Michigan",
+        "sports-betting",
+        "gaming"
+      ]
+    },
     {
       "id": "2026-12-12-sec-off-channel-communications-fr-publication",
       "date": "2026-12-12",
