@@ -1,8 +1,52 @@
 {
-  "generated": "2026-12-14T10:51:03Z",
+  "generated": "2026-12-14T22:55:09Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 514,
+  "count": 516,
   "items": [
+    {
+      "id": "2026-12-14-occ-accepting-payment-stablecoin-issuer-applications-waivers",
+      "date": "2026-12-14",
+      "published": "2026-12-14T20:15:00Z",
+      "title": "OCC announces it is accepting applications and waiver requests from payment stablecoin issuers under the GENIUS Act",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-14-occ-accepting-payment-stablecoin-issuer-applications-waivers",
+      "issuing_body": "Office of the Comptroller of the Currency",
+      "source_url": "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
+      "source_label": "OCC News Release 2026-115 (Dec. 14, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment stablecoin issuers, banks and federal branches, custodians, payment processors",
+      "tags": [
+        "crypto",
+        "payments",
+        "stablecoins",
+        "genius-act",
+        "licensing",
+        "OCC"
+      ]
+    },
+    {
+      "id": "2026-12-14-mass-sjc-commonwealth-v-kalshiex-preliminary-injunction",
+      "date": "2026-12-14",
+      "published": "2026-12-14T16:45:00Z",
+      "title": "Massachusetts Supreme Judicial Court affirms a preliminary injunction in Commonwealth vs. KalshiEX LLC, finding Kalshi not likely to succeed on its Commodity Exchange Act swap defense",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-14-mass-sjc-commonwealth-v-kalshiex-preliminary-injunction",
+      "issuing_body": "Massachusetts Supreme Judicial Court",
+      "source_url": "https://www.socialaw.com/services/slip-opinions/december-2026/commonwealth-vs-kalshiex-llc/",
+      "source_label": "Massachusetts Supreme Judicial Court slip opinion, Commonwealth vs. KalshiEX LLC, SJC-13906 (Dec. 14, 2026), published by the Social Law Library",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, sportsbooks, compliance teams",
+      "tags": [
+        "gaming",
+        "prediction-markets",
+        "event-contracts",
+        "sports-wagering",
+        "swaps",
+        "commodity-exchange-act",
+        "state-court",
+        "massachusetts"
+      ]
+    },
     {
       "id": "2026-12-14-pgcb-letter-congress-iaa-prediction-market-definition",
       "date": "2026-12-14",

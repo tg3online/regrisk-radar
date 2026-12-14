@@ -5,7 +5,41 @@
   <id>https://tg3online.github.io/regrisk-radar/</id>
   <link href="https://tg3online.github.io/regrisk-radar/" />
   <link href="https://tg3online.github.io/regrisk-radar/atom.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-14T10:51:03Z</updated>
+  <updated>2026-12-14T22:55:09Z</updated>
+  <entry>
+    <title>OCC announces it is accepting applications and waiver requests from payment stablecoin issuers under the GENIUS Act</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-14-occ-accepting-payment-stablecoin-issuer-applications-waivers</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-14-occ-accepting-payment-stablecoin-issuer-applications-waivers" rel="alternate" />
+    <updated>2026-12-14T20:15:00Z</updated>
+    <published>2026-12-14T20:15:00Z</published>
+    <category term="Office of the Comptroller of the Currency" />
+    <content type="text">On December 14, 2026 the Office of the Comptroller of the Currency issued News Release 2026-115, &#x27;OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers&#x27;, stating that the agency is accepting applications and waiver requests under the GENIUS Act. Companion OCC Bulletin 2026-65, issued the same day, states that &#x27;The OCC is now accepting applications and waiver requests under the GENIUS Act&#x27; and that &#x27;Payment stablecoin issuers in the United States must comply with the GENIUS Act beginning January 18, 2027&#x27;. The news release states that applicants should submit waiver requests &#x27;as soon as possible&#x27; and that the OCC will review and act on waiver requests by January 18, 2027; Bulletin 2026-65 states that a waiver under section 5(f) may run &#x27;not to exceed 12 months beginning on January 18, 2027&#x27;, that waiver requests may be made under section 15.30(g) of the final rule, and, in footnote 1, that the OCC &#x27;may not, however, provide a waiver with respect to an issuer that is an insured depository institution&#x27;. A second bulletin issued the same day, OCC Bulletin 2026-64, publishes the Comptroller&#x27;s Licensing Manual booklet &#x27;GENIUS Act - Payment Stablecoin Issuers&#x27;. Both bulletins state that they apply to national banks and their subsidiaries, federal savings associations and their subsidiaries, federal branches and their subsidiaries, foreign payment stablecoin issuers, and nonbank entities that seek to be or are approved as federal qualified payment stablecoin issuers. Comptroller of the Currency Jonathan V. Gould is quoted in the news release saying that &#x27;the OCC is open for business for permitted payment stablecoin issuers&#x27;.
+
+Primary source: OCC News Release 2026-115 (Dec. 14, 2026) — https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html
+
+Relevant to: payment stablecoin issuers, banks and federal branches, custodians, payment processors
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
+  <entry>
+    <title>Massachusetts Supreme Judicial Court affirms a preliminary injunction in Commonwealth vs. KalshiEX LLC, finding Kalshi not likely to succeed on its Commodity Exchange Act swap defense</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-14-mass-sjc-commonwealth-v-kalshiex-preliminary-injunction</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-14-mass-sjc-commonwealth-v-kalshiex-preliminary-injunction" rel="alternate" />
+    <updated>2026-12-14T16:45:00Z</updated>
+    <published>2026-12-14T16:45:00Z</published>
+    <category term="Massachusetts Supreme Judicial Court" />
+    <content type="text">On December 14, 2026 the Massachusetts Supreme Judicial Court issued its decision in Commonwealth vs. KalshiEX LLC, docket SJC-13906, authored by Budd, C.J., with Gaziano, Kafker, Wendlandt, Georges, Dewar and Wolohojian, JJ. present. The opinion states &#x27;For the reasons that follow, we affirm&#x27;, affirming the Superior Court judge&#x27;s allowance of the Commonwealth&#x27;s motion for a preliminary injunction in a civil action commenced in the Superior Court on September 12, 2025. On the defense that the sports event contracts at issue are &#x27;swaps&#x27; under the Commodity Exchange Act, the opinion states that Kalshi &#x27;is not likely to succeed on the merits of this defense&#x27;, states that the court &#x27;cannot agree that &quot;associated with&quot; has such a broad meaning here&#x27;, states that the definition &#x27;refers to financial instruments that are closely causally related to economic and financial outcomes&#x27;, and states of the contracts at issue that &#x27;they do not serve to hedge risk or discover pricing information&#x27;. The Commonwealth was represented by Deputy State Solicitor Gerard J. Cedrone and Assistant Attorneys General. The Commodity Futures Trading Commission appeared as amicus curiae. The order affirmed is a preliminary injunction and the matter returns to the Superior Court.
+
+Primary source: Massachusetts Supreme Judicial Court slip opinion, Commonwealth vs. KalshiEX LLC, SJC-13906 (Dec. 14, 2026), published by the Social Law Library — https://www.socialaw.com/services/slip-opinions/december-2026/commonwealth-vs-kalshiex-llc/
+
+Relevant to: prediction-market platforms, event-contract exchanges, sportsbooks, compliance teams
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
   <entry>
     <title>Pennsylvania Gaming Control Board asks Congress to narrow the federal prediction-market definition in Section 303 of the FY2027 Intelligence Authorization Act</title>
     <id>https://tg3online.github.io/regrisk-radar/#2026-12-14-pgcb-letter-congress-iaa-prediction-market-definition</id>
