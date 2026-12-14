@@ -1,8 +1,31 @@
 {
-  "generated": "2026-12-12T22:52:42Z",
+  "generated": "2026-12-14T10:51:03Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 520,
+  "count": 514,
   "items": [
+    {
+      "id": "2026-12-14-pgcb-letter-congress-iaa-prediction-market-definition",
+      "date": "2026-12-14",
+      "published": "2026-12-14T10:52:00Z",
+      "title": "Pennsylvania Gaming Control Board asks Congress to narrow the federal prediction-market definition in Section 303 of the FY2027 Intelligence Authorization Act",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-14-pgcb-letter-congress-iaa-prediction-market-definition",
+      "issuing_body": "Pennsylvania Gaming Control Board",
+      "source_url": "https://gamingcontrolboard.pa.gov/sites/default/files/2026-12/PGCB%20Ltr%20to%20Congress%20RE%20%202027%20IAA%20-%2012.8.2026_0.pdf",
+      "source_label": "Pennsylvania Gaming Control Board, letter to members of Congress, December 8, 2026 (PDF)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, sports betting operators, state-licensed gaming operators, exchanges listing event contracts",
+      "tags": [
+        "prediction-markets",
+        "event-contracts",
+        "sports-betting",
+        "gaming",
+        "commodity-exchange-act",
+        "preemption",
+        "federal-legislation",
+        "pennsylvania"
+      ]
+    },
     {
       "id": "2026-12-12-titus-cra-resolution-cftc-prediction-markets-rule",
       "date": "2026-12-12",
@@ -11549,171 +11572,6 @@
         "Michigan",
         "preliminary-injunction",
         "Polymarket"
-      ]
-    },
-    {
-      "id": "2026-06-17-nydfs-stablecoin-genius-act",
-      "date": "2026-06-17",
-      "published": "2026-06-17T07:36:19Z",
-      "title": "NYDFS proposes stablecoin regulation aligning New York's framework with the federal GENIUS Act",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-17-nydfs-stablecoin-genius-act",
-      "issuing_body": "NYDFS",
-      "source_url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20260609",
-      "source_label": "NYDFS Press Release (June 9, 2026)",
-      "source_type": "primary_source",
-      "primary_source_status": "retrieved",
-      "relevant_to": "stablecoin issuers, virtual-currency (BitLicense) licensees, custodians, payment-stablecoin platforms",
-      "tags": [
-        "NYDFS",
-        "stablecoins",
-        "GENIUS-Act",
-        "reserves",
-        "risk-management",
-        "New-York",
-        "crypto",
-        "payments",
-        "fintech"
-      ]
-    },
-    {
-      "id": "2026-06-16-cftc-rfi-fintech-ai-defi",
-      "date": "2026-06-16",
-      "published": "2026-06-16T20:00:00Z",
-      "title": "CFTC issues Request for Information on fintech innovation, AI, and digital asset technologies (Release 9254-26)",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-16-cftc-rfi-fintech-ai-defi",
-      "issuing_body": "CFTC",
-      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9254-26",
-      "source_label": "CFTC Press Release 9254-26",
-      "source_type": "primary_source",
-      "primary_source_status": "retrieved",
-      "relevant_to": "DeFi protocols, crypto exchanges, stablecoin issuers, AI trading firms, RWA tokenization platforms",
-      "tags": [
-        "CFTC",
-        "RFI",
-        "fintech",
-        "AI",
-        "DeFi",
-        "stablecoins",
-        "RWA",
-        "digital-assets",
-        "cybersecurity",
-        "tokenization"
-      ]
-    },
-    {
-      "id": "2026-06-16-pennsylvania-sc-skill-games-slot-machines",
-      "date": "2026-06-16",
-      "published": "2026-06-16T19:17:37Z",
-      "title": "Pennsylvania Supreme Court rules skill games are slot machines; 120-day enforcement stay issued",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-16-pennsylvania-sc-skill-games-slot-machines",
-      "issuing_body": "Pennsylvania Supreme Court",
-      "source_url": "https://www.pacourts.us/assets/opinions/Supreme/out/J-97-2025mo.pdf",
-      "source_label": "Pennsylvania Supreme Court Opinion J-97-2025 (majority opinion)",
-      "source_type": "primary_source",
-      "primary_source_status": "retrieved",
-      "relevant_to": "skill game operators, gaming venues (bars, VFWs, fraternal clubs), payment processors, PA legislators",
-      "tags": [
-        "gaming",
-        "skill-games",
-        "Pennsylvania",
-        "state-court",
-        "enforcement-stay",
-        "slot-machines",
-        "Pace-O-Matic"
-      ]
-    },
-    {
-      "id": "2026-06-16-fta-v-tennessee-remittance-tax",
-      "date": "2026-06-16",
-      "published": "2026-06-16T09:15:00Z",
-      "title": "Fintech trade group sues Tennessee to block remittance tax (HB2502)",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-16-fta-v-tennessee-remittance-tax",
-      "issuing_body": "Financial Technology Association v. Tennessee — Davidson County Chancery Court",
-      "source_url": "https://www.thecentersquare.com/tennessee/article_8ba6c1a3-e3a1-4021-99cd-f70b237c3727.html",
-      "source_label": "The Center Square (reporting the FTA v. Tennessee filing)",
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "money transmitters, remittance providers, payment processors, fintechs",
-      "tags": [
-        "payments",
-        "fintech",
-        "remittances",
-        "money-transmission",
-        "state-tax",
-        "dormant-commerce-clause",
-        "litigation",
-        "Tennessee",
-        "HB2502"
-      ]
-    },
-    {
-      "id": "2026-06-16-delaware-new-jersey-crypto-atm-ban",
-      "date": "2026-06-16",
-      "published": "2026-06-16T09:10:00Z",
-      "title": "Delaware (HB 441) and New Jersey (S-2141) advance statewide crypto-ATM bans",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-16-delaware-new-jersey-crypto-atm-ban",
-      "issuing_body": "Delaware General Assembly (HB 441) / New Jersey Legislature (S-2141)",
-      "source_url": "https://thedefiant.io/news/regulation/delaware-new-jersey-ban-crypto-atms-fraud",
-      "source_label": "The Defiant (reporting the Delaware and New Jersey crypto-ATM ban bills)",
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "crypto-ATM/kiosk operators, payment processors, compliance vendors",
-      "tags": [
-        "crypto",
-        "payments",
-        "crypto-atm",
-        "kiosk",
-        "state-legislation",
-        "consumer-protection",
-        "fraud",
-        "Delaware",
-        "New-Jersey"
-      ]
-    },
-    {
-      "id": "2026-06-16-gensler-amicus-sixth-circuit",
-      "date": "2026-06-16",
-      "published": "2026-06-16T09:05:00Z",
-      "title": "Gensler files Sixth Circuit amicus arguing sports prediction markets are not 'swaps'",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-16-gensler-amicus-sixth-circuit",
-      "issuing_body": "Gary Gensler (amicus) — U.S. Court of Appeals for the Sixth Circuit",
-      "source_url": "https://thedefiant.io/news/regulation/gensler-amicus-brief-sports-prediction-markets-cftc-swap-rules",
-      "source_label": "The Defiant (reporting the Gensler Sixth Circuit amicus brief)",
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "prediction-market platforms, derivatives exchanges, crypto exchanges",
-      "tags": [
-        "prediction-markets",
-        "event-contracts",
-        "swaps",
-        "Dodd-Frank",
-        "preemption",
-        "amicus",
-        "Sixth-Circuit",
-        "gaming",
-        "crypto"
-      ]
-    },
-    {
-      "id": "2026-06-16-wisconsin-pi-event-contracts",
-      "date": "2026-06-16",
-      "published": "2026-06-16T09:00:00Z",
-      "title": "Wisconsin moves to block sports event-contract trading on Coinbase, Kalshi, and Robinhood",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-16-wisconsin-pi-event-contracts",
-      "issuing_body": "State of Wisconsin (Attorney General) — U.S. District Court, W.D. Wis.",
-      "source_url": "https://defirate.com/news/wisconsin-block-trading-sports-contracts-kalshi/",
-      "source_label": "DeFi Rate (reporting the Wisconsin preliminary-injunction motion)",
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "prediction-market platforms, crypto exchanges, brokerages",
-      "tags": [
-        "Wisconsin",
-        "prediction-markets",
-        "event-contracts",
-        "preliminary-injunction",
-        "preemption",
-        "gaming",
-        "crypto"
       ]
     }
   ]

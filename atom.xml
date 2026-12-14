@@ -5,7 +5,24 @@
   <id>https://tg3online.github.io/regrisk-radar/</id>
   <link href="https://tg3online.github.io/regrisk-radar/" />
   <link href="https://tg3online.github.io/regrisk-radar/atom.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-12T22:52:42Z</updated>
+  <updated>2026-12-14T10:51:03Z</updated>
+  <entry>
+    <title>Pennsylvania Gaming Control Board asks Congress to narrow the federal prediction-market definition in Section 303 of the FY2027 Intelligence Authorization Act</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-14-pgcb-letter-congress-iaa-prediction-market-definition</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-14-pgcb-letter-congress-iaa-prediction-market-definition" rel="alternate" />
+    <updated>2026-12-14T10:52:00Z</updated>
+    <published>2026-12-14T10:52:00Z</published>
+    <category term="Pennsylvania Gaming Control Board" />
+    <content type="text">In a letter dated December 8, 2026, under the subject line &quot;Fiscal Year 2027 IAA Threat to Pennsylvania Gaming Regulatory Framework,&quot; Pennsylvania Gaming Control Board Executive Director Kevin O&#x27;Toole wrote to seventeen Pennsylvania members of the U.S. House and to Senators John Fetterman and Dave McCormick regarding Section 303 of H.R. 9624 and its Senate companion S. 4615, which would amend the National Security Act of 1947 to bar intelligence personnel from trading on prediction markets involving military operations and geopolitical events. The letter states that the Board fully supports the goal of Section 303, but objects that the section would introduce into federal statute a broad new definition of &quot;prediction market&quot; covering platforms that allow agreements, contracts, transactions or swaps between users over the outcome of non-financial future events, including sports, military actions and elections. The letter notes that the section does not directly amend the Commodity Exchange Act and qualifies its definition with the phrase &quot;In this subsection,&quot; but states that the language could nonetheless be cited as evidence that Congress treats sports and election contracts as swaps under 7 U.S.C. 1a(47)(A). It cites the Ninth Circuit&#x27;s August 28 decision in KalshiEX, LLC v. Assad and the major questions doctrine. The letter asks Congress, before final passage, to take one of two steps: strike the words &quot;swaps,&quot; &quot;sports&quot; and &quot;elections&quot; from the Section 303 definition, or add a rule of construction stating that nothing in the section amends the Commodity Exchange Act, expands CFTC jurisdiction, defines sports or election contracts as swaps, or preempts state gambling or sports wagering law.
+
+Primary source: Pennsylvania Gaming Control Board, letter to members of Congress, December 8, 2026 (PDF) — https://gamingcontrolboard.pa.gov/sites/default/files/2026-12/PGCB%20Ltr%20to%20Congress%20RE%20%202027%20IAA%20-%2012.8.2026_0.pdf
+
+Relevant to: prediction-market platforms, sports betting operators, state-licensed gaming operators, exchanges listing event contracts
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
   <entry>
     <title>Congressional Review Act resolution introduced to overturn the CFTC prediction-markets rule</title>
     <id>https://tg3online.github.io/regrisk-radar/#2026-12-12-titus-cra-resolution-cftc-prediction-markets-rule</id>
@@ -8722,125 +8739,6 @@ RegRisk Radar is regulatory-risk intelligence provided for general informational
 Coverage (reporting filing): SBC Americas (reporting the W.D. Michigan PI denial) — https://sbcamericas.com/2026/06/18/polymarket-denied-injunction-michigan/
 
 Relevant to: prediction-market platforms, event-contract operators, state gaming regulators, sportsbooks
-
-For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
-
-RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
-  </entry>
-  <entry>
-    <title>NYDFS proposes stablecoin regulation aligning New York&#x27;s framework with the federal GENIUS Act</title>
-    <id>https://tg3online.github.io/regrisk-radar/#2026-06-17-nydfs-stablecoin-genius-act</id>
-    <link href="https://tg3online.github.io/regrisk-radar/#2026-06-17-nydfs-stablecoin-genius-act" rel="alternate" />
-    <updated>2026-06-17T07:36:19Z</updated>
-    <published>2026-06-17T07:36:19Z</published>
-    <category term="NYDFS" />
-    <content type="text">On June 9, 2026, the New York State Department of Financial Services, under Acting Superintendent Kaitlin Asrow, proposed a regulation to build on New York&#x27;s existing stablecoin framework and align it with the federal GENIUS Act.
-
-Primary source: NYDFS Press Release (June 9, 2026) — https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20260609
-
-Relevant to: stablecoin issuers, virtual-currency (BitLicense) licensees, custodians, payment-stablecoin platforms
-
-For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
-
-RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
-  </entry>
-  <entry>
-    <title>CFTC issues Request for Information on fintech innovation, AI, and digital asset technologies (Release 9254-26)</title>
-    <id>https://tg3online.github.io/regrisk-radar/#2026-06-16-cftc-rfi-fintech-ai-defi</id>
-    <link href="https://tg3online.github.io/regrisk-radar/#2026-06-16-cftc-rfi-fintech-ai-defi" rel="alternate" />
-    <updated>2026-06-16T20:00:00Z</updated>
-    <published>2026-06-16T20:00:00Z</published>
-    <category term="CFTC" />
-    <content type="text">On June 16, 2026, the CFTC issued Release 9254-26, a Request for Information on fintech innovation, AI, and digital asset technologies. The RFI covers DeFi protocols, AI/ML applications in trading, RWA tokenization, payment stablecoins as margin/collateral, and cybersecurity.
-
-Primary source: CFTC Press Release 9254-26 — https://www.cftc.gov/PressRoom/PressReleases/9254-26
-
-Relevant to: DeFi protocols, crypto exchanges, stablecoin issuers, AI trading firms, RWA tokenization platforms
-
-For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
-
-RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
-  </entry>
-  <entry>
-    <title>Pennsylvania Supreme Court rules skill games are slot machines; 120-day enforcement stay issued</title>
-    <id>https://tg3online.github.io/regrisk-radar/#2026-06-16-pennsylvania-sc-skill-games-slot-machines</id>
-    <link href="https://tg3online.github.io/regrisk-radar/#2026-06-16-pennsylvania-sc-skill-games-slot-machines" rel="alternate" />
-    <updated>2026-06-16T19:17:37Z</updated>
-    <published>2026-06-16T19:17:37Z</published>
-    <category term="Pennsylvania Supreme Court" />
-    <content type="text">On June 15, 2026, the Pennsylvania Supreme Court issued its majority opinion in J-97-2025 (Pace-O-Matic v. Pennsylvania), ruling that skill game machines &#x27;are subject to both the Gaming Act and the Crimes Code,&#x27; overturning a Commonwealth Court ruling. The Court issued a 120-day enforcement stay.
-
-Primary source: Pennsylvania Supreme Court Opinion J-97-2025 (majority opinion) — https://www.pacourts.us/assets/opinions/Supreme/out/J-97-2025mo.pdf
-
-Relevant to: skill game operators, gaming venues (bars, VFWs, fraternal clubs), payment processors, PA legislators
-
-For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
-
-RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
-  </entry>
-  <entry>
-    <title>Fintech trade group sues Tennessee to block remittance tax (HB2502)</title>
-    <id>https://tg3online.github.io/regrisk-radar/#2026-06-16-fta-v-tennessee-remittance-tax</id>
-    <link href="https://tg3online.github.io/regrisk-radar/#2026-06-16-fta-v-tennessee-remittance-tax" rel="alternate" />
-    <updated>2026-06-16T09:15:00Z</updated>
-    <published>2026-06-16T09:15:00Z</published>
-    <category term="Financial Technology Association v. Tennessee — Davidson County Chancery Court" />
-    <content type="text">The Financial Technology Association filed suit in Davidson County (Tennessee) Chancery Court seeking an injunction to block HB2502, a law signed by Gov. Bill Lee in May 2026 that adds a $10 fee on monetary wire transfers abroad plus a 2% tax on transfers over $500 (effective Jan. 1, 2027). The FTA argues the law is unconstitutional under the dormant Commerce Clause.
-
-Coverage (reporting filing): The Center Square (reporting the FTA v. Tennessee filing) — https://www.thecentersquare.com/tennessee/article_8ba6c1a3-e3a1-4021-99cd-f70b237c3727.html
-
-Relevant to: money transmitters, remittance providers, payment processors, fintechs
-
-For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
-
-RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
-  </entry>
-  <entry>
-    <title>Delaware (HB 441) and New Jersey (S-2141) advance statewide crypto-ATM bans</title>
-    <id>https://tg3online.github.io/regrisk-radar/#2026-06-16-delaware-new-jersey-crypto-atm-ban</id>
-    <link href="https://tg3online.github.io/regrisk-radar/#2026-06-16-delaware-new-jersey-crypto-atm-ban" rel="alternate" />
-    <updated>2026-06-16T09:10:00Z</updated>
-    <published>2026-06-16T09:10:00Z</published>
-    <category term="Delaware General Assembly (HB 441) / New Jersey Legislature (S-2141)" />
-    <content type="text">Delaware and New Jersey have each advanced legislation to ban cryptocurrency ATMs statewide, citing fraud losses. Delaware&#x27;s HB 441 passed the House; it would require existing kiosks to go dark upon enactment and be physically removed within 90 days. New Jersey&#x27;s S-2141 cleared the Senate Commerce Committee unanimously.
-
-Coverage (reporting filing): The Defiant (reporting the Delaware and New Jersey crypto-ATM ban bills) — https://thedefiant.io/news/regulation/delaware-new-jersey-ban-crypto-atms-fraud
-
-Relevant to: crypto-ATM/kiosk operators, payment processors, compliance vendors
-
-For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
-
-RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
-  </entry>
-  <entry>
-    <title>Gensler files Sixth Circuit amicus arguing sports prediction markets are not &#x27;swaps&#x27;</title>
-    <id>https://tg3online.github.io/regrisk-radar/#2026-06-16-gensler-amicus-sixth-circuit</id>
-    <link href="https://tg3online.github.io/regrisk-radar/#2026-06-16-gensler-amicus-sixth-circuit" rel="alternate" />
-    <updated>2026-06-16T09:05:00Z</updated>
-    <published>2026-06-16T09:05:00Z</published>
-    <category term="Gary Gensler (amicus) — U.S. Court of Appeals for the Sixth Circuit" />
-    <content type="text">On 2026-06-11, former CFTC and SEC chair Gary Gensler filed an amicus brief with the Sixth Circuit in KalshiEx LLC v. Schuler, arguing that sports-event prediction-market contracts fall outside the statutory definition of a &#x27;swap&#x27; under Dodd-Frank and are therefore not within the CFTC&#x27;s exclusive jurisdiction.
-
-Coverage (reporting filing): The Defiant (reporting the Gensler Sixth Circuit amicus brief) — https://thedefiant.io/news/regulation/gensler-amicus-brief-sports-prediction-markets-cftc-swap-rules
-
-Relevant to: prediction-market platforms, derivatives exchanges, crypto exchanges
-
-For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
-
-RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
-  </entry>
-  <entry>
-    <title>Wisconsin moves to block sports event-contract trading on Coinbase, Kalshi, and Robinhood</title>
-    <id>https://tg3online.github.io/regrisk-radar/#2026-06-16-wisconsin-pi-event-contracts</id>
-    <link href="https://tg3online.github.io/regrisk-radar/#2026-06-16-wisconsin-pi-event-contracts" rel="alternate" />
-    <updated>2026-06-16T09:00:00Z</updated>
-    <published>2026-06-16T09:00:00Z</published>
-    <category term="State of Wisconsin (Attorney General) — U.S. District Court, W.D. Wis." />
-    <content type="text">On 2026-06-09, the State of Wisconsin filed a motion for a preliminary injunction seeking to block KalshiEx, Coinbase, and Robinhood from offering sports event-contract trading to people in the state.
-
-Coverage (reporting filing): DeFi Rate (reporting the Wisconsin preliminary-injunction motion) — https://defirate.com/news/wisconsin-block-trading-sports-contracts-kalshi/
-
-Relevant to: prediction-market platforms, crypto exchanges, brokerages
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 
