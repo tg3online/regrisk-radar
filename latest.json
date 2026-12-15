@@ -1,8 +1,91 @@
 {
-  "generated": "2026-12-14T22:55:09Z",
+  "generated": "2026-12-15T10:56:08Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
   "count": 516,
   "items": [
+    {
+      "id": "2026-12-15-states-sue-cftc-prediction-markets-public-interest-rule",
+      "date": "2026-12-15",
+      "published": "2026-12-15T06:30:00Z",
+      "title": "Twenty-four state attorneys general sue the CFTC to block its prediction-markets public-interest rule",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-15-states-sue-cftc-prediction-markets-public-interest-rule",
+      "issuing_body": "State Attorneys General (24 states); U.S. District Court for the Southern District of Ohio",
+      "source_url": "https://ag.ny.gov/press-release/2026/attorney-general-james-sues-trump-administration-uphold-states-gambling-laws",
+      "source_label": "New York State Office of the Attorney General, press release of December 14, 2026 (with the filed complaint)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, sportsbooks, state-licensed gaming operators",
+      "tags": [
+        "gaming",
+        "crypto",
+        "prediction-markets",
+        "event-contracts",
+        "sports-wagering",
+        "state-ag",
+        "litigation",
+        "cftc"
+      ]
+    },
+    {
+      "id": "2026-12-15-fsoc-final-guidance-nonbank-financial-company-designations",
+      "date": "2026-12-15",
+      "published": "2026-12-15T06:30:00Z",
+      "title": "FSOC final interpretive guidance replaces its 2023 nonbank designation guidance and rescinds the 2023 Analytic Framework",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-15-fsoc-final-guidance-nonbank-financial-company-designations",
+      "issuing_body": "Financial Stability Oversight Council",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25524/authority-to-require-supervision-and-regulation-of-certain-nonbank-financial-companies",
+      "source_label": "Federal Register, FSOC final interpretive guidance, 91 FR 82642 (Dec. 15, 2026), document 2026-25524",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "nonbank financial companies, payments and fintech firms, their counsel and compliance teams",
+      "tags": [
+        "fintech",
+        "nonbank-designation",
+        "financial-stability",
+        "dodd-frank-113",
+        "federal-register"
+      ]
+    },
+    {
+      "id": "2026-12-15-cftc-roundtable-24-7-trading-tokenization",
+      "date": "2026-12-15",
+      "published": "2026-12-15T06:30:00Z",
+      "title": "CFTC holds its 24/7 trading roundtable, with agenda sessions on tokenization, stablecoins and blockchain clearing",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-15-cftc-roundtable-24-7-trading-tokenization",
+      "issuing_body": "CFTC",
+      "source_url": "https://www.cftc.gov/PressRoom/Events/opaeventroundtable121526",
+      "source_label": "CFTC event page and published agenda for the December 15, 2026 roundtable, with CFTC Release 9332-26",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "crypto exchanges, derivatives platforms, stablecoin issuers, clearing and settlement firms",
+      "tags": [
+        "crypto",
+        "tokenization",
+        "stablecoin",
+        "derivatives",
+        "market-structure",
+        "cftc"
+      ]
+    },
+    {
+      "id": "2026-12-15-cftc-2026-2030-strategic-plan-comment-request",
+      "date": "2026-12-15",
+      "published": "2026-12-15T06:30:00Z",
+      "title": "CFTC requests public comment on its draft 2026-2030 Strategic Plan",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-15-cftc-2026-2030-strategic-plan-comment-request",
+      "issuing_body": "CFTC",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25400/cftc-2026-2030-strategic-plan",
+      "source_label": "Federal Register, CFTC notice and request for comment, 91 FR 82765 (Dec. 15, 2026), document 2026-25400",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "derivatives platforms, crypto and event-contract market participants",
+      "tags": [
+        "cftc",
+        "strategic-plan",
+        "comment-deadline",
+        "federal-register"
+      ]
+    },
     {
       "id": "2026-12-14-occ-accepting-payment-stablecoin-issuer-applications-waivers",
       "date": "2026-12-14",
@@ -11521,101 +11604,6 @@
         "NCUA",
         "FinCEN",
         "PPSI"
-      ]
-    },
-    {
-      "id": "2026-06-18-illinois-digital-asset-privilege-tax-sb3019",
-      "date": "2026-06-18",
-      "published": "2026-06-18T07:40:00Z",
-      "title": "Illinois enacts first-in-nation digital-asset transaction tax (SB 3019 / Digital Asset Tax Act)",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-18-illinois-digital-asset-privilege-tax-sb3019",
-      "issuing_body": "State of Illinois (Gov. JB Pritzker)",
-      "source_url": "https://cryptobriefing.com/illinois-digital-asset-trading-tax/",
-      "source_label": "Crypto Briefing (reporting Illinois SB 3019; signing also reported by Yahoo Finance, Bitcoin Magazine, The Defiant)",
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "crypto exchanges, brokers, custodians and wallet providers with Illinois nexus; payment processors; tax/compliance teams",
-      "tags": [
-        "crypto",
-        "payments",
-        "fintech",
-        "state-tax",
-        "digital-asset-tax",
-        "SB3019",
-        "DATA",
-        "Illinois",
-        "first-in-nation"
-      ]
-    },
-    {
-      "id": "2026-06-18-congress-cbdc-ban-road-to-housing-act",
-      "date": "2026-06-18",
-      "published": "2026-06-18T07:38:00Z",
-      "title": "Congress folds a statutory Fed CBDC ban (through 2030) into the 21st Century ROAD to Housing Act (H.R. 6644)",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-18-congress-cbdc-ban-road-to-housing-act",
-      "issuing_body": "U.S. Senate Banking Committee (Congress)",
-      "source_url": "https://www.banking.senate.gov/newsroom/majority/scott-warren-hill-waters-release-updated-bill-text-on-senate-consideration-of-the-21st-century-road-to-housing-act",
-      "source_label": "U.S. Senate Banking Committee Press Release (June 16, 2026)",
-      "source_type": "primary_source",
-      "primary_source_status": "retrieved",
-      "relevant_to": "stablecoin issuers, payment and fintech platforms, banks, digital-dollar infrastructure providers",
-      "tags": [
-        "crypto",
-        "payments",
-        "fintech",
-        "CBDC",
-        "stablecoins",
-        "federal-legislation",
-        "HR6644",
-        "Federal-Reserve"
-      ]
-    },
-    {
-      "id": "2026-06-18-tribal-coalition-amicus-prediction-markets",
-      "date": "2026-06-18",
-      "published": "2026-06-18T07:36:00Z",
-      "title": "Tribal coalition files amicus briefs opposing CFTC/Kalshi preemption of tribal gaming laws",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-18-tribal-coalition-amicus-prediction-markets",
-      "issuing_body": "Tribal Amici (coalition of federally recognized tribes)",
-      "source_url": "https://thedefiant.io/converge/regulation/tribal-coalition-amicus-briefs-prediction-markets-native-land",
-      "source_label": "The Defiant (reporting the Tribal Amici amicus briefs; corroborated by Protos)",
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "prediction-market / event-contract platforms, tribal gaming operators, sportsbooks, exchanges",
-      "tags": [
-        "crypto",
-        "gaming",
-        "prediction-markets",
-        "event-contracts",
-        "preemption",
-        "amicus",
-        "tribal-gaming",
-        "IGRA",
-        "Sixth-Circuit"
-      ]
-    },
-    {
-      "id": "2026-06-17-polymarket-michigan-pi-denied",
-      "date": "2026-06-17",
-      "published": "2026-06-18T07:30:00Z",
-      "title": "W.D. Michigan denies Polymarket PI — court rules sports event contracts are NOT 'swaps' under the CEA; CEA may not preempt state gambling law even if they were",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-17-polymarket-michigan-pi-denied",
-      "issuing_body": "U.S. District Court, W.D. Michigan",
-      "source_url": "https://sbcamericas.com/2026/06/18/polymarket-denied-injunction-michigan/",
-      "source_label": "SBC Americas (reporting the W.D. Michigan PI denial)",
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "prediction-market platforms, event-contract operators, state gaming regulators, sportsbooks",
-      "tags": [
-        "prediction-markets",
-        "event-contracts",
-        "swaps",
-        "CEA",
-        "preemption",
-        "gaming",
-        "Michigan",
-        "preliminary-injunction",
-        "Polymarket"
       ]
     }
   ]
