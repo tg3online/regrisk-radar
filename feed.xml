@@ -5,8 +5,24 @@
     <link>https://tg3online.github.io/regrisk-radar/</link>
     <description>Daily facts-only regulatory radar — crypto, gaming, payments &amp; fintech. Verified against primary sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:49:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:45:59 +0000</lastBuildDate>
     <atom:link href="https://tg3online.github.io/regrisk-radar/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OFAC sanctions a Bahamas-based drug trafficking network of 17 individuals and six entities</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-16-pm-ofac-bahamas-network-cryptocurrency</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-16-pm-ofac-bahamas-network-cryptocurrency</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>U.S. Department of the Treasury, Office of Foreign Assets Control</category>
+      <description>On December 16, 2026 the Treasury Department&#x27;s Office of Foreign Assets Control sanctioned, in its own words, “17 individuals and six entities comprising a Bahamas-based drug trafficking network”, and identified one luxury aircraft procured by the network. Named designees were sanctioned pursuant to Executive Order 14059. Treasury&#x27;s release states that designated individual Sheikh Vashon Ellis “receives drugs sent through Sinaloa Cartel-controlled drug routes and utilizes cryptocurrency” and Chinese brokers in Toronto, Canada, to facilitate drug movements and payments.
+
+Primary source: U.S. Department of the Treasury press release (OFAC), December 16, 2026 — https://home.treasury.gov/news/press-releases/sb0716/
+
+Relevant to: exchanges, payment processors, sanctions-screening and compliance teams
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
     <item>
       <title>Four state financial regulators ask the CFTC to withdraw its crypto asset markets proposal, arguing it wrongly purports to preempt state licensing laws</title>
       <link>https://tg3online.github.io/regrisk-radar/#2026-12-15-four-state-regulators-letter-cftc-crypto-asset-anprm</link>
@@ -194,6 +210,38 @@ RegRisk Radar is regulatory-risk intelligence provided for general informational
 Primary source: New York Attorney General press release, December 15, 2026 — https://ag.ny.gov/press-release/2026/attorney-general-james-secures-11-million-and-cybersecurity-reforms-evolve-bank
 
 Relevant to: banking-as-a-service sponsor banks, fintech partner programs, payment platforms
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>OFAC sanctions six entities and two individuals tied to Cambodian and Laotian scam compounds</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-15-pm-ofac-cyber-designations-scam-compounds</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-15-pm-ofac-cyber-designations-scam-compounds</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>U.S. Department of the Treasury, Office of Foreign Assets Control</category>
+      <description>On December 15, 2026 the Treasury Department&#x27;s Office of Foreign Assets Control sanctioned six entities and two individuals connected to scam compounds in Cambodia and Laos, designating them pursuant to Executive Order 13694 as further amended. Treasury&#x27;s release states that scammers operating at the Tai Chang 1.0 compound have directly targeted American victims through “virtual cryptocurrency investment scams”, and cites that activity as the designation basis for Laos Mobile Communications Sole Co Ltd. The designated entities are Laos Mobile Communications Sole Co Ltd, Leap Somnang Security Co., Ltd., Security Response Cambodia Co., Ltd., ZD Security Co., Ltd, Dara Security Service Co., Ltd. and Best Cambodia Security Service Co., Ltd. The designated individuals are Phat Kimleap and Ban Sophat. The corresponding OFAC recent-action listing carries the program tag CYBER4 and lists no digital currency address.
+
+Primary source: U.S. Department of the Treasury press release (OFAC), December 15, 2026 — https://home.treasury.gov/news/press-releases/sb0711/
+
+Relevant to: exchanges, payment processors, sanctions-screening and compliance teams
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>FDIC notice records a payment stablecoin final rule on the Board&#x27;s December 10 discussion agenda</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-15-pm-fdic-board-payment-stablecoin-final-rule</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-15-pm-fdic-board-payment-stablecoin-final-rule</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>FDIC</category>
+      <description>A Sunshine Act notice published in the Federal Register on December 15, 2026 at 91 FR 82788 records that the Board of Directors of the Federal Deposit Insurance Corporation met at 10:00 a.m. on December 10, 2026 with less than seven days&#x27; advance notice, and that the meeting was webcast to the public. The discussion agenda included an item titled “Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions”, a final rule whose title continues with GENIUS Act requirements and standards for permitted payment stablecoin issuers and insured depository institutions. The same discussion agenda listed a final rule on the combined regulatory capital rule and the 2027 operating budget, and the summary agenda listed a policy statement on the Uniform Financial Institutions Rating System. The notice records the agenda; it does not state the outcome of any vote.
+
+Primary source: Federal Register, FDIC Sunshine Act notice, 91 FR 82788, December 15, 2026 — https://www.federalregister.gov/documents/2026/12/15/2026-25432/sunshine-act-meetings-notice-of-meeting-to-be-held-with-less-than-seven-days-advance-notice
+
+Relevant to: payment stablecoin issuers, banks and bank subsidiaries, crypto custodians
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 

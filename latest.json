@@ -1,8 +1,30 @@
 {
-  "generated": "2026-12-16T10:49:25Z",
+  "generated": "2026-12-16T22:45:59Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 519,
+  "count": 522,
   "items": [
+    {
+      "id": "2026-12-16-pm-ofac-bahamas-network-cryptocurrency",
+      "date": "2026-12-16",
+      "published": "2026-12-16T00:00:00Z",
+      "title": "OFAC sanctions a Bahamas-based drug trafficking network of 17 individuals and six entities",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-16-pm-ofac-bahamas-network-cryptocurrency",
+      "issuing_body": "U.S. Department of the Treasury, Office of Foreign Assets Control",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0716/",
+      "source_label": "U.S. Department of the Treasury press release (OFAC), December 16, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "exchanges, payment processors, sanctions-screening and compliance teams",
+      "tags": [
+        "crypto",
+        "sanctions",
+        "ofac",
+        "enforcement",
+        "designation",
+        "narcotics",
+        "us-federal"
+      ]
+    },
     {
       "id": "2026-12-15-four-state-regulators-letter-cftc-crypto-asset-anprm",
       "date": "2026-12-15",
@@ -257,6 +279,50 @@
         "state-ag",
         "new-york",
         "enforcement"
+      ]
+    },
+    {
+      "id": "2026-12-15-pm-ofac-cyber-designations-scam-compounds",
+      "date": "2026-12-15",
+      "published": "2026-12-15T00:00:00Z",
+      "title": "OFAC sanctions six entities and two individuals tied to Cambodian and Laotian scam compounds",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-15-pm-ofac-cyber-designations-scam-compounds",
+      "issuing_body": "U.S. Department of the Treasury, Office of Foreign Assets Control",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0711/",
+      "source_label": "U.S. Department of the Treasury press release (OFAC), December 15, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "exchanges, payment processors, sanctions-screening and compliance teams",
+      "tags": [
+        "crypto",
+        "sanctions",
+        "ofac",
+        "enforcement",
+        "designation",
+        "investment-fraud",
+        "us-federal"
+      ]
+    },
+    {
+      "id": "2026-12-15-pm-fdic-board-payment-stablecoin-final-rule",
+      "date": "2026-12-15",
+      "published": "2026-12-15T00:00:00Z",
+      "title": "FDIC notice records a payment stablecoin final rule on the Board's December 10 discussion agenda",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-15-pm-fdic-board-payment-stablecoin-final-rule",
+      "issuing_body": "FDIC",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25432/sunshine-act-meetings-notice-of-meeting-to-be-held-with-less-than-seven-days-advance-notice",
+      "source_label": "Federal Register, FDIC Sunshine Act notice, 91 FR 82788, December 15, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment stablecoin issuers, banks and bank subsidiaries, crypto custodians",
+      "tags": [
+        "crypto",
+        "payments",
+        "stablecoin",
+        "payment-stablecoin",
+        "genius-act",
+        "fdic",
+        "us-federal"
       ]
     },
     {
