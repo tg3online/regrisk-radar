@@ -1,0 +1,86 @@
+{
+  "entries": [
+    {
+      "id": "2026-12-15-ftc-klarna-bnpl-buyer-protection-order",
+      "date": "2026-12-15",
+      "published": "2026-12-15T00:00:00Z",
+      "issuing_body": "Federal Trade Commission",
+      "title": "FTC secures $16 million order against buy now, pay later provider Klarna over buyer-protection and refund claims",
+      "facts": "The Federal Trade Commission announced on December 15, 2026 that Klarna agreed to pay $16 million to settle FTC allegations that it falsely claimed buyer protection on purchases and full refunds when sellers failed to deliver. The FTC states that Klarna excludes buyer protection for \"services and event purchases\" and for purchases made with its One-Time Card, and that the conduct violated the FTC Act and the Gramm-Leach-Bliley Act. The complaint and proposed stipulated order were filed in the U.S. District Court for the Southern District of New York on a Commission vote of 2-0. The order bars misleading claims about refunds, returns and dispute rights.",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+      "source_label": "FTC press release, December 15, 2026",
+      "tags": [
+        "fintech",
+        "payments",
+        "bnpl",
+        "ftc",
+        "enforcement",
+        "consumer-protection"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "buy now, pay later providers, consumer lenders, payment processors"
+    },
+    {
+      "id": "2026-12-15-ftc-fleetcor-corpay-final-order-100m",
+      "date": "2026-12-15",
+      "published": "2026-12-15T00:00:00Z",
+      "issuing_body": "Federal Trade Commission",
+      "title": "FTC gives final approval to $100 million order against FleetCor, now Corpay, and its CEO over unauthorized fuel-card fees",
+      "facts": "The Federal Trade Commission announced on December 15, 2026 that it gave final approval to an administrative order requiring FleetCor Technologies Inc., now known as Corpay Inc., and chief executive Ronald Clarke to pay $100 million for charging undisclosed fees, mostly to small businesses using fuel cards. The FTC states that a federal court granted summary judgment for the Commission on all counts in 2023, and that a federal appeals court in 2026 upheld that judgment and the permanent injunction and affirmed the judgment against Clarke on all but one count. The $100 million is for redress to business customers, and FleetCor and Clarke agreed not to oppose reimposing the federal court injunction against Clarke. The Commission vote was 1-0-1, with Chairman Andrew N. Ferguson recused.",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-gives-final-approval-order-requiring-fleetcor-pay-100-million-charging-unauthorized-fees",
+      "source_label": "FTC press release, December 15, 2026",
+      "tags": [
+        "payments",
+        "fuel-cards",
+        "commercial-payments",
+        "ftc",
+        "enforcement"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "commercial card issuers, fleet and fuel card programs, payment processors"
+    },
+    {
+      "id": "2026-12-15-occ-gould-senate-banking-genius-act-testimony",
+      "date": "2026-12-15",
+      "published": "2026-12-15T00:00:00Z",
+      "issuing_body": "Office of the Comptroller of the Currency",
+      "title": "Comptroller Gould tells Senate Banking the OCC has issued its final rule implementing the GENIUS Act for payment stablecoins",
+      "facts": "Comptroller of the Currency Jonathan V. Gould submitted a written statement to the Senate Committee on Banking, Housing, and Urban Affairs for its December 15, 2026 hearing \"Oversight of Prudential Regulators\", stating that \"The OCC recently issued its final rule implementing the GENIUS Act\" and that \"Our rule provides the first clear, practical framework for payment stablecoin innovation throughout the United States with strong standards for reserve backing, redemption, and risk management.\" The OCC announced the appearance in News Release NR 2026-116 of December 15, 2026. The Senate committee lists the hearing as held December 15, 2026 at 10:00 AM in Dirksen 538, with witnesses Michelle Bowman, Jonathan Gould, John Crews and Travis Hill.",
+      "source_url": "https://www.occ.gov/news-issuances/congressional-testimony/2026/ct-occ-2026-116-written.pdf",
+      "source_label": "OCC written congressional testimony, December 15, 2026",
+      "tags": [
+        "crypto",
+        "stablecoin",
+        "genius-act",
+        "occ",
+        "congressional-testimony"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment stablecoin issuers, banks pursuing stablecoin activities, crypto payment firms"
+    },
+    {
+      "id": "2026-12-15-nyag-evolve-bank-data-security-settlement",
+      "date": "2026-12-15",
+      "published": "2026-12-15T00:00:00Z",
+      "issuing_body": "New York State Office of the Attorney General",
+      "title": "New York Attorney General secures $1.1 million and cybersecurity reforms from Evolve Bank & Trust over 2023 breach affecting more than 900,000 New Yorkers",
+      "facts": "The New York Attorney General announced on December 15, 2026 that it \"secured $1.1 million from Evolve Bank & Trust (Evolve)\" following a November 2023 data breach that affected more than 900,000 New Yorkers. The release states that Evolve \"worked with financial technology companies to provide products and services to their customers across the country\", that attackers stole \"33 terabytes of files\", that Evolve did not become aware of the attack until May 2024, and that about 821,000 New Yorkers were notified directly, with notice to newly identified individuals going out \"around April 1, 2025, seventeen months after attackers initially accessed Evolve's systems\". Settlement terms include $1.1 million in penalties and costs, encryption, monitoring controls, annual third-party risk assessments and an incident response plan.",
+      "source_url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-11-million-and-cybersecurity-reforms-evolve-bank",
+      "source_label": "New York Attorney General press release, December 15, 2026",
+      "tags": [
+        "fintech",
+        "banking-as-a-service",
+        "data-security",
+        "state-ag",
+        "new-york",
+        "enforcement"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "banking-as-a-service sponsor banks, fintech partner programs, payment platforms"
+    }
+  ]
+}
