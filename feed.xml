@@ -5,7 +5,7 @@
     <link>https://tg3online.github.io/regrisk-radar/</link>
     <description>Daily facts-only regulatory radar — crypto, gaming, payments &amp; fintech. Verified against primary sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:49:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:49:25 +0000</lastBuildDate>
     <atom:link href="https://tg3online.github.io/regrisk-radar/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Four state financial regulators ask the CFTC to withdraw its crypto asset markets proposal, arguing it wrongly purports to preempt state licensing laws</title>
@@ -130,6 +130,70 @@ RegRisk Radar is regulatory-risk intelligence provided for general informational
 Primary source: Federal Register, CFTC notice and request for comment, 91 FR 82765 (Dec. 15, 2026), document 2026-25400 — https://www.federalregister.gov/documents/2026/12/15/2026-25400/cftc-2026-2030-strategic-plan
 
 Relevant to: derivatives platforms, crypto and event-contract market participants
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>FTC secures $16 million order against buy now, pay later provider Klarna over buyer-protection and refund claims</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-15-ftc-klarna-bnpl-buyer-protection-order</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-15-ftc-klarna-bnpl-buyer-protection-order</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Federal Trade Commission</category>
+      <description>The Federal Trade Commission announced on December 15, 2026 that Klarna agreed to pay $16 million to settle FTC allegations that it falsely claimed buyer protection on purchases and full refunds when sellers failed to deliver. The FTC states that Klarna excludes buyer protection for &quot;services and event purchases&quot; and for purchases made with its One-Time Card, and that the conduct violated the FTC Act and the Gramm-Leach-Bliley Act. The complaint and proposed stipulated order were filed in the U.S. District Court for the Southern District of New York on a Commission vote of 2-0. The order bars misleading claims about refunds, returns and dispute rights.
+
+Primary source: FTC press release, December 15, 2026 — https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer
+
+Relevant to: buy now, pay later providers, consumer lenders, payment processors
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>FTC gives final approval to $100 million order against FleetCor, now Corpay, and its CEO over unauthorized fuel-card fees</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-15-ftc-fleetcor-corpay-final-order-100m</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-15-ftc-fleetcor-corpay-final-order-100m</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Federal Trade Commission</category>
+      <description>The Federal Trade Commission announced on December 15, 2026 that it gave final approval to an administrative order requiring FleetCor Technologies Inc., now known as Corpay Inc., and chief executive Ronald Clarke to pay $100 million for charging undisclosed fees, mostly to small businesses using fuel cards. The FTC states that a federal court granted summary judgment for the Commission on all counts in 2023, and that a federal appeals court in 2026 upheld that judgment and the permanent injunction and affirmed the judgment against Clarke on all but one count. The $100 million is for redress to business customers, and FleetCor and Clarke agreed not to oppose reimposing the federal court injunction against Clarke. The Commission vote was 1-0-1, with Chairman Andrew N. Ferguson recused.
+
+Primary source: FTC press release, December 15, 2026 — https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-gives-final-approval-order-requiring-fleetcor-pay-100-million-charging-unauthorized-fees
+
+Relevant to: commercial card issuers, fleet and fuel card programs, payment processors
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>Comptroller Gould tells Senate Banking the OCC has issued its final rule implementing the GENIUS Act for payment stablecoins</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-15-occ-gould-senate-banking-genius-act-testimony</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-15-occ-gould-senate-banking-genius-act-testimony</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Office of the Comptroller of the Currency</category>
+      <description>Comptroller of the Currency Jonathan V. Gould submitted a written statement to the Senate Committee on Banking, Housing, and Urban Affairs for its December 15, 2026 hearing &quot;Oversight of Prudential Regulators&quot;, stating that &quot;The OCC recently issued its final rule implementing the GENIUS Act&quot; and that &quot;Our rule provides the first clear, practical framework for payment stablecoin innovation throughout the United States with strong standards for reserve backing, redemption, and risk management.&quot; The OCC announced the appearance in News Release NR 2026-116 of December 15, 2026. The Senate committee lists the hearing as held December 15, 2026 at 10:00 AM in Dirksen 538, with witnesses Michelle Bowman, Jonathan Gould, John Crews and Travis Hill.
+
+Primary source: OCC written congressional testimony, December 15, 2026 — https://www.occ.gov/news-issuances/congressional-testimony/2026/ct-occ-2026-116-written.pdf
+
+Relevant to: payment stablecoin issuers, banks pursuing stablecoin activities, crypto payment firms
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>New York Attorney General secures $1.1 million and cybersecurity reforms from Evolve Bank &amp; Trust over 2023 breach affecting more than 900,000 New Yorkers</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-15-nyag-evolve-bank-data-security-settlement</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-15-nyag-evolve-bank-data-security-settlement</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>New York State Office of the Attorney General</category>
+      <description>The New York Attorney General announced on December 15, 2026 that it &quot;secured $1.1 million from Evolve Bank &amp; Trust (Evolve)&quot; following a November 2023 data breach that affected more than 900,000 New Yorkers. The release states that Evolve &quot;worked with financial technology companies to provide products and services to their customers across the country&quot;, that attackers stole &quot;33 terabytes of files&quot;, that Evolve did not become aware of the attack until May 2024, and that about 821,000 New Yorkers were notified directly, with notice to newly identified individuals going out &quot;around April 1, 2025, seventeen months after attackers initially accessed Evolve&#x27;s systems&quot;. Settlement terms include $1.1 million in penalties and costs, encryption, monitoring controls, annual third-party risk assessments and an incident response plan.
+
+Primary source: New York Attorney General press release, December 15, 2026 — https://ag.ny.gov/press-release/2026/attorney-general-james-secures-11-million-and-cybersecurity-reforms-evolve-bank
+
+Relevant to: banking-as-a-service sponsor banks, fintech partner programs, payment platforms
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 
