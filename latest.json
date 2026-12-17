@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17T10:52:46Z",
+  "generated": "2026-12-17T22:44:25Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 517,
+  "count": 516,
   "items": [
     {
       "id": "2026-12-17-sec-nprm-broker-dealer-tokenized-securities-crypto-assets",
@@ -391,6 +391,30 @@
         "enforcement",
         "consumer-protection",
         "nebraska"
+      ]
+    },
+    {
+      "id": "2026-12-17-sec-wisdomtree-tokenized-etf-no-action",
+      "date": "2026-12-17",
+      "published": "2026-12-15T00:00:00Z",
+      "title": "SEC staff issues no-action letter on tokenized shares of the WisdomTree 500 Digital ETF",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-17-sec-wisdomtree-tokenized-etf-no-action",
+      "issuing_body": "U.S. Securities and Exchange Commission, Division of Investment Management",
+      "source_url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+      "source_label": "SEC Division of Investment Management, Office of Chief Counsel, no-action letter response, December 15, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "ETF sponsors, broker-dealers, tokenized securities venues, transfer agents, fund administrators",
+      "tags": [
+        "crypto",
+        "fintech",
+        "sec",
+        "tokenized-securities",
+        "tokenized-etf",
+        "no-action-letter",
+        "investment-company-act",
+        "rule-6c-11",
+        "innovation-exemption"
       ]
     },
     {
@@ -11537,58 +11561,6 @@
         "Section-604",
         "law-enforcement",
         "payments"
-      ]
-    },
-    {
-      "id": "2026-06-20-clarity-act-senate-floor-house-fast-follow",
-      "date": "2026-06-19",
-      "published": "2026-06-20T22:30:00Z",
-      "title": "CLARITY Act placed on Senate Legislative Calendar No. 423; House Agriculture chair commits to fast follow; August recess is the operative deadline; seven Democratic votes remain the gap to cloture",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-20-clarity-act-senate-floor-house-fast-follow",
-      "issuing_body": "U.S. Senate (Senate Banking Committee markup; Senate Legislative Calendar No. 423) / House Agriculture digital-assets subcommittee (Rep. Dusty Johnson statement)",
-      "source_url": "https://thedefiant.io/news/regulation/clarity-act-senate-floor-seven-democrat-math-house-fast-follow",
-      "source_label": "The Defiant (June 19, 2026; corroborated by PYMNTS.com, Yahoo Finance, CoinPedia, and Seeking Alpha)",
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "crypto exchanges, digital-asset market participants, stablecoin issuers, prediction-market platforms, brokerages, DeFi protocols, fintech companies",
-      "tags": [
-        "crypto",
-        "fintech",
-        "payments",
-        "gaming",
-        "prediction-markets",
-        "CLARITY-Act",
-        "digital-asset-market-structure",
-        "Senate",
-        "cloture",
-        "August-recess",
-        "CFTC",
-        "SEC"
-      ]
-    },
-    {
-      "id": "2026-06-20-gaming-coalition-clarity-act-sports-carveout",
-      "date": "2026-06-16",
-      "published": "2026-06-20T22:30:00Z",
-      "title": "AGA, tribal gaming groups, and labor unions send Senate letter demanding CLARITY Act include explicit ban on prediction-market sports event contracts",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-20-gaming-coalition-clarity-act-sports-carveout",
-      "issuing_body": "American Gaming Association, Indian Gaming Association, AFL-CIO Hotel and Gaming Trades Council, UNITE HERE (coalition letter to U.S. Senate, June 16, 2026)",
-      "source_url": "https://thedefiant.io/news/regulation/gaming-industry-tribes-and-unions-press-senate-to-ban-sports-prediction-markets",
-      "source_label": "The Defiant (June 17, 2026; corroborated by CryptoNews, AMBCrypto, Sportsbook Review, Yogonet, BanklessTimes, and Covers.com)",
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "prediction-market operators, gaming operators, tribal gaming entities, sportsbooks, CFTC-registered entities",
-      "tags": [
-        "gaming",
-        "prediction-markets",
-        "event-contracts",
-        "CLARITY-Act",
-        "Senate",
-        "AGA",
-        "tribal-gaming",
-        "labor",
-        "sports-betting",
-        "legislative-advocacy"
       ]
     }
   ]
