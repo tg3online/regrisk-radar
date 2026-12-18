@@ -1,8 +1,56 @@
 {
-  "generated": "2026-12-17T22:44:25Z",
+  "generated": "2026-12-18T10:45:44Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 516,
+  "count": 518,
   "items": [
+    {
+      "id": "2026-12-18-doj-sdny-block-cash-app-bank-secrecy-act-dpa",
+      "date": "2026-12-18",
+      "published": "2026-12-18T10:50:00Z",
+      "title": "DOJ charges Block, Inc. with violating the Bank Secrecy Act over Cash App anti-money-laundering failures and defers prosecution for three years under a $964,432,110 criminal monetary penalty",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-18-doj-sdny-block-cash-app-bank-secrecy-act-dpa",
+      "issuing_body": "U.S. Department of Justice, U.S. Attorney's Office for the Southern District of New York",
+      "source_url": "https://www.justice.gov/usao-sdny/pr/cash-app-operator-block-charged-violating-bank-secrecy-act",
+      "source_label": "U.S. Attorney's Office, S.D.N.Y. - press release 26-382 (Dec. 17, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment apps, money services businesses, crypto-enabled consumer platforms, BSA/AML compliance teams",
+      "tags": [
+        "payments",
+        "fintech",
+        "crypto",
+        "bitcoin",
+        "bsa",
+        "aml",
+        "enforcement",
+        "deferred-prosecution-agreement",
+        "doj"
+      ]
+    },
+    {
+      "id": "2026-12-18-sec-nasdaq-graniteshares-3x-bitcoin-ether-etf-listing",
+      "date": "2026-12-18",
+      "published": "2026-12-18T10:50:00Z",
+      "title": "SEC publishes Nasdaq's immediately effective rule filing to list and trade the GraniteShares 3x Long Bitcoin ETF and 3x Long Ether ETF, with comments due January 8, 2027",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-18-sec-nasdaq-graniteshares-3x-bitcoin-ether-etf-listing",
+      "issuing_body": "U.S. Securities and Exchange Commission",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/18/2026-25768/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
+      "source_label": "Federal Register - SEC Release No. 34-107181, 91 FR 83900 (Dec. 18, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "crypto ETP issuers, national securities exchanges, broker-dealers, listing and product compliance teams",
+      "tags": [
+        "crypto",
+        "etp",
+        "exchange-listing",
+        "sro-rule-filing",
+        "leveraged-products",
+        "bitcoin",
+        "ether",
+        "nasdaq",
+        "sec"
+      ]
+    },
     {
       "id": "2026-12-17-sec-nprm-broker-dealer-tokenized-securities-crypto-assets",
       "date": "2026-12-17",
