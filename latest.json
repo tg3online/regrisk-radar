@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18T10:45:44Z",
+  "generated": "2026-12-18T22:42:35Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 518,
+  "count": 519,
   "items": [
     {
       "id": "2026-12-18-doj-sdny-block-cash-app-bank-secrecy-act-dpa",
@@ -49,6 +49,29 @@
         "ether",
         "nasdaq",
         "sec"
+      ]
+    },
+    {
+      "id": "2026-12-17-doj-minnesota-money-transmitter-laundering-plea",
+      "date": "2026-12-17",
+      "published": "2026-12-17T14:23:25Z",
+      "title": "DOJ: former operator at a Minnesota money transmitting business pleads guilty to laundering more than $750,000 in drug proceeds through transfers structured below $1,000",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-17-doj-minnesota-money-transmitter-laundering-plea",
+      "issuing_body": "U.S. Department of Justice, Criminal Division",
+      "source_url": "https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
+      "source_label": "U.S. Department of Justice, Office of Public Affairs press release 26-1502 (December 17, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "money services businesses, money transmitters, payment processors, BSA/AML compliance teams",
+      "tags": [
+        "payments",
+        "fintech",
+        "aml",
+        "money-transmission",
+        "msb",
+        "structuring",
+        "enforcement",
+        "doj"
       ]
     },
     {
