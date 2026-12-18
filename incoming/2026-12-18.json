@@ -1,0 +1,52 @@
+{
+  "entries": [
+    {
+      "id": "2026-12-18-doj-sdny-block-cash-app-bank-secrecy-act-dpa",
+      "date": "2026-12-18",
+      "published": "2026-12-18T10:50:00Z",
+      "issuing_body": "U.S. Department of Justice, U.S. Attorney's Office for the Southern District of New York",
+      "title": "DOJ charges Block, Inc. with violating the Bank Secrecy Act over Cash App anti-money-laundering failures and defers prosecution for three years under a $964,432,110 criminal monetary penalty",
+      "facts": "On December 17, 2026 the U.S. Attorney's Office for the Southern District of New York announced that Block, Inc., the operator of Cash App, was charged with willfully failing to implement and maintain an effective anti-money laundering program in violation of the Bank Secrecy Act from at least about November 2019 through about March 2023, and that prosecution will be deferred for three years with the charge dismissed if Block complies with the agreement. The releases state a total criminal monetary penalty of $964,432,110, consisting of a $200,000,000 criminal monetary penalty and $764,432,110 in forfeiture, with a credit of $200,000,000 for penalties Block paid to regulators in 2025, leaving a net monetary penalty of $764,432,110. The releases state that Block failed to implement effective controls to mitigate the risks associated with Cash App BTC activity, and that an internal estimate tied about 47 percent of Cash App peer-to-peer BTC volume from January 2022 to February 2023, totaling $423,958,224, to suspended or closed accounts. Block must cooperate with the government, implement, maintain and enhance anti-money laundering controls across Cash App, report annually to the Department, and certify compliance at the end of the agreement. The matter is assigned to U.S. District Judge Colleen McMahon. Homeland Security Investigations, the Department of Labor Office of Inspector General and the FDIC Office of Inspector General are named as investigating, and an existing New York State Department of Financial Services monitorship and an independent consultant under a multistate regulatory resolution are described as ongoing.",
+      "source_url": "https://www.justice.gov/usao-sdny/pr/cash-app-operator-block-charged-violating-bank-secrecy-act",
+      "source_label": "U.S. Attorney's Office, S.D.N.Y. - press release 26-382 (Dec. 17, 2026)",
+      "tags": [
+        "payments",
+        "fintech",
+        "crypto",
+        "bitcoin",
+        "bsa",
+        "aml",
+        "enforcement",
+        "deferred-prosecution-agreement",
+        "doj"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment apps, money services businesses, crypto-enabled consumer platforms, BSA/AML compliance teams"
+    },
+    {
+      "id": "2026-12-18-sec-nasdaq-graniteshares-3x-bitcoin-ether-etf-listing",
+      "date": "2026-12-18",
+      "published": "2026-12-18T10:50:00Z",
+      "issuing_body": "U.S. Securities and Exchange Commission",
+      "title": "SEC publishes Nasdaq's immediately effective rule filing to list and trade the GraniteShares 3x Long Bitcoin ETF and 3x Long Ether ETF, with comments due January 8, 2027",
+      "facts": "The Federal Register of December 18, 2026 carries SEC Release No. 34-107181 at 91 FR 83900, a notice dated December 15, 2026 of a proposed rule change filed by The Nasdaq Stock Market LLC on December 11, 2026 (File No. SR-NASDAQ-2026-118) to list and trade shares of the GraniteShares 3x Long Bitcoin ETF and the GraniteShares 3x Long Ether ETF, each a series of GraniteShares ETP Trust, under Nasdaq Rule 5711(d) governing Commodity-Based Trust Shares. The notice states that each fund seeks daily investment results, before fees and expenses, that correspond to three times the daily performance of its benchmark, the Solactive Bitcoin Futures Index or the Solactive Ether Futures Index, that the funds will not invest in bitcoin or ether directly, and that exposure is obtained primarily through CME futures contracts with swaps and options as complements. The Exchange designated the filing non-controversial under Section 19(b)(3)(A) of the Act and Rule 19b-4(f)(6), the notice states the filing has become effective pursuant to Section 19(b)(3)(A)(iii) and that the Commission waives the operative delay and designates the proposed rule change as operative upon filing, and the Commission states it is publishing the notice to solicit comments, due on or before January 8, 2027. The Exchange acknowledges the funds do not meet the standard set forth in Rule 5711(d)(vi), which prohibits leveraged products. The notice records that the Commission may summarily suspend the rule change within 60 days of filing, and that the funds' registration statement is still a draft and is not yet effective, so the shares will not trade until it becomes effective.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/18/2026-25768/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate",
+      "source_label": "Federal Register - SEC Release No. 34-107181, 91 FR 83900 (Dec. 18, 2026)",
+      "tags": [
+        "crypto",
+        "etp",
+        "exchange-listing",
+        "sro-rule-filing",
+        "leveraged-products",
+        "bitcoin",
+        "ether",
+        "nasdaq",
+        "sec"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "crypto ETP issuers, national securities exchanges, broker-dealers, listing and product compliance teams"
+    }
+  ]
+}
