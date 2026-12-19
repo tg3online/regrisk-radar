@@ -5,7 +5,7 @@
   <id>https://tg3online.github.io/regrisk-radar/</id>
   <link href="https://tg3online.github.io/regrisk-radar/" />
   <link href="https://tg3online.github.io/regrisk-radar/atom.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-19T10:48:12Z</updated>
+  <updated>2026-12-19T22:44:25Z</updated>
   <entry>
     <title>DOJ charges Block, Inc. with violating the Bank Secrecy Act over Cash App anti-money-laundering failures and defers prosecution for three years under a $964,432,110 criminal monetary penalty</title>
     <id>https://tg3online.github.io/regrisk-radar/#2026-12-18-doj-sdny-block-cash-app-bank-secrecy-act-dpa</id>
@@ -52,6 +52,23 @@ RegRisk Radar is regulatory-risk intelligence provided for general informational
 Primary source: U.S. Supreme Court docket No. 26-344 — https://www.supremecourt.gov/docket/docketfiles/html/public/26-344.html
 
 Relevant to: prediction-market platforms, crypto derivatives venues, state gaming regulators
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
+  <entry>
+    <title>FinCEN publishes a Financial Trend Analysis reporting about $319 billion of identity-related suspicious activity in 2025 Bank Secrecy Act reporting</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-19-fincen-identity-related-suspicious-activity-trend-analysis</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-19-fincen-identity-related-suspicious-activity-trend-analysis" rel="alternate" />
+    <updated>2026-12-18T00:00:00Z</updated>
+    <published>2026-12-18T00:00:00Z</published>
+    <category term="U.S. Department of the Treasury, Financial Crimes Enforcement Network" />
+    <content type="text">A Treasury press release dated Dec. 18, 2026 announces a FinCEN Financial Trend Analysis titled &quot;Identity-Related Suspicious Activity Trends in Bank Secrecy Act Data between 2019 and 2025: Fraud Dominates Threat Landscape&quot;. The release states that in 2025 FinCEN received about 5 million Bank Secrecy Act reports identifying more than $950 billion in suspicious activity, about 3.1 percent of U.S. GDP, and that about 2.3 million of those reports, or 46 percent, involved identity-related suspicious activity identifying about $319 billion. It states that about 2 million identity-related reports in 2025 were associated with suspected fraud, totaling about $243 billion, and that FinCEN analyzed about 16 million identity-related reports totaling more than $2.1 trillion across 2019 to 2025. It states that &quot;Fraud-related suspicious activity more than doubled between 2019 and 2025 in both volume and value&quot;, that account takeover-related suspicious activity rose 425 percent by value with about 237,000 reports totaling more than $25 billion in 2025, that cyber-incident suspicious activity rose 333 percent by value and 242 percent by volume, and that abuse of access rose 234 percent by volume. The analysis is published at fincen.gov.
+
+Primary source: U.S. Department of the Treasury press release sb0718 — https://home.treasury.gov/news/press-releases/sb0718/
+
+Relevant to: banks, money services businesses, payment processors, neobanks, compliance teams
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 
@@ -205,6 +222,23 @@ RegRisk Radar is regulatory-risk intelligence provided for general informational
 Primary source: U.S. Senate, Office of Senator Alsobrooks press release — https://www.alsobrooks.senate.gov/news/press-releases/alsobrooks-justice-introduce-no-betting-on-patients-act-banning-prediction-markets-from-betting-on-clinical-trials-and-drug-approvals/
 
 Relevant to: prediction-market platforms, event-contract exchanges, contract-listing and compliance teams
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
+  <entry>
+    <title>SEC Division of Corporation Finance states that covered onchain lending pool activities do not involve the offer and sale of securities</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-19-sec-corpfin-onchain-lending-pools-statement</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-19-sec-corpfin-onchain-lending-pools-statement" rel="alternate" />
+    <updated>2026-12-16T00:00:00Z</updated>
+    <published>2026-12-16T00:00:00Z</published>
+    <category term="U.S. Securities and Exchange Commission, Division of Corporation Finance" />
+    <content type="text">In a statement dated Dec. 16, 2026 titled &quot;Statement on Onchain Lending Pools&quot;, the SEC&#x27;s Division of Corporation Finance states that it is &quot;the Division&#x27;s view that Covered Lending Pool Activities do not involve the offer and sale of securities&quot; under Securities Act Section 2(a)(1) or Exchange Act Section 3(a)(10), and that participants need not register those transactions or rely on an exemption. The statement defines Covered Lending Pool Activities as permissionless supplying and borrowing of non-security crypto assets through smart contracts, including the issuance and redemption of Pool Tokens and the maintenance of position ledger entries, and addresses Pool Providers, Administrators, Suppliers, Borrowers, Liquidators and Oracles. Coverage is limited to pools using Non-Privileged Smart Contracts, or Privileged Smart Contracts whose access controls cannot materially affect returns. The statement excludes tokenized securities and non-security crypto assets subject to an investment contract, including as collateral, expresses no view on Investment Company Act or Advisers Act status, and does not address the marketing or promotion of a pool. It states that the view &quot;is not dispositive&quot; as to any specific activity, that it &quot;represents the views of the staff of the Division of Corporation Finance&quot;, that it &quot;is not a rule, regulation, guidance, or statement of the U.S. Securities and Exchange Commission&quot;, and that &quot;the Commission has neither approved nor disapproved its content.&quot; No release number is assigned to the statement.
+
+Primary source: SEC Division of Corporation Finance, Statement on Onchain Lending Pools — https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626
+
+Relevant to: DeFi lending protocols, crypto exchanges, tokenization platforms, digital asset counsel
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 

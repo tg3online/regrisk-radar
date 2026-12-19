@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-19T10:48:12Z",
+  "generated": "2026-12-19T22:44:25Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 525,
+  "count": 527,
   "items": [
     {
       "id": "2026-12-18-doj-sdny-block-cash-app-bank-secrecy-act-dpa",
@@ -70,6 +70,28 @@
         "event-contracts",
         "prediction-markets",
         "preemption"
+      ]
+    },
+    {
+      "id": "2026-12-19-fincen-identity-related-suspicious-activity-trend-analysis",
+      "date": "2026-12-19",
+      "published": "2026-12-18T00:00:00Z",
+      "title": "FinCEN publishes a Financial Trend Analysis reporting about $319 billion of identity-related suspicious activity in 2025 Bank Secrecy Act reporting",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-19-fincen-identity-related-suspicious-activity-trend-analysis",
+      "issuing_body": "U.S. Department of the Treasury, Financial Crimes Enforcement Network",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0718/",
+      "source_label": "U.S. Department of the Treasury press release sb0718",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "banks, money services businesses, payment processors, neobanks, compliance teams",
+      "tags": [
+        "payments",
+        "fintech",
+        "fincen",
+        "bsa",
+        "aml",
+        "fraud",
+        "identity"
       ]
     },
     {
@@ -261,6 +283,27 @@
         "legislation",
         "prediction-markets",
         "event-contracts"
+      ]
+    },
+    {
+      "id": "2026-12-19-sec-corpfin-onchain-lending-pools-statement",
+      "date": "2026-12-19",
+      "published": "2026-12-16T00:00:00Z",
+      "title": "SEC Division of Corporation Finance states that covered onchain lending pool activities do not involve the offer and sale of securities",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-19-sec-corpfin-onchain-lending-pools-statement",
+      "issuing_body": "U.S. Securities and Exchange Commission, Division of Corporation Finance",
+      "source_url": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626",
+      "source_label": "SEC Division of Corporation Finance, Statement on Onchain Lending Pools",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "DeFi lending protocols, crypto exchanges, tokenization platforms, digital asset counsel",
+      "tags": [
+        "crypto",
+        "defi",
+        "sec",
+        "staff-statement",
+        "lending-pools",
+        "securities"
       ]
     },
     {
