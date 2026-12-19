@@ -1,0 +1,125 @@
+{
+  "entries": [
+    {
+      "id": "2026-12-19-cftc-rsbix-matchbook-us-dcm-designation",
+      "date": "2026-12-19",
+      "published": "2026-12-17T00:00:00Z",
+      "issuing_body": "U.S. Commodity Futures Trading Commission",
+      "title": "CFTC registry lists RSBIX, LLC, doing business as Matchbook US, as a Designated Contract Market with a December 17, 2026 status date",
+      "facts": "The CFTC Trading Organizations registry carries a row reading \"RSBIX, LLC\", status \"Designated\", date 12/17/2026, with the remark \"Also doing business as or under the name Matchbook US\" and a link to eight filing documents. The same registry page lists Frontier Data Exchange LLC and Thesis Derivatives Exchange NA LLC as \"Pending\" with a date of 12/15/2026, and Basis Market Exchange LLC as \"Pending\" with a date of 12/01/2026. The registry does not label the date column as an order date, and the underlying designation order was not retrieved.",
+      "source_url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations",
+      "source_label": "CFTC Trading Organizations registry",
+      "tags": [
+        "gaming",
+        "cftc",
+        "designated-contract-market",
+        "event-contracts",
+        "prediction-markets"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, sportsbook operators"
+    },
+    {
+      "id": "2026-12-19-scotus-26-344-nadex-cryptocom-nevada-reply",
+      "date": "2026-12-19",
+      "published": "2026-12-18T00:00:00Z",
+      "issuing_body": "Supreme Court of the United States",
+      "title": "Petitioner's reply submitted December 18, 2026 in Supreme Court No. 26-344, North American Derivatives Exchange, Inc., dba Crypto.com Derivatives North America v. Nevada",
+      "facts": "The Supreme Court public docket for No. 26-344 carries the entry \"Dec 18 2026 Reply of North American Derivatives Exchange, Inc. d/b/a Crypto.com | Derivatives North America submitted.\" The petition seeks review of an August 28, 2026 decision of the U.S. Court of Appeals for the Ninth Circuit, case number 25-7187, and was docketed September 15, 2026. Ten filings are docketed December 7, 2026: the brief for the State Respondents, the brief of respondent Nevada Resort Association, and amicus briefs of Ohio et al., the International Association of Gaming Regulators et al., the American Gaming Association, Stop Predatory Gambling et al., Indian Tribes et al., former CFTC Chairman Gary Gensler, the Nevada Council on Problem Gambling et al., and the National Council of Legislators from Gaming States. The docket records no grant, denial or conference date.",
+      "source_url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-344.html",
+      "source_label": "U.S. Supreme Court docket No. 26-344",
+      "tags": [
+        "crypto",
+        "gaming",
+        "supreme-court",
+        "event-contracts",
+        "prediction-markets",
+        "preemption"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, crypto derivatives venues, state gaming regulators"
+    },
+    {
+      "id": "2026-12-19-scotus-26-299-flaherty-kalshiex-petitioners-reply",
+      "date": "2026-12-19",
+      "published": "2026-12-17T00:00:00Z",
+      "issuing_body": "Supreme Court of the United States",
+      "title": "New Jersey petitioners' reply submitted December 17, 2026 in Supreme Court No. 26-299, Flaherty v. KalshiEX, LLC",
+      "facts": "The Supreme Court public docket for No. 26-299, captioned \"Mary Jo Flaherty, Interim Director, New Jersey Division of Gaming Enforcement, et al., Petitioners v. KalshiEX, LLC\", carries the entry \"Dec 17 2026 Reply of Mary Jo Flaherty and Jennifer Davenport submitted.\" The docket also records \"Dec 07 2026 Brief of respondent KalshiEX, LLC in opposition filed.\" and \"Dec 04 2026 Brief amicus curiae of De Silva Law Offices, LLC filed.\" The petition was filed September 2, 2026 and docketed September 8, 2026, and seeks review of an April 6, 2026 decision of the U.S. Court of Appeals for the Third Circuit, case number 25-1922. Response deadlines were extended twice, to November 9, 2026 and then to December 7, 2026.",
+      "source_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-299.html",
+      "source_label": "U.S. Supreme Court docket No. 26-299",
+      "tags": [
+        "gaming",
+        "supreme-court",
+        "event-contracts",
+        "prediction-markets",
+        "preemption"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, state gaming regulators"
+    },
+    {
+      "id": "2026-12-19-no-betting-on-patients-act-introduced",
+      "date": "2026-12-19",
+      "published": "2026-12-16T00:00:00Z",
+      "issuing_body": "United States Senate, Office of Senator Angela Alsobrooks",
+      "title": "Senators Alsobrooks and Justice introduce the No Betting on Patients Act, with companion legislation introduced in the House by Representatives Ocasio-Cortez and Moore",
+      "facts": "A December 16, 2026 release from the office of Senator Angela Alsobrooks states that Senator Alsobrooks, Democrat of Maryland, and Senator Jim Justice, Republican of West Virginia, introduced the No Betting on Patients Act, which \"would prohibit prediction markets from offering wagers on clinical trials and drug approvals\". The release states that Representative Alexandria Ocasio-Cortez, Democrat of New York, and Representative Riley Moore, Republican of West Virginia, \"introduced companion legislation in the House of Representatives\". The release quotes Senator Justice saying \"This bill is narrow.\" The release states no bill number for either chamber, names no committee referral, and names no statute or agency. It links the bill text as a PDF.",
+      "source_url": "https://www.alsobrooks.senate.gov/news/press-releases/alsobrooks-justice-introduce-no-betting-on-patients-act-banning-prediction-markets-from-betting-on-clinical-trials-and-drug-approvals/",
+      "source_label": "U.S. Senate, Office of Senator Alsobrooks press release",
+      "tags": [
+        "gaming",
+        "congress",
+        "legislation",
+        "prediction-markets",
+        "event-contracts"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, contract-listing and compliance teams"
+    },
+    {
+      "id": "2026-12-19-frb-fixed-dollar-thresholds-proposal-r-1912",
+      "date": "2026-12-19",
+      "published": "2026-12-17T00:00:00Z",
+      "issuing_body": "Board of Governors of the Federal Reserve System",
+      "title": "Federal Reserve Board invites comment on a proposal to update more than 20 fixed-dollar thresholds across its banking regulations, Docket No. R-1912",
+      "facts": "A December 17, 2026 Federal Reserve Board release announces a proposal to update more than 20 fixed-dollar thresholds across its banking regulations. The linked Federal Register notice carries Docket No. R-1912 and RIN 7100-AH40 and covers 12 CFR Parts 208, 223, 225, 238, 239, 241, 246, 251, 252 and 262, with a footnote stating that it \"includes amendments to Regulations H, W, Y, LL, MM, OO, XX, TT, and YY.\" Listed changes include Regulation Y thresholds at 12 CFR 225.14(a)(1)(vi) and 225.14(c)(6)(ii) rising from $300 million to $1 billion, thresholds at 225.14(c)(6)(i)(B) and 225.14(c)(6)(iii)(C) rising from $7.5 billion to $25 billion, thresholds at 225.24(a)(2)(iv) and (v) rising from $150 million to $3 billion, and the FR Y-6 annual audit threshold rising from $500 million to $3 billion. The release states that comments are due 60 days after publication in the Federal Register.",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "source_label": "Federal Reserve Board press release",
+      "tags": [
+        "fintech",
+        "federal-reserve",
+        "proposed-rule",
+        "bank-holding-company",
+        "thresholds"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "fintechs pursuing bank or holding company applications, bank holding companies, charter counsel"
+    },
+    {
+      "id": "2026-12-19-cftc-cpo-annual-affirmation-removed-9338-26",
+      "date": "2026-12-19",
+      "published": "2026-12-17T00:00:00Z",
+      "issuing_body": "U.S. Commodity Futures Trading Commission, Market Participants Division",
+      "title": "CFTC staff removes the annual affirmation requirement from a registration no-action position for certain commodity pool operators, Release Number 9338-26",
+      "facts": "CFTC Release Number 9338-26 of December 17, 2026 is headlined \"CFTC Staff Removes Annual Affirmation Requirement from No-Action Position for Certain Commodity Pool Operators\". The release states that the Market Participants Division issued a no-action letter that \"removes the annual affirmation requirement\" and that the letter \"amends and restates CFTC Staff Letter 25-50, as amended by CFTC Staff Letter No. 26-06\". The release describes the affected operators as those \"registered as investment advisers with the Securities and Exchange Commission, who operate commodity pools privately offered solely to sophisticated investors known as qualified eligible persons\". A related link on the page points to CFTC Staff Letter No. 26-34. The release states no effective date, no compliance deadline and no CFTC regulation part number.",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9338-26",
+      "source_label": "CFTC press release 9338-26",
+      "tags": [
+        "fintech",
+        "cftc",
+        "no-action",
+        "commodity-pool-operator",
+        "registration-relief"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "fund operators, commodity pool operators, SEC-registered investment advisers"
+    }
+  ]
+}
