@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18T22:42:35Z",
+  "generated": "2026-12-19T10:48:12Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 519,
+  "count": 525,
   "items": [
     {
       "id": "2026-12-18-doj-sdny-block-cash-app-bank-secrecy-act-dpa",
@@ -52,6 +52,27 @@
       ]
     },
     {
+      "id": "2026-12-19-scotus-26-344-nadex-cryptocom-nevada-reply",
+      "date": "2026-12-19",
+      "published": "2026-12-18T00:00:00Z",
+      "title": "Petitioner's reply submitted December 18, 2026 in Supreme Court No. 26-344, North American Derivatives Exchange, Inc., dba Crypto.com Derivatives North America v. Nevada",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-19-scotus-26-344-nadex-cryptocom-nevada-reply",
+      "issuing_body": "Supreme Court of the United States",
+      "source_url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-344.html",
+      "source_label": "U.S. Supreme Court docket No. 26-344",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, crypto derivatives venues, state gaming regulators",
+      "tags": [
+        "crypto",
+        "gaming",
+        "supreme-court",
+        "event-contracts",
+        "prediction-markets",
+        "preemption"
+      ]
+    },
+    {
       "id": "2026-12-17-doj-minnesota-money-transmitter-laundering-plea",
       "date": "2026-12-17",
       "published": "2026-12-17T14:23:25Z",
@@ -99,6 +120,86 @@
       ]
     },
     {
+      "id": "2026-12-19-cftc-rsbix-matchbook-us-dcm-designation",
+      "date": "2026-12-19",
+      "published": "2026-12-17T00:00:00Z",
+      "title": "CFTC registry lists RSBIX, LLC, doing business as Matchbook US, as a Designated Contract Market with a December 17, 2026 status date",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-19-cftc-rsbix-matchbook-us-dcm-designation",
+      "issuing_body": "U.S. Commodity Futures Trading Commission",
+      "source_url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations",
+      "source_label": "CFTC Trading Organizations registry",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, sportsbook operators",
+      "tags": [
+        "gaming",
+        "cftc",
+        "designated-contract-market",
+        "event-contracts",
+        "prediction-markets"
+      ]
+    },
+    {
+      "id": "2026-12-19-scotus-26-299-flaherty-kalshiex-petitioners-reply",
+      "date": "2026-12-19",
+      "published": "2026-12-17T00:00:00Z",
+      "title": "New Jersey petitioners' reply submitted December 17, 2026 in Supreme Court No. 26-299, Flaherty v. KalshiEX, LLC",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-19-scotus-26-299-flaherty-kalshiex-petitioners-reply",
+      "issuing_body": "Supreme Court of the United States",
+      "source_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-299.html",
+      "source_label": "U.S. Supreme Court docket No. 26-299",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, state gaming regulators",
+      "tags": [
+        "gaming",
+        "supreme-court",
+        "event-contracts",
+        "prediction-markets",
+        "preemption"
+      ]
+    },
+    {
+      "id": "2026-12-19-frb-fixed-dollar-thresholds-proposal-r-1912",
+      "date": "2026-12-19",
+      "published": "2026-12-17T00:00:00Z",
+      "title": "Federal Reserve Board invites comment on a proposal to update more than 20 fixed-dollar thresholds across its banking regulations, Docket No. R-1912",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-19-frb-fixed-dollar-thresholds-proposal-r-1912",
+      "issuing_body": "Board of Governors of the Federal Reserve System",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "source_label": "Federal Reserve Board press release",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "fintechs pursuing bank or holding company applications, bank holding companies, charter counsel",
+      "tags": [
+        "fintech",
+        "federal-reserve",
+        "proposed-rule",
+        "bank-holding-company",
+        "thresholds"
+      ]
+    },
+    {
+      "id": "2026-12-19-cftc-cpo-annual-affirmation-removed-9338-26",
+      "date": "2026-12-19",
+      "published": "2026-12-17T00:00:00Z",
+      "title": "CFTC staff removes the annual affirmation requirement from a registration no-action position for certain commodity pool operators, Release Number 9338-26",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-19-cftc-cpo-annual-affirmation-removed-9338-26",
+      "issuing_body": "U.S. Commodity Futures Trading Commission, Market Participants Division",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9338-26",
+      "source_label": "CFTC press release 9338-26",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "fund operators, commodity pool operators, SEC-registered investment advisers",
+      "tags": [
+        "fintech",
+        "cftc",
+        "no-action",
+        "commodity-pool-operator",
+        "registration-relief"
+      ]
+    },
+    {
       "id": "2026-12-16-pm-ofac-bahamas-network-cryptocurrency",
       "date": "2026-12-16",
       "published": "2026-12-16T00:00:00Z",
@@ -140,6 +241,26 @@
         "state-ag",
         "enforcement",
         "nebraska"
+      ]
+    },
+    {
+      "id": "2026-12-19-no-betting-on-patients-act-introduced",
+      "date": "2026-12-19",
+      "published": "2026-12-16T00:00:00Z",
+      "title": "Senators Alsobrooks and Justice introduce the No Betting on Patients Act, with companion legislation introduced in the House by Representatives Ocasio-Cortez and Moore",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-19-no-betting-on-patients-act-introduced",
+      "issuing_body": "United States Senate, Office of Senator Angela Alsobrooks",
+      "source_url": "https://www.alsobrooks.senate.gov/news/press-releases/alsobrooks-justice-introduce-no-betting-on-patients-act-banning-prediction-markets-from-betting-on-clinical-trials-and-drug-approvals/",
+      "source_label": "U.S. Senate, Office of Senator Alsobrooks press release",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, contract-listing and compliance teams",
+      "tags": [
+        "gaming",
+        "congress",
+        "legislation",
+        "prediction-markets",
+        "event-contracts"
       ]
     },
     {
