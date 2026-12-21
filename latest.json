@@ -1,8 +1,31 @@
 {
-  "generated": "2026-12-19T22:44:25Z",
+  "generated": "2026-12-21T22:50:48Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 527,
+  "count": 528,
   "items": [
+    {
+      "id": "2026-12-21-occ-bridge-national-trust-bank-final-approval",
+      "date": "2026-12-21",
+      "published": "2026-12-21T00:00:00Z",
+      "title": "Bridge, a Stripe company, announces OCC final approval for Bridge National Trust Bank to issue and custody stablecoins under a federal trust charter",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-21-occ-bridge-national-trust-bank-final-approval",
+      "issuing_body": "Office of the Comptroller of the Currency",
+      "source_url": "https://www.bridge.xyz/blog/bridge-receives-occ-final-approval",
+      "source_label": "Bridge (a Stripe company) announcement, December 21, 2026 - OCC final-approval document not retrieved",
+      "source_type": "coverage_reporting_filing",
+      "primary_source_status": "cited_by_coverage_not_retrieved",
+      "relevant_to": "stablecoin issuers, payment processors, crypto custodians, banks pursuing digital-asset trust charters",
+      "tags": [
+        "crypto",
+        "payments",
+        "fintech",
+        "stablecoins",
+        "occ",
+        "national-trust-bank",
+        "charter-approval",
+        "genius-act"
+      ]
+    },
     {
       "id": "2026-12-18-doj-sdny-block-cash-app-bank-secrecy-act-dpa",
       "date": "2026-12-18",

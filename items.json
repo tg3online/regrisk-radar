@@ -8,6 +8,29 @@
   },
   "items": [
     {
+      "id": "2026-12-21-occ-bridge-national-trust-bank-final-approval",
+      "date": "2026-12-21",
+      "published": "2026-12-21T00:00:00Z",
+      "issuing_body": "Office of the Comptroller of the Currency",
+      "title": "Bridge, a Stripe company, announces OCC final approval for Bridge National Trust Bank to issue and custody stablecoins under a federal trust charter",
+      "facts": "Bridge stated in a post dated December 21, 2026 that the Office of the Comptroller of the Currency issued final approval of Bridge National Trust Bank's application to organize a federally chartered national trust bank, describing the bank as a new entity and subsidiary of Bridge, a Stripe company, that will offer US dollar-backed stablecoin issuance, custodial wallets for stablecoins, and services allowing eligible developers and their users to buy, sell and convert between fiat and supported stablecoins. A Stripe newsroom post of the same date states that the bank received final approval to operate as a federally chartered national trust bank and that Bridge will move new and existing stablecoin issuance activities to the bank in the coming weeks. The OCC's Corporate Decision #1365, retrieved as a PDF, is a letter dated February 12, 2026 granting preliminary conditional approval of the charter application under 12 USC 27(a) and stating that final approval would not be granted until all preopening requirements were met; its conditions include a minimum of $45 million in tier 1 capital, Eligible Liquid Assets of the greater of 50 percent of tier 1 capital or $27.5 million, and 180 days of operating expenses in Eligible Liquid Assets, each for the first three years. No OCC document recording the final approval was retrieved, and neither company post states the date on which the OCC granted it.",
+      "source_url": "https://www.bridge.xyz/blog/bridge-receives-occ-final-approval",
+      "source_label": "Bridge (a Stripe company) announcement, December 21, 2026 - OCC final-approval document not retrieved",
+      "tags": [
+        "crypto",
+        "payments",
+        "fintech",
+        "stablecoins",
+        "occ",
+        "national-trust-bank",
+        "charter-approval",
+        "genius-act"
+      ],
+      "source_type": "coverage_reporting_filing",
+      "primary_source_status": "cited_by_coverage_not_retrieved",
+      "relevant_to": "stablecoin issuers, payment processors, crypto custodians, banks pursuing digital-asset trust charters"
+    },
+    {
       "id": "2026-12-18-doj-sdny-block-cash-app-bank-secrecy-act-dpa",
       "date": "2026-12-18",
       "published": "2026-12-18T10:50:00Z",

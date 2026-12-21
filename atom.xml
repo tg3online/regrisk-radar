@@ -5,7 +5,24 @@
   <id>https://tg3online.github.io/regrisk-radar/</id>
   <link href="https://tg3online.github.io/regrisk-radar/" />
   <link href="https://tg3online.github.io/regrisk-radar/atom.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-19T22:44:25Z</updated>
+  <updated>2026-12-21T22:50:48Z</updated>
+  <entry>
+    <title>Bridge, a Stripe company, announces OCC final approval for Bridge National Trust Bank to issue and custody stablecoins under a federal trust charter</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-21-occ-bridge-national-trust-bank-final-approval</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-21-occ-bridge-national-trust-bank-final-approval" rel="alternate" />
+    <updated>2026-12-21T00:00:00Z</updated>
+    <published>2026-12-21T00:00:00Z</published>
+    <category term="Office of the Comptroller of the Currency" />
+    <content type="text">Bridge stated in a post dated December 21, 2026 that the Office of the Comptroller of the Currency issued final approval of Bridge National Trust Bank&#x27;s application to organize a federally chartered national trust bank, describing the bank as a new entity and subsidiary of Bridge, a Stripe company, that will offer US dollar-backed stablecoin issuance, custodial wallets for stablecoins, and services allowing eligible developers and their users to buy, sell and convert between fiat and supported stablecoins. A Stripe newsroom post of the same date states that the bank received final approval to operate as a federally chartered national trust bank and that Bridge will move new and existing stablecoin issuance activities to the bank in the coming weeks. The OCC&#x27;s Corporate Decision #1365, retrieved as a PDF, is a letter dated February 12, 2026 granting preliminary conditional approval of the charter application under 12 USC 27(a) and stating that final approval would not be granted until all preopening requirements were met; its conditions include a minimum of $45 million in tier 1 capital, Eligible Liquid Assets of the greater of 50 percent of tier 1 capital or $27.5 million, and 180 days of operating expenses in Eligible Liquid Assets, each for the first three years. No OCC document recording the final approval was retrieved, and neither company post states the date on which the OCC granted it.
+
+Coverage (reporting filing): Bridge (a Stripe company) announcement, December 21, 2026 - OCC final-approval document not retrieved — https://www.bridge.xyz/blog/bridge-receives-occ-final-approval
+
+Relevant to: stablecoin issuers, payment processors, crypto custodians, banks pursuing digital-asset trust charters
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
   <entry>
     <title>DOJ charges Block, Inc. with violating the Bank Secrecy Act over Cash App anti-money-laundering failures and defers prosecution for three years under a $964,432,110 criminal monetary penalty</title>
     <id>https://tg3online.github.io/regrisk-radar/#2026-12-18-doj-sdny-block-cash-app-bank-secrecy-act-dpa</id>
