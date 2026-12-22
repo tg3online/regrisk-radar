@@ -5,7 +5,7 @@
   <id>https://tg3online.github.io/regrisk-radar/</id>
   <link href="https://tg3online.github.io/regrisk-radar/" />
   <link href="https://tg3online.github.io/regrisk-radar/atom.xml" rel="self" type="application/atom+xml" />
-  <updated>2026-12-21T22:50:48Z</updated>
+  <updated>2026-12-22T10:45:39Z</updated>
   <entry>
     <title>Bridge, a Stripe company, announces OCC final approval for Bridge National Trust Bank to issue and custody stablecoins under a federal trust charter</title>
     <id>https://tg3online.github.io/regrisk-radar/#2026-12-21-occ-bridge-national-trust-bank-final-approval</id>
@@ -18,6 +18,57 @@
 Coverage (reporting filing): Bridge (a Stripe company) announcement, December 21, 2026 - OCC final-approval document not retrieved — https://www.bridge.xyz/blog/bridge-receives-occ-final-approval
 
 Relevant to: stablecoin issuers, payment processors, crypto custodians, banks pursuing digital-asset trust charters
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
+  <entry>
+    <title>FinCEN issues final rule on whistleblower incentives and protections, RIN 1506-AB57</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-22-fincen-whistleblower-incentives-final-rule</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-22-fincen-whistleblower-incentives-final-rule" rel="alternate" />
+    <updated>2026-12-21T00:00:00Z</updated>
+    <published>2026-12-21T00:00:00Z</published>
+    <category term="FinCEN" />
+    <content type="text">FinCEN issued a final rule captioned Whistleblower Incentives and Protections, 31 CFR Part 1010, RIN 1506-AB57, listed as ACTION: Final rule. The rule text states that pursuant to section 5323 the covered statutes are the Bank Secrecy Act, IEEPA, TWEA and the Kingpin Act, and that the rule is effective 30 days after the date of publication in the Federal Register. Treasury&#x27;s announcement of the same date states that FinCEN issued a final rule that will operationalize payouts for eligible whistleblower tips related to fraud, sanctions violations and other illicit finance, describes awards of 10 to 30 percent of collected monetary penalties, and states that FinCEN expects to begin issuing payouts in June 2027. The document retrieved from FinCEN is a pre-publication version carrying a notice that it was submitted to the Federal Register and is pending publication. It cites the proposed rule at 91 FR 16328 of April 1, 2026, and carries no Federal Register citation of its own.
+
+Primary source: FinCEN, Whistleblower Incentives and Protections, final rule (pre-publication PDF) — https://www.fincen.gov/sites/default/files/100/Whistleblower-Final-Rule.pdf
+
+Relevant to: money services businesses, crypto intermediaries, payment processors, banks and their BSA and sanctions compliance functions
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
+  <entry>
+    <title>CFTC Chairman issues public statement defending the Commission&#x27;s prediction market rule and asserting federal preemption</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-22-cftc-chairman-prediction-market-rule-preemption-statement</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-22-cftc-chairman-prediction-market-rule-preemption-statement" rel="alternate" />
+    <updated>2026-12-21T00:00:00Z</updated>
+    <published>2026-12-21T00:00:00Z</published>
+    <category term="CFTC" />
+    <content type="text">CFTC Chairman Michael S. Selig issued a public statement dated December 21, 2026, captioned The CFTC Chairman Defends Its Prediction Market Rule, responding to a Wall Street Journal editorial of December 17 titled The Legal Fight Over Prediction Markets. The statement says that federal preemption is essential to maintaining consistent rules of the road for national financial markets, and that allowing a patchwork of 50 different state regulatory regimes would create conflicting requirements, increase compliance costs, fragment markets and ultimately undermine the consistent national framework Congress established for derivatives markets. It states that states, such as Minnesota and Utah, have asserted that state public-health ordinances, gaming laws and criminal codes override federal financial market regulation. The statement does not name any lawsuit, does not cite the rule by Federal Register citation and does not state the rule&#x27;s effective date. The CFTC speeches listing shows this item as dated December 20, 2026, while the statement page itself states December 21, 2026.
+
+Primary source: CFTC, Statement of Chairman Michael S. Selig — https://www.cftc.gov/PressRoom/SpeechesTestimony/seligstatement121826
+
+Relevant to: prediction-market platforms, designated contract markets, sportsbooks, state gaming regulators
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</content>
+  </entry>
+  <entry>
+    <title>CFTC Chairman announces Senate confirmations of Commissioners Nathan Anonick and Matthew Rowland</title>
+    <id>https://tg3online.github.io/regrisk-radar/#2026-12-22-cftc-statement-confirmed-commissioners</id>
+    <link href="https://tg3online.github.io/regrisk-radar/#2026-12-22-cftc-statement-confirmed-commissioners" rel="alternate" />
+    <updated>2026-12-21T00:00:00Z</updated>
+    <published>2026-12-21T00:00:00Z</published>
+    <category term="CFTC" />
+    <content type="text">CFTC Chairman Michael S. Selig issued a statement dated December 21, 2026, captioned Statement on Confirmed Commissioners. The statement says that President Trump made a strong bipartisan selection of commissioners with Nathan Anonick and Matthew Rowland, and that the Chairman congratulates each of them on their Senate confirmations and welcomes them to the Commission. The statement does not give the date of either Senate confirmation, does not state the resulting number of sitting commissioners and does not mention a quorum.
+
+Primary source: CFTC, Statement of Chairman Michael S. Selig — https://www.cftc.gov/PressRoom/SpeechesTestimony/seligstatement122126
+
+Relevant to: crypto derivatives venues, prediction-market platforms, designated contract markets
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 
