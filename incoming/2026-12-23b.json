@@ -1,0 +1,84 @@
+{
+  "entries": [
+    {
+      "id": "2026-12-23-treasury-genius-state-similarity-final-rule",
+      "date": "2026-12-23",
+      "published": "2026-12-23T22:45:00Z",
+      "issuing_body": "U.S. Department of the Treasury",
+      "title": "Treasury issues GENIUS Act final rule on when a state stablecoin regime is substantially similar to the federal framework, with a 12 month transitional safe harbor",
+      "facts": "On December 23, 2026 Treasury announced a final rule implementing section 4(c) of the GENIUS Act by establishing broad-based principles for determining when a state-level regulatory regime is substantially similar to the federal regulatory framework, together with a transitional safe harbor under section 3 of the Act. The rule is captioned \"GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers\" and carries RIN 1505-AC90 and 1505-AC95 and dockets TREAS-DO-2026-0232 and TREAS-DO-2026-0496. Its DATES section states the rule is effective on the date of publication in the Federal Register, except the safe harbor to be codified at 12 CFR 1523.4, which is effective on January 18, 2027. The rule text states the safe harbor is limited to issuers that had been state-approved issuers and had issued payment stablecoins under that approval before December 1, 2026, and caps safe-harbor issuance at no more than 200 percent of the issuer's issuance between December 1, 2025 and November 30, 2026. It states that state qualified payment stablecoin issuers with consolidated total outstanding issuance of no more than $10 billion may generally opt for state regulation where the state regime is substantially similar, and refers to issuers transitioning to OCC supervision after exceeding that threshold. The announcement states a state submits its certification to the Stablecoin Certification Review Committee and that Treasury will announce when the Committee will begin accepting certifications. As of this entry the rule had not yet appeared in the Federal Register.",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0721/",
+      "source_label": "U.S. Department of the Treasury, press release sb0721 (December 23, 2026)",
+      "tags": [
+        "crypto",
+        "stablecoin",
+        "payments",
+        "genius-act",
+        "state-regulation",
+        "final-rule"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment stablecoin issuers, state-licensed money transmitters and trust companies, banks and exchanges distributing stablecoins"
+    },
+    {
+      "id": "2026-12-23-fincen-whistleblower-final-rule-published",
+      "date": "2026-12-23",
+      "published": "2026-12-23T22:46:00Z",
+      "issuing_body": "FinCEN",
+      "title": "FinCEN whistleblower final rule published in the Federal Register at 91 FR 85902, effective January 22, 2027",
+      "facts": "The FinCEN final rule \"Whistleblower Incentives and Protections\" was published in the Federal Register on December 23, 2026 at 91 FR 85902, document number 2026-26205, RIN 1506-AB57, amending 31 CFR Part 1010. The DATES section states the rule is effective January 22, 2027. The summary states that FinCEN is issuing the final rule to establish a whistleblower program offering incentives and protections to encourage individuals who have information about potential violations of the Bank Secrecy Act, the International Emergency Economic Powers Act, the Trading With the Enemy Act of 1917 and the Foreign Narcotics Kingpin Designation Act, and sets out procedures for submitting information, requesting awards and adjudicating award applications. The rule states that an award will generally be 10 to 30 percent of the relevant action. The pre-publication version of the same rule, issued on December 21, 2026, carried no effective date and no Federal Register citation.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "source_label": "Federal Register, 91 FR 85902, document 2026-26205 (December 23, 2026)",
+      "tags": [
+        "aml",
+        "bsa",
+        "sanctions",
+        "whistleblower",
+        "fintech",
+        "final-rule"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "money services businesses, crypto exchanges and custodians, banks, payment processors, compliance and audit staff"
+    },
+    {
+      "id": "2026-12-23-cftc-2026-recap-crypto-prediction-markets",
+      "date": "2026-12-23",
+      "published": "2026-12-23T22:47:00Z",
+      "issuing_body": "CFTC",
+      "title": "CFTC year-in-review document accompanying Release 9341-26 enumerates its 2026 crypto asset and prediction market actions",
+      "facts": "The CFTC document \"A Year of Setting the Gold Standard,\" linked from Release 9341-26 of December 22, 2026, enumerates the Commission's 2026 actions under headings including \"A Year of Regulatory Action,\" \"Modernizing and Strengthening Our Markets\" and a prediction markets timeline. Items the document lists include developing a crypto asset taxonomy with the SEC and clarifying jurisdictional boundaries, approving what it describes as the first perpetual bitcoin futures contract on a CFTC-registered exchange, approving what it describes as the first DCM and DCO applications for a firm using blockchain-based architecture, issuing an advance notice of proposed rulemaking on Regulation Crypto Asset Transactions and Regulation Crypto Asset Markets, finalizing an event contract reporting rule including collection of customer-identifying information, seeking public comment on whether to amend or issue regulations concerning event contracts traded on prediction markets, and establishing through proposed rulemaking jointly with the SEC that event contracts are swaps. The document names no entity and gives no date for the approval it describes as the first involving blockchain-based architecture.",
+      "source_url": "https://www.cftc.gov/media/15216/OneYearRecap122226/download",
+      "source_label": "CFTC, \"A Year of Setting the Gold Standard\" (PDF, linked from Release 9341-26, December 22, 2026)",
+      "tags": [
+        "crypto",
+        "prediction-markets",
+        "event-contracts",
+        "derivatives"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, designated contract markets and clearing organizations, crypto derivatives venues"
+    },
+    {
+      "id": "2026-12-23-sec-reg-nms-rescission-tokenized-nms-stock",
+      "date": "2026-12-23",
+      "published": "2026-12-23T22:48:00Z",
+      "issuing_body": "SEC",
+      "title": "SEC final rule rescinding the Regulation NMS trade-through rule published at 91 FR 85630, effective June 21, 2027, with commenters tying the change to tokenized NMS stock",
+      "facts": "The SEC final rule \"The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS\" was published in the Federal Register on December 23, 2026 at 91 FR 85630, document number 2026-26206, Release No. 34-107265, File No. S7-2026-20, RIN 3235-AN50, amending 17 CFR Parts 200, 240 and 242. The DATES section states the final rules are effective June 21, 2027. The summary states the Commission is adopting amendments to Regulation NMS to rescind the trade-through rule for NMS stocks, the provision regarding locking and crossing quotations for NMS stocks, and certain defined terms. In the preamble's overview of comments at printed page 85636, the Commission records that some commenters supported rescission of Rule 611 because it would serve to advance the development of tokenized NMS stock, and that some opposing commenters said the proposal would benefit certain market participants including those trading tokenized NMS stock. The document's table of contents lists economic analysis sections headed \"Tokenized Securities\" and \"Tokenized NMS Stocks.\" The operative rule text applies to NMS stocks generally and does not establish separate requirements for tokenized securities.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms",
+      "source_label": "Federal Register, 91 FR 85630, document 2026-26206 (December 23, 2026)",
+      "tags": [
+        "tokenized-securities",
+        "market-structure",
+        "final-rule",
+        "crypto"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "tokenized-equity platforms, broker-dealers, trading venues and market makers"
+    }
+  ]
+}
