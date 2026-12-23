@@ -51,6 +51,46 @@
       "relevant_to": "online gaming platforms, virtual-currency and in-game purchase operators, child-directed apps and services"
     },
     {
+      "id": "2026-12-22-occ-genius-act-operational-backstop-reconsideration",
+      "date": "2026-12-22",
+      "published": "2026-12-22T00:00:00Z",
+      "issuing_body": "Office of the Comptroller of the Currency",
+      "title": "OCC says it is considering revising the GENIUS Act operational backstop requirement for payment stablecoin issuers",
+      "facts": "OCC Bulletin 2026-67, \"GENIUS Act: Operational Backstop Requirement,\" dated December 22, 2026, states that under 12 CFR 15.41(b) of the OCC's final GENIUS Act regulations a permitted payment stablecoin issuer is required to maintain an operational backstop equivalent to 12 months of total expenses. The bulletin states the OCC became aware of issues with how that requirement is calculated under the final regulations and under proposed quarterly reporting form PS-02, that commenters said the calculation method is inappropriate and could make some business models economically infeasible, and that the OCC is considering the extent to which revisions to the requirement are appropriate. The bulletin also states the OCC will consider applicant requests to modify the requirement so that it addresses temporary business disruptions without inappropriately penalizing a business model, and that applicants should describe those concerns in their application materials. The bulletin is addressed to chief executive officers of all national banks, federal savings associations, federal branches and agencies and other OCC-supervised entities, and to nonbank entities that seek to be or are approved as federal qualified payment stablecoin issuers. It states no compliance date and does not change the requirement.",
+      "source_url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
+      "source_label": "OCC Bulletin 2026-67 (occ.gov)",
+      "tags": [
+        "stablecoin",
+        "genius-act",
+        "occ",
+        "payment-stablecoin",
+        "rulemaking"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment stablecoin issuers, national banks and federal savings associations, stablecoin charter applicants, custody and payments providers"
+    },
+    {
+      "id": "2026-12-22-cftc-selig-one-year-op-ed-crypto-prediction-markets",
+      "date": "2026-12-22",
+      "published": "2026-12-22T00:00:00Z",
+      "issuing_body": "Commodity Futures Trading Commission",
+      "title": "CFTC Chairman says the Commission is using existing authority to build a federal regulatory pathway for crypto markets and has proposed retail prediction-market protections",
+      "facts": "In an op-ed titled \"One Year of Building Stronger, More Modern American Markets,\" dated December 22, 2026 and posted on cftc.gov, CFTC Chairman Michael S. Selig states that the CFTC is using its existing authority to establish a federal regulatory pathway for crypto markets, and that the Commission's proposed regulations would provide purpose-built rules for platforms offering leveraged and margined crypto asset transactions. The op-ed states that the Commission approved the first exchange and clearinghouse using blockchain-based architecture, without naming the entity or the date, and refers to access to equity perpetual futures through CFTC-registered exchanges. On prediction markets, it states that the Commission proposed rules to strengthen consumer protections for retail participants using prediction markets and a consistent framework for event contracts. It also refers to a memorandum of understanding with the Securities and Exchange Commission. The op-ed was originally published in the Washington Examiner and carries no operative regulatory action.",
+      "source_url": "https://www.cftc.gov/PressRoom/SpeechesTestimony/seligstatement122226",
+      "source_label": "CFTC Chairman's op-ed, December 22, 2026 (cftc.gov)",
+      "tags": [
+        "cftc",
+        "crypto",
+        "prediction-markets",
+        "event-contracts",
+        "perpetual-futures"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, crypto derivatives exchanges, designated contract markets, clearinghouses, retail trading platforms"
+    },
+    {
       "id": "2026-12-21-occ-bridge-national-trust-bank-final-approval",
       "date": "2026-12-21",
       "published": "2026-12-21T00:00:00Z",
@@ -172,6 +212,26 @@
       "source_type": "primary_source",
       "primary_source_status": "retrieved",
       "relevant_to": "prediction-market platforms, crypto exchanges offering event contracts, designated contract markets, sportsbooks"
+    },
+    {
+      "id": "2026-12-21-sec-broad-street-srn-advisors-etf-markup-scheme",
+      "date": "2026-12-21",
+      "published": "2026-12-21T00:00:00Z",
+      "issuing_body": "Securities and Exchange Commission",
+      "title": "SEC charges a broker-dealer and an adviser over a 68 million dollar ETF mark-up scheme in which kickbacks were camouflaged using casino chips and cryptocurrency",
+      "facts": "SEC press release 2026-137, dated December 21, 2026, announces a complaint filed in the U.S. District Court for the District of New Jersey, SEC v. Farber et al., No. 2:26-cv-16177, against broker-dealer Broad Street Capital Markets LLC, its chief executive Andrew Adderly, its head trader David Farber, registered investment adviser SRN Advisors LLC, and SRN co-founders Michael Blaszczyk and Scott Freeze. The SEC alleges that from 2020 to 2026 SRN, after acquiring management rights to three Siren exchange-traded funds, routed most of the funds' trading to Broad Street, which charged more than 68 million dollars in undisclosed mark-ups and mark-downs, with kickbacks paid back to SRN and its co-founders. The release states that these kickbacks were camouflaged using casino chips, cryptocurrency, sports memorabilia, sports tickets and pass-through companies. The traded products were conventional equity exchange-traded funds. The SEC charges violations of the antifraud provisions of the Securities Act of 1933 and the Securities Exchange Act of 1934, with additional Advisers Act and Investment Company Act claims, and seeks injunctions, civil penalties and disgorgement with prejudgment interest. The allegations have not been proven in court.",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+      "source_label": "SEC press release 2026-137 (sec.gov)",
+      "tags": [
+        "sec",
+        "enforcement",
+        "broker-dealer",
+        "crypto",
+        "value-transfer"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "broker-dealers, registered investment advisers, ETF sponsors, AML and compliance teams at firms accepting crypto transfers"
     },
     {
       "id": "2026-12-18-doj-sdny-block-cash-app-bank-secrecy-act-dpa",
@@ -497,6 +557,26 @@
       "source_type": "primary_source",
       "primary_source_status": "retrieved",
       "relevant_to": "DeFi lending protocols, crypto exchanges, tokenization platforms, digital asset counsel"
+    },
+    {
+      "id": "2026-12-16-ofac-bahamas-network-cryptocurrency-payments",
+      "date": "2026-12-16",
+      "published": "2026-12-16T00:00:00Z",
+      "issuing_body": "U.S. Department of the Treasury / OFAC",
+      "title": "Treasury release for the Bahamian trafficking network designations states a designated individual uses cryptocurrency to facilitate drug payments",
+      "facts": "Treasury press release sb0716, \"Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States,\" dated December 16, 2026, states that designated individual Sheikh Vashon Ellis utilizes cryptocurrency and Chinese brokers in Toronto, Canada, to facilitate drug movements and payments. The corresponding OFAC action was published in the Federal Register on December 21, 2026 at 91 FR 84318 as FR Doc 2026-25859, designating 17 individuals and 6 entities and identifying 1 aircraft as blocked property under Executive Order 14059, \"Imposing Sanctions on Foreign Persons Involved in the Global Illicit Drug Trade.\" That Federal Register notice contains no Digital Currency Address identifier and no reference to digital assets, virtual currency or cryptocurrency; the cryptocurrency reference appears in the Treasury press release only.",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0716",
+      "source_label": "U.S. Treasury press release sb0716 (home.treasury.gov)",
+      "tags": [
+        "ofac",
+        "sanctions",
+        "crypto",
+        "eo-14059",
+        "screening"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "exchanges, virtual asset service providers, sanctions and AML compliance teams, payment processors, blockchain analytics providers"
     },
     {
       "id": "2026-12-15-four-state-regulators-letter-cftc-crypto-asset-anprm",
@@ -11932,63 +12012,6 @@
         "no-action-relief"
       ],
       "relevant_to": "prediction-market platforms, FCMs, clearing members, foreign brokers dealing in event contracts"
-    },
-    {
-      "id": "2026-06-25-kalshi-v-illinois-sb3019",
-      "date": "2026-06-23",
-      "published": "2026-06-25T23:50:00Z",
-      "issuing_body": "KalshiEx LLC (plaintiff) v. Governor JB Pritzker, Attorney General Kwame Raoul, Illinois Gaming Board — U.S. District Court, Northern District of Illinois",
-      "title": "Kalshi files federal lawsuit against Illinois over SB3019's 15% sports prediction market gross receipts tax and state licensing requirement for DCMs; TRO and PI sought ahead of July 1 effective date",
-      "facts": "Kalshi filed a 31-page federal complaint in the N.D. Illinois on June 23, 2026. SB3019 imposes: (a) a 15% gross-receipts tax on sports prediction market revenues; (b) a state licensing requirement for CFTC-registered DCMs. Both provisions took effect July 1, 2026. Kalshi argues both provisions are preempted by the Commodity Exchange Act's exclusive-jurisdiction clause (7 U.S.C. § 2(a)(1)(A)). The complaint seeks a TRO, preliminary injunction, and permanent injunction.",
-      "source_url": "https://www.courthousenews.com/kalshi-sues-illinois-over-new-tax-on-prediction-markets/",
-      "source_label": "Courthouse News Service (June 24, 2026; corroborated by The Block, SBC Americas, CryptoTimes, Crain's Chicago Business)",
-      "tags": [
-        "gaming",
-        "prediction-markets",
-        "Illinois",
-        "SB3019",
-        "Kalshi",
-        "preemption",
-        "Commodity-Exchange-Act",
-        "gross-receipts-tax",
-        "state-licensing",
-        "litigation",
-        "TRO",
-        "preliminary-injunction",
-        "July-1-deadline",
-        "crypto"
-      ],
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "CFTC-registered DCMs, prediction-market operators, payment processors supporting prediction markets, crypto exchanges with Illinois nexus"
-    },
-    {
-      "id": "2026-06-25-clarity-act-lummis-july-floor-deadline",
-      "date": "2026-06-24",
-      "published": "2026-06-25T23:50:00Z",
-      "issuing_body": "U.S. Senate (Senator Cynthia Lummis / CLARITY Act floor scheduling)",
-      "title": "Lummis publicly commits to CLARITY Act Senate floor vote in July; week of July 13 targeted; law enforcement coalition and Catholic leaders file Section 604 opposition letters",
-      "facts": "Senator Cynthia Lummis stated on Fox Business on June 24, 2026 that the CLARITY Act will reach the Senate floor in July, with the week of July 13 identified as the target window. Galaxy Research put passage-before-recess probability at approximately 60%. The House Financial Services Committee scheduled a July 17, 2026 field hearing. On June 23, 2026, a law enforcement coalition wrote to Acting AG Todd Blanche opposing Section 604.",
-      "source_url": "https://thedefiant.io/converge/regulation/lummis-sets-july-as-senate-floor-deadline-for-clarity-act-tells-dimon-to-read-the-bill",
-      "source_label": "The Defiant/Converge (June 24, 2026; corroborated by The Block and PYMNTS)",
-      "tags": [
-        "crypto",
-        "fintech",
-        "CLARITY-Act",
-        "Digital-Asset-Market-Clarity-Act",
-        "Senate",
-        "legislation",
-        "Lummis",
-        "market-structure",
-        "floor-vote",
-        "July-13",
-        "Section-604",
-        "law-enforcement",
-        "payments"
-      ],
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "crypto exchanges, stablecoin issuers, prediction-market platforms, DeFi protocols, digital asset market participants"
     }
   ]
 }

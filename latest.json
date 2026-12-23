@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22T22:44:30Z",
+  "generated": "2026-12-23T10:44:33Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 536,
+  "count": 538,
   "items": [
     {
       "id": "2026-12-22-cftc-sues-california-event-contract-ban",
@@ -44,6 +44,46 @@
         "consumer-protection",
         "ftc",
         "virtual-currency"
+      ]
+    },
+    {
+      "id": "2026-12-22-occ-genius-act-operational-backstop-reconsideration",
+      "date": "2026-12-22",
+      "published": "2026-12-22T00:00:00Z",
+      "title": "OCC says it is considering revising the GENIUS Act operational backstop requirement for payment stablecoin issuers",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-22-occ-genius-act-operational-backstop-reconsideration",
+      "issuing_body": "Office of the Comptroller of the Currency",
+      "source_url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
+      "source_label": "OCC Bulletin 2026-67 (occ.gov)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment stablecoin issuers, national banks and federal savings associations, stablecoin charter applicants, custody and payments providers",
+      "tags": [
+        "stablecoin",
+        "genius-act",
+        "occ",
+        "payment-stablecoin",
+        "rulemaking"
+      ]
+    },
+    {
+      "id": "2026-12-22-cftc-selig-one-year-op-ed-crypto-prediction-markets",
+      "date": "2026-12-22",
+      "published": "2026-12-22T00:00:00Z",
+      "title": "CFTC Chairman says the Commission is using existing authority to build a federal regulatory pathway for crypto markets and has proposed retail prediction-market protections",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-22-cftc-selig-one-year-op-ed-crypto-prediction-markets",
+      "issuing_body": "Commodity Futures Trading Commission",
+      "source_url": "https://www.cftc.gov/PressRoom/SpeechesTestimony/seligstatement122226",
+      "source_label": "CFTC Chairman's op-ed, December 22, 2026 (cftc.gov)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, crypto derivatives exchanges, designated contract markets, clearinghouses, retail trading platforms",
+      "tags": [
+        "cftc",
+        "crypto",
+        "prediction-markets",
+        "event-contracts",
+        "perpetual-futures"
       ]
     },
     {
@@ -167,6 +207,26 @@
         "preemption",
         "amicus",
         "multistate"
+      ]
+    },
+    {
+      "id": "2026-12-21-sec-broad-street-srn-advisors-etf-markup-scheme",
+      "date": "2026-12-21",
+      "published": "2026-12-21T00:00:00Z",
+      "title": "SEC charges a broker-dealer and an adviser over a 68 million dollar ETF mark-up scheme in which kickbacks were camouflaged using casino chips and cryptocurrency",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-21-sec-broad-street-srn-advisors-etf-markup-scheme",
+      "issuing_body": "Securities and Exchange Commission",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+      "source_label": "SEC press release 2026-137 (sec.gov)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "broker-dealers, registered investment advisers, ETF sponsors, AML and compliance teams at firms accepting crypto transfers",
+      "tags": [
+        "sec",
+        "enforcement",
+        "broker-dealer",
+        "crypto",
+        "value-transfer"
       ]
     },
     {
@@ -492,6 +552,26 @@
         "staff-statement",
         "lending-pools",
         "securities"
+      ]
+    },
+    {
+      "id": "2026-12-16-ofac-bahamas-network-cryptocurrency-payments",
+      "date": "2026-12-16",
+      "published": "2026-12-16T00:00:00Z",
+      "title": "Treasury release for the Bahamian trafficking network designations states a designated individual uses cryptocurrency to facilitate drug payments",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-16-ofac-bahamas-network-cryptocurrency-payments",
+      "issuing_body": "U.S. Department of the Treasury / OFAC",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0716",
+      "source_label": "U.S. Treasury press release sb0716 (home.treasury.gov)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "exchanges, virtual asset service providers, sanctions and AML compliance teams, payment processors, blockchain analytics providers",
+      "tags": [
+        "ofac",
+        "sanctions",
+        "crypto",
+        "eo-14059",
+        "screening"
       ]
     },
     {
@@ -11927,63 +12007,6 @@
         "Kalshi",
         "Polymarket",
         "no-action-relief"
-      ]
-    },
-    {
-      "id": "2026-06-25-kalshi-v-illinois-sb3019",
-      "date": "2026-06-23",
-      "published": "2026-06-25T23:50:00Z",
-      "title": "Kalshi files federal lawsuit against Illinois over SB3019's 15% sports prediction market gross receipts tax and state licensing requirement for DCMs; TRO and PI sought ahead of July 1 effective date",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-25-kalshi-v-illinois-sb3019",
-      "issuing_body": "KalshiEx LLC (plaintiff) v. Governor JB Pritzker, Attorney General Kwame Raoul, Illinois Gaming Board — U.S. District Court, Northern District of Illinois",
-      "source_url": "https://www.courthousenews.com/kalshi-sues-illinois-over-new-tax-on-prediction-markets/",
-      "source_label": "Courthouse News Service (June 24, 2026; corroborated by The Block, SBC Americas, CryptoTimes, Crain's Chicago Business)",
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "CFTC-registered DCMs, prediction-market operators, payment processors supporting prediction markets, crypto exchanges with Illinois nexus",
-      "tags": [
-        "gaming",
-        "prediction-markets",
-        "Illinois",
-        "SB3019",
-        "Kalshi",
-        "preemption",
-        "Commodity-Exchange-Act",
-        "gross-receipts-tax",
-        "state-licensing",
-        "litigation",
-        "TRO",
-        "preliminary-injunction",
-        "July-1-deadline",
-        "crypto"
-      ]
-    },
-    {
-      "id": "2026-06-25-clarity-act-lummis-july-floor-deadline",
-      "date": "2026-06-24",
-      "published": "2026-06-25T23:50:00Z",
-      "title": "Lummis publicly commits to CLARITY Act Senate floor vote in July; week of July 13 targeted; law enforcement coalition and Catholic leaders file Section 604 opposition letters",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-25-clarity-act-lummis-july-floor-deadline",
-      "issuing_body": "U.S. Senate (Senator Cynthia Lummis / CLARITY Act floor scheduling)",
-      "source_url": "https://thedefiant.io/converge/regulation/lummis-sets-july-as-senate-floor-deadline-for-clarity-act-tells-dimon-to-read-the-bill",
-      "source_label": "The Defiant/Converge (June 24, 2026; corroborated by The Block and PYMNTS)",
-      "source_type": "coverage_reporting_filing",
-      "primary_source_status": "cited_by_coverage_not_retrieved",
-      "relevant_to": "crypto exchanges, stablecoin issuers, prediction-market platforms, DeFi protocols, digital asset market participants",
-      "tags": [
-        "crypto",
-        "fintech",
-        "CLARITY-Act",
-        "Digital-Asset-Market-Clarity-Act",
-        "Senate",
-        "legislation",
-        "Lummis",
-        "market-structure",
-        "floor-vote",
-        "July-13",
-        "Section-604",
-        "law-enforcement",
-        "payments"
       ]
     }
   ]
