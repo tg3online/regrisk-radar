@@ -1,8 +1,88 @@
 {
-  "generated": "2026-12-23T10:44:33Z",
+  "generated": "2026-12-23T22:48:27Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 538,
+  "count": 541,
   "items": [
+    {
+      "id": "2026-12-23-sec-reg-nms-rescission-tokenized-nms-stock",
+      "date": "2026-12-23",
+      "published": "2026-12-23T22:48:00Z",
+      "title": "SEC final rule rescinding the Regulation NMS trade-through rule published at 91 FR 85630, effective June 21, 2027, with commenters tying the change to tokenized NMS stock",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-23-sec-reg-nms-rescission-tokenized-nms-stock",
+      "issuing_body": "SEC",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms",
+      "source_label": "Federal Register, 91 FR 85630, document 2026-26206 (December 23, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "tokenized-equity platforms, broker-dealers, trading venues and market makers",
+      "tags": [
+        "tokenized-securities",
+        "market-structure",
+        "final-rule",
+        "crypto"
+      ]
+    },
+    {
+      "id": "2026-12-23-cftc-2026-recap-crypto-prediction-markets",
+      "date": "2026-12-23",
+      "published": "2026-12-23T22:47:00Z",
+      "title": "CFTC year-in-review document accompanying Release 9341-26 enumerates its 2026 crypto asset and prediction market actions",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-23-cftc-2026-recap-crypto-prediction-markets",
+      "issuing_body": "CFTC",
+      "source_url": "https://www.cftc.gov/media/15216/OneYearRecap122226/download",
+      "source_label": "CFTC, \"A Year of Setting the Gold Standard\" (PDF, linked from Release 9341-26, December 22, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, designated contract markets and clearing organizations, crypto derivatives venues",
+      "tags": [
+        "crypto",
+        "prediction-markets",
+        "event-contracts",
+        "derivatives"
+      ]
+    },
+    {
+      "id": "2026-12-23-fincen-whistleblower-final-rule-published",
+      "date": "2026-12-23",
+      "published": "2026-12-23T22:46:00Z",
+      "title": "FinCEN whistleblower final rule published in the Federal Register at 91 FR 85902, effective January 22, 2027",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-23-fincen-whistleblower-final-rule-published",
+      "issuing_body": "FinCEN",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
+      "source_label": "Federal Register, 91 FR 85902, document 2026-26205 (December 23, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "money services businesses, crypto exchanges and custodians, banks, payment processors, compliance and audit staff",
+      "tags": [
+        "aml",
+        "bsa",
+        "sanctions",
+        "whistleblower",
+        "fintech",
+        "final-rule"
+      ]
+    },
+    {
+      "id": "2026-12-23-treasury-genius-state-similarity-final-rule",
+      "date": "2026-12-23",
+      "published": "2026-12-23T22:45:00Z",
+      "title": "Treasury issues GENIUS Act final rule on when a state stablecoin regime is substantially similar to the federal framework, with a 12 month transitional safe harbor",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-23-treasury-genius-state-similarity-final-rule",
+      "issuing_body": "U.S. Department of the Treasury",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0721/",
+      "source_label": "U.S. Department of the Treasury, press release sb0721 (December 23, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment stablecoin issuers, state-licensed money transmitters and trust companies, banks and exchanges distributing stablecoins",
+      "tags": [
+        "crypto",
+        "stablecoin",
+        "payments",
+        "genius-act",
+        "state-regulation",
+        "final-rule"
+      ]
+    },
     {
       "id": "2026-12-22-cftc-sues-california-event-contract-ban",
       "date": "2026-12-22",
@@ -11982,31 +12062,6 @@
         "state-preemption",
         "gaming",
         "fintech"
-      ]
-    },
-    {
-      "id": "2026-06-26-cftc-event-contracts-data-reporting-nprm",
-      "date": "2026-06-25",
-      "published": "2026-06-26T14:30:00Z",
-      "title": "CFTC proposes formal data-reporting rules for event contracts, ending eight-plus years of no-action relief (NPRM 9261-26)",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-06-26-cftc-event-contracts-data-reporting-nprm",
-      "issuing_body": "CFTC",
-      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9261-26",
-      "source_label": "CFTC Press Release 9261-26 (June 25, 2026)",
-      "source_type": "primary_source",
-      "primary_source_status": "listed_on_verified_index",
-      "relevant_to": "prediction-market platforms, FCMs, clearing members, foreign brokers dealing in event contracts",
-      "tags": [
-        "CFTC",
-        "event-contracts",
-        "prediction-markets",
-        "NPRM",
-        "data-reporting",
-        "gaming",
-        "crypto",
-        "Kalshi",
-        "Polymarket",
-        "no-action-relief"
       ]
     }
   ]

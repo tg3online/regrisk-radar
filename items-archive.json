@@ -2,6 +2,31 @@
   "_note": "Rotated RegRisk Radar entries older than the 180-day live window. Full history; never read by the renderer or the connector.",
   "items": [
     {
+      "id": "2026-06-26-cftc-event-contracts-data-reporting-nprm",
+      "date": "2026-06-25",
+      "published": "2026-06-26T14:30:00Z",
+      "issuing_body": "CFTC",
+      "title": "CFTC proposes formal data-reporting rules for event contracts, ending eight-plus years of no-action relief (NPRM 9261-26)",
+      "facts": "On June 25, 2026, the CFTC published a Notice of Proposed Rulemaking (Press Release 9261-26) proposing amendments to Parts 15, 16, and 17 of CFTC regulations to establish an alternate data-reporting framework for fully collateralized event contracts, replacing an informal reporting regime that has operated under staff no-action letters since 2017.",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9261-26",
+      "source_label": "CFTC Press Release 9261-26 (June 25, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "listed_on_verified_index",
+      "tags": [
+        "CFTC",
+        "event-contracts",
+        "prediction-markets",
+        "NPRM",
+        "data-reporting",
+        "gaming",
+        "crypto",
+        "Kalshi",
+        "Polymarket",
+        "no-action-relief"
+      ],
+      "relevant_to": "prediction-market platforms, FCMs, clearing members, foreign brokers dealing in event contracts"
+    },
+    {
       "id": "2026-06-25-kalshi-v-illinois-sb3019",
       "date": "2026-06-23",
       "published": "2026-06-25T23:50:00Z",
