@@ -1,0 +1,61 @@
+{
+  "_note": "RegRisk Radar drop file written by the 2026-12-23 morning intake run. Four entries, all facts-only and public-safe. No gated fields.",
+  "entries": [
+    {
+      "id": "2026-12-22-occ-genius-act-operational-backstop-reconsideration",
+      "date": "2026-12-22",
+      "published": "2026-12-22T00:00:00Z",
+      "issuing_body": "Office of the Comptroller of the Currency",
+      "title": "OCC says it is considering revising the GENIUS Act operational backstop requirement for payment stablecoin issuers",
+      "facts": "OCC Bulletin 2026-67, \"GENIUS Act: Operational Backstop Requirement,\" dated December 22, 2026, states that under 12 CFR 15.41(b) of the OCC's final GENIUS Act regulations a permitted payment stablecoin issuer is required to maintain an operational backstop equivalent to 12 months of total expenses. The bulletin states the OCC became aware of issues with how that requirement is calculated under the final regulations and under proposed quarterly reporting form PS-02, that commenters said the calculation method is inappropriate and could make some business models economically infeasible, and that the OCC is considering the extent to which revisions to the requirement are appropriate. The bulletin also states the OCC will consider applicant requests to modify the requirement so that it addresses temporary business disruptions without inappropriately penalizing a business model, and that applicants should describe those concerns in their application materials. The bulletin is addressed to chief executive officers of all national banks, federal savings associations, federal branches and agencies and other OCC-supervised entities, and to nonbank entities that seek to be or are approved as federal qualified payment stablecoin issuers. It states no compliance date and does not change the requirement.",
+      "source_url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
+      "source_label": "OCC Bulletin 2026-67 (occ.gov)",
+      "tags": ["stablecoin", "genius-act", "occ", "payment-stablecoin", "rulemaking"],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment stablecoin issuers, national banks and federal savings associations, stablecoin charter applicants, custody and payments providers"
+    },
+    {
+      "id": "2026-12-22-cftc-selig-one-year-op-ed-crypto-prediction-markets",
+      "date": "2026-12-22",
+      "published": "2026-12-22T00:00:00Z",
+      "issuing_body": "Commodity Futures Trading Commission",
+      "title": "CFTC Chairman says the Commission is using existing authority to build a federal regulatory pathway for crypto markets and has proposed retail prediction-market protections",
+      "facts": "In an op-ed titled \"One Year of Building Stronger, More Modern American Markets,\" dated December 22, 2026 and posted on cftc.gov, CFTC Chairman Michael S. Selig states that the CFTC is using its existing authority to establish a federal regulatory pathway for crypto markets, and that the Commission's proposed regulations would provide purpose-built rules for platforms offering leveraged and margined crypto asset transactions. The op-ed states that the Commission approved the first exchange and clearinghouse using blockchain-based architecture, without naming the entity or the date, and refers to access to equity perpetual futures through CFTC-registered exchanges. On prediction markets, it states that the Commission proposed rules to strengthen consumer protections for retail participants using prediction markets and a consistent framework for event contracts. It also refers to a memorandum of understanding with the Securities and Exchange Commission. The op-ed was originally published in the Washington Examiner and carries no operative regulatory action.",
+      "source_url": "https://www.cftc.gov/PressRoom/SpeechesTestimony/seligstatement122226",
+      "source_label": "CFTC Chairman's op-ed, December 22, 2026 (cftc.gov)",
+      "tags": ["cftc", "crypto", "prediction-markets", "event-contracts", "perpetual-futures"],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, crypto derivatives exchanges, designated contract markets, clearinghouses, retail trading platforms"
+    },
+    {
+      "id": "2026-12-16-ofac-bahamas-network-cryptocurrency-payments",
+      "date": "2026-12-16",
+      "published": "2026-12-16T00:00:00Z",
+      "issuing_body": "U.S. Department of the Treasury / OFAC",
+      "title": "Treasury release for the Bahamian trafficking network designations states a designated individual uses cryptocurrency to facilitate drug payments",
+      "facts": "Treasury press release sb0716, \"Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States,\" dated December 16, 2026, states that designated individual Sheikh Vashon Ellis utilizes cryptocurrency and Chinese brokers in Toronto, Canada, to facilitate drug movements and payments. The corresponding OFAC action was published in the Federal Register on December 21, 2026 at 91 FR 84318 as FR Doc 2026-25859, designating 17 individuals and 6 entities and identifying 1 aircraft as blocked property under Executive Order 14059, \"Imposing Sanctions on Foreign Persons Involved in the Global Illicit Drug Trade.\" That Federal Register notice contains no Digital Currency Address identifier and no reference to digital assets, virtual currency or cryptocurrency; the cryptocurrency reference appears in the Treasury press release only.",
+      "source_url": "https://home.treasury.gov/news/press-releases/sb0716",
+      "source_label": "U.S. Treasury press release sb0716 (home.treasury.gov)",
+      "tags": ["ofac", "sanctions", "crypto", "eo-14059", "screening"],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "exchanges, virtual asset service providers, sanctions and AML compliance teams, payment processors, blockchain analytics providers"
+    },
+    {
+      "id": "2026-12-21-sec-broad-street-srn-advisors-etf-markup-scheme",
+      "date": "2026-12-21",
+      "published": "2026-12-21T00:00:00Z",
+      "issuing_body": "Securities and Exchange Commission",
+      "title": "SEC charges a broker-dealer and an adviser over a 68 million dollar ETF mark-up scheme in which kickbacks were camouflaged using casino chips and cryptocurrency",
+      "facts": "SEC press release 2026-137, dated December 21, 2026, announces a complaint filed in the U.S. District Court for the District of New Jersey, SEC v. Farber et al., No. 2:26-cv-16177, against broker-dealer Broad Street Capital Markets LLC, its chief executive Andrew Adderly, its head trader David Farber, registered investment adviser SRN Advisors LLC, and SRN co-founders Michael Blaszczyk and Scott Freeze. The SEC alleges that from 2020 to 2026 SRN, after acquiring management rights to three Siren exchange-traded funds, routed most of the funds' trading to Broad Street, which charged more than 68 million dollars in undisclosed mark-ups and mark-downs, with kickbacks paid back to SRN and its co-founders. The release states that these kickbacks were camouflaged using casino chips, cryptocurrency, sports memorabilia, sports tickets and pass-through companies. The traded products were conventional equity exchange-traded funds. The SEC charges violations of the antifraud provisions of the Securities Act of 1933 and the Securities Exchange Act of 1934, with additional Advisers Act and Investment Company Act claims, and seeks injunctions, civil penalties and disgorgement with prejudgment interest. The allegations have not been proven in court.",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+      "source_label": "SEC press release 2026-137 (sec.gov)",
+      "tags": ["sec", "enforcement", "broker-dealer", "crypto", "value-transfer"],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "broker-dealers, registered investment advisers, ETF sponsors, AML and compliance teams at firms accepting crypto transfers"
+    }
+  ]
+}
