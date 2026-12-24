@@ -1,0 +1,28 @@
+{
+  "_note": "Written by the 2026-12-24 EVENING (pm) intake run. One entry. Internal item itm_2026-12-24_001 in intake/daily/2026-12-24-pm.json. Eligibility: verification_status verified from a retrieved Tier 1 primary (NYDFS pr20261223, HTTP 200 full body, operative facts re-pulled verbatim on a second pass); sanitized; NOT flagged LEGAL/COMPLIANCE REVIEW REQUIRED; do_not_publish_reasons empty. Client-conflict check performed against crm/leads.csv - MoneyGram does not appear, so the evidenced hold basis used for the KalshiEX entries does not apply. No gated-layer field is present. Filename carries the 'b' suffix as directed by the run prompt; note for TG that incoming/2026-12-24.json was never created, because the 2026-12-24-am run published nothing, so the plain name was in fact free.",
+  "entries": [
+    {
+      "id": "2026-12-23-nydfs-moneygram-part-500-cybersecurity-settlement",
+      "date": "2026-12-23",
+      "published": "2026-12-23T00:00:00Z",
+      "issuing_body": "New York State Department of Financial Services",
+      "title": "NYDFS secures $5 million cybersecurity settlement with MoneyGram Payment Services for violations of 23 NYCRR Part 500",
+      "facts": "The New York State Department of Financial Services announced on December 23, 2026 that MoneyGram Payment Services, Inc. (\"MoneyGram\") \"will pay a $5 million penalty to New York State\" \"for violations of the Department's cybersecurity regulation (23 NYCRR Part 500).\" The release states that \"MoneyGram, a licensed money transmitter, experienced a cybersecurity incident in September 2024, during which a threat actor successfully impersonated MoneyGram employees and socially engineered the company's IT Help Desk to reset password and MFA credentials for multiple employee user accounts.\" It further states that \"DFS's investigation found the threat actor then used the compromised user accounts to gain widespread access to MoneyGram's systems and internal network across multiple environments, compromising further user accounts with administrative privileges, and exfiltrating New Yorkers' nonpublic information, including Social Security numbers.\" The Department's investigation \"found that MoneyGram had a deficient multi-factor authentication (MFA) credential reset procedure,\" \"failed to maintain an adequate cybersecurity risk assessment policy,\" \"and did not appropriately implement its third-party service provider policy,\" \"including a failure to assess the risk of the third-party service provider that supplied its IT Help Desk.\" The release states that DFS's cybersecurity regulation was \"enacted in March 2017 and strengthened in November 2023,\" and \"establishes risk-based minimum cybersecurity standards designed to protect New York businesses and consumers against cyber threats.\" The release's subheading reads \"Settlement Underscores Importance of Effective Multi-Factor Authentication Controls,\" and it directs readers to read the consent order on the Department's enforcement actions page.",
+      "source_url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261223",
+      "source_label": "NYDFS press release pr20261223, December 23, 2026",
+      "tags": [
+        "nydfs",
+        "payments",
+        "money-transmission",
+        "cybersecurity",
+        "23-nycrr-500",
+        "enforcement",
+        "consent-order",
+        "fintech"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "money transmitters, payment processors, and NYDFS-licensed financial service providers subject to 23 NYCRR Part 500"
+    }
+  ]
+}
