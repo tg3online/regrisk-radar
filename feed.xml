@@ -5,7 +5,7 @@
     <link>https://tg3online.github.io/regrisk-radar/</link>
     <description>Daily facts-only regulatory radar — crypto, gaming, payments &amp; fintech. Verified against primary sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:48:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:44:22 +0000</lastBuildDate>
     <atom:link href="https://tg3online.github.io/regrisk-radar/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>SEC final rule rescinding the Regulation NMS trade-through rule published at 91 FR 85630, effective June 21, 2027, with commenters tying the change to tokenized NMS stock</title>
@@ -66,6 +66,22 @@ RegRisk Radar is regulatory-risk intelligence provided for general informational
 Primary source: U.S. Department of the Treasury, press release sb0721 (December 23, 2026) — https://home.treasury.gov/news/press-releases/sb0721/
 
 Relevant to: payment stablecoin issuers, state-licensed money transmitters and trust companies, banks and exchanges distributing stablecoins
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>NYDFS secures $5 million cybersecurity settlement with MoneyGram Payment Services for violations of 23 NYCRR Part 500</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-23-nydfs-moneygram-part-500-cybersecurity-settlement</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-23-nydfs-moneygram-part-500-cybersecurity-settlement</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>New York State Department of Financial Services</category>
+      <description>The New York State Department of Financial Services announced on December 23, 2026 that MoneyGram Payment Services, Inc. (&quot;MoneyGram&quot;) &quot;will pay a $5 million penalty to New York State&quot; &quot;for violations of the Department&#x27;s cybersecurity regulation (23 NYCRR Part 500).&quot; The release states that &quot;MoneyGram, a licensed money transmitter, experienced a cybersecurity incident in September 2024, during which a threat actor successfully impersonated MoneyGram employees and socially engineered the company&#x27;s IT Help Desk to reset password and MFA credentials for multiple employee user accounts.&quot; It further states that &quot;DFS&#x27;s investigation found the threat actor then used the compromised user accounts to gain widespread access to MoneyGram&#x27;s systems and internal network across multiple environments, compromising further user accounts with administrative privileges, and exfiltrating New Yorkers&#x27; nonpublic information, including Social Security numbers.&quot; The Department&#x27;s investigation &quot;found that MoneyGram had a deficient multi-factor authentication (MFA) credential reset procedure,&quot; &quot;failed to maintain an adequate cybersecurity risk assessment policy,&quot; &quot;and did not appropriately implement its third-party service provider policy,&quot; &quot;including a failure to assess the risk of the third-party service provider that supplied its IT Help Desk.&quot; The release states that DFS&#x27;s cybersecurity regulation was &quot;enacted in March 2017 and strengthened in November 2023,&quot; and &quot;establishes risk-based minimum cybersecurity standards designed to protect New York businesses and consumers against cyber threats.&quot; The release&#x27;s subheading reads &quot;Settlement Underscores Importance of Effective Multi-Factor Authentication Controls,&quot; and it directs readers to read the consent order on the Department&#x27;s enforcement actions page.
+
+Primary source: NYDFS press release pr20261223, December 23, 2026 — https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261223
+
+Relevant to: money transmitters, payment processors, and NYDFS-licensed financial service providers subject to 23 NYCRR Part 500
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 
@@ -8610,54 +8626,6 @@ RegRisk Radar is regulatory-risk intelligence provided for general informational
 Coverage: The Guardian (June 28, 2026; secondary source; corroborated by Blockhead.co, StartupFortune, Bitcoin Magazine, Bitget/CryptoRank, June 28-29) — https://www.theguardian.com/technology/2026/jun/28/crypto-v-community-local-lenders-fight-stablecoins-law
 
 Relevant to: crypto exchanges, stablecoin issuers, fintech platforms, banks, digital-asset market participants
-
-For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
-
-RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
-    </item>
-    <item>
-      <title>OCC proposes AML/CFT and sanctions compliance program rules for permitted payment stablecoin issuers under the GENIUS Act (Federal Register 2026-12692)</title>
-      <link>https://tg3online.github.io/regrisk-radar/#2026-06-27-occ-ppsi-aml-cft-sanctions-nprm</link>
-      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-06-27-occ-ppsi-aml-cft-sanctions-nprm</guid>
-      <pubDate>Sat, 27 Jun 2026 21:00:00 +0000</pubDate>
-      <category>Office of the Comptroller of the Currency (OCC), in coordination with FinCEN and OFAC</category>
-      <description>On June 24, 2026, the OCC — in coordination with FinCEN and OFAC — published a Notice of Proposed Rulemaking (document 2026-12692) proposing Bank Secrecy Act and sanctions compliance program standards for permitted payment stablecoin issuers (PPSIs) under the GENIUS Act. The proposal builds on a March 2, 2026 proposed rule; a public comment period is open.
-
-Primary source: Federal Register — OCC NPRM document 2026-12692 (published June 24, 2026; primary source retrieved) — https://www.federalregister.gov/documents/2026/06/24/2026-12692/permitted-payment-stablecoin-issuer-anti-money-launderingcountering-the-financing-of-terrorism-and
-
-Relevant to: permitted payment stablecoin issuers, crypto exchanges and custodians, BSA/AML compliance teams
-
-For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
-
-RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
-    </item>
-    <item>
-      <title>Iowa SF 2289 grants Iowa Racing and Gaming Commission cease-and-desist and injunctive relief powers over unlicensed sweepstakes casinos; effective July 1, 2026</title>
-      <link>https://tg3online.github.io/regrisk-radar/#2026-06-27-iowa-sf2289-sweepstakes-ban</link>
-      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-06-27-iowa-sf2289-sweepstakes-ban</guid>
-      <pubDate>Sat, 27 Jun 2026 21:00:00 +0000</pubDate>
-      <category>State of Iowa (Governor Kim Reynolds)</category>
-      <description>Iowa Governor Kim Reynolds signed Senate File 2289 on May 15, 2026. Effective July 1, 2026, the law grants the Iowa Racing and Gaming Commission authority to issue cease-and-desist orders and seek injunctive relief against unlicensed online sweepstakes casino operators. Platforms including High 5 Casino, Baba Casino, and Lucky Bunny Casino announced they would cut off Iowa player access effective June 30-July 1, 2026.
-
-Primary source: Iowa Legislature — SF 2289 bill page (legis.iowa.gov; primary source retrieved) — https://www.legis.iowa.gov/legislation/BillBook?ga=91&amp;ba=SF2289
-
-Relevant to: sweepstakes casino operators, dual-currency gaming platforms serving Iowa players, gaming compliance teams
-
-For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
-
-RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
-    </item>
-    <item>
-      <title>Senate Democrats ask Appropriations Committee to bar CFTC from funding state prediction market preemption suits</title>
-      <link>https://tg3online.github.io/regrisk-radar/#2026-06-27-senate-cftc-appropriations-prediction-markets</link>
-      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-06-27-senate-cftc-appropriations-prediction-markets</guid>
-      <pubDate>Sat, 27 Jun 2026 17:00:00 +0000</pubDate>
-      <category>U.S. Senate (17 Democrats)</category>
-      <description>On June 26, 2026, seventeen Democratic senators sent a letter to the Senate Appropriations Subcommittee on Financial Services and General Government requesting that the FY2027 appropriations bill prohibit the CFTC from using federal funds to prevent states and Tribes from enforcing their gambling laws against online prediction markets. The letter identifies eight states already sued by the CFTC.
-
-Primary source: Sen. Schiff Press Release — schiff.senate.gov (June 26, 2026; primary source retrieved) — https://www.schiff.senate.gov/news/press-releases/news-sens-schiff-padilla-join-blumenthal-merkley-in-push-to-end-cftc-assault-on-state-prediction-markets-oversight/
-
-Relevant to: Prediction market operators; gaming, fintech, and crypto platforms with US state regulatory exposure
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 
