@@ -1,0 +1,50 @@
+{
+  "entries": [
+    {
+      "id": "2026-12-28-sec-coinbase-derivatives-perpetual-sfp-expiration",
+      "date": "2026-12-28",
+      "published": "2026-12-28T00:00:00Z",
+      "issuing_body": "Securities and Exchange Commission",
+      "title": "SEC publishes Coinbase Derivatives, LLC's immediately effective rule change allowing it to set an expiration date for listed perpetual single-stock futures",
+      "facts": "The Federal Register published on December 28, 2026 a notice captioned \"Self-Regulatory Organizations; Coinbase Derivatives, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change Relating to Listing Standards for Security Futures Products,\" carrying the docket identifiers Release No. 34-107290 and File No. SR-COIN-2026-005, at 91 FR 86603 to 86605. The notice states that Coinbase Derivatives, LLC filed the proposed rule change on December 11, 2026, that it became effective on December 11, 2026, and that comments are due on or before January 19, 2027. The notice states that the Exchange intends to list cash-settled futures on individual equity securities and exchange-traded fund shares, \"including perpetual single-stock futures ('Perpetual Contracts')\", and that proposed new Rule 1210(e) would permit the Exchange to \"designate an Expiration Date and a Termination of Trading for a listed Perpetual Contract by amending its Product Appendix\", which converts the contract into a Perpetual-Style Contract, with conforming changes to Rules 1204(d) and 1224(f). The notice states that such an amendment \"would not, by itself, change the Contract's Underlying Security, Contract Unit, Index Price methodology or Funding Rate methodology\", that the Exchange must give written notice to Participants holding open positions, and that adopting the rule \"does not constitute a determination to convert any Perpetual Contract.\" The filing was made under Section 19(b)(7) of the Securities Exchange Act of 1934 and Rule 19b-7, with a written certification filed with the Commodity Futures Trading Commission under Section 5c(c) of the Commodity Exchange Act, and the notice states that the Commission, after consulting the CFTC, may summarily abrogate the proposed rule change within 60 days of the certification. A footnote records that another exchange, KalshiEX LLC, has adopted similar provisions in File No. SR-KALSHIEX-2026-04, and a further footnote cites CFTC No-Action Letter No. 26-19, dated June 12, 2026, concerning the removal of expiration dates from digital commodity perpetual-style futures contracts.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26246/self-regulatory-organizations-coinbase-derivatives-llc-notice-of-filing-and-immediate-effectiveness",
+      "source_label": "Federal Register, document 2026-26246, December 28, 2026 (SEC Release No. 34-107290, File No. SR-COIN-2026-005)",
+      "tags": [
+        "sec",
+        "security-futures",
+        "perpetual-futures",
+        "sro-rule-filing",
+        "listing-standards",
+        "comment-deadline",
+        "crypto",
+        "fintech"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "security futures venues, derivatives exchanges, clearing members, brokers offering single-equity futures, crypto-native derivatives platforms"
+    },
+    {
+      "id": "2026-12-28-sec-coinbase-derivatives-listing-standards-closeout",
+      "date": "2026-12-28",
+      "published": "2026-12-28T00:00:00Z",
+      "issuing_body": "Securities and Exchange Commission",
+      "title": "SEC publishes Coinbase Derivatives, LLC's immediately effective rule change on security futures listing standards and close-out and delisting procedures",
+      "facts": "The Federal Register published on December 28, 2026 a notice captioned \"Self-Regulatory Organizations; Coinbase Derivatives, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change Relating to Security Futures Listing Standards and Close-Out and Delisting Procedures,\" carrying the docket identifiers Release No. 34-107289 and File No. SR-COIN-2026-004. The notice is dated December 21, 2026 and states that Coinbase Derivatives, LLC filed the proposed rule change with the Commission on December 11, 2026. The notice states that \"CDE intends to make four changes to its listing rules.\" First, Rules 1203(a)(7) and 1203(a)(10) are amended to address listing timing shortly after an initial public offering, permitting listing based on trading volume since the initial public offering day together with a lookback waiver for certain covered securities. Second, a definition of \"ADR\" is added to Rule 1202 and Rules 1203(a)(1), 1203(a)(13) and 1203(b)(8) are amended to add initial and maintenance standards for American Depositary Receipts. Third, Rules 1203(a)(8) and 1203(b)(3) are amended to clarify that a securityholder includes \"both a beneficial holder and a holder of record.\" Fourth, Rule 1201(a) is amended to distinguish Perpetual Contracts from Perpetual-Style Contracts, which have an expiration date, with related amendments to Rules 1202, 1204, 1210, 1212 and 1224(f). The notice further states that new Rules 1213(q) and 1213(r) permit the Chief Regulatory Officer or a delegate to close out and cash settle, or cash settle and delist, an affected contract in advance of a corporate action, that Rule 1213(l) is amended so that open positions settle on an announced date, that Rules 1213(i) and 1213(j) are revised to use the term \"Final Settlement Price,\" and that the ten-business-day notice requirement in Rule 1214(b) does not apply to a close-out or delisting carried out under Rules 1213(q) and 1213(r). The filing was made under Section 19(b)(7) of the Securities Exchange Act of 1934 and Rule 19b-7, with a written certification filed with the Commodity Futures Trading Commission under Section 5c(c) of the Commodity Exchange Act on December 11, 2026. This notice and File No. SR-COIN-2026-005, published in the same Federal Register edition, are companion filings that cross-reference one another.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26245/self-regulatory-organizations-coinbase-derivatives-llc-notice-of-filing-and-immediate-effectiveness",
+      "source_label": "Federal Register, document 2026-26245, December 28, 2026 (SEC Release No. 34-107289, File No. SR-COIN-2026-004)",
+      "tags": [
+        "sec",
+        "security-futures",
+        "perpetual-futures",
+        "sro-rule-filing",
+        "listing-standards",
+        "close-out-delisting",
+        "crypto",
+        "fintech"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "security futures venues, derivatives exchanges, clearing members, brokers offering single-equity futures, crypto-native derivatives platforms"
+    }
+  ]
+}
