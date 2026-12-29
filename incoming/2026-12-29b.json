@@ -1,0 +1,182 @@
+{
+  "_note": "RegRisk Radar drop file - 2026-12-29 PM run. 'b' suffix per RADAR.md because the 12-29 morning file for this date already merged. Facts-only, public-safe fields only.",
+  "entries": [
+    {
+      "id": "2026-12-29-treasury-genius-act-state-regime-final-rule",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "issuing_body": "U.S. Department of the Treasury",
+      "title": "Treasury files GENIUS Act final rule on State-level regime substantial similarity, with a 12-month transitional safe harbor for existing State-approved stablecoin issuers",
+      "facts": "The U.S. Department of the Treasury filed for public inspection on December 29, 2026, with a Federal Register publication date of December 30, 2026, a final rule titled \"GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers\" (RIN 1505-AC90; 1505-AC95; Dockets TREAS-DO-2026-0232 and TREAS-DO-2026-0496). The rule implements section 4(c) of the Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act, Pub. L. 119-27, 139 Stat. 419 (12 U.S.C. 5901 et seq.). The rule text states that it is effective on the date of publication in the Federal Register, except for amendatory instruction 3, which is effective on January 18, 2027. The text states that the final rule also includes a transitional safe harbor under section 3 of the GENIUS Act so that certain existing State-licensed issuers can continue operations without disruption for up to 12 months while the State substantial similarity certification process is underway, and refers to issuers that had issued payment stablecoins before December 1, 2026.",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26548/broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is-substantially",
+      "source_label": "Federal Register public inspection - Treasury final rule, FR Doc. 2026-26548",
+      "tags": [
+        "crypto",
+        "payments",
+        "stablecoin",
+        "genius-act",
+        "final-rule",
+        "treasury",
+        "federal-register"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment stablecoin issuers, State-licensed trust companies and money transmitters, banks and fintechs with stablecoin programs"
+    },
+    {
+      "id": "2026-12-29-occ-bank-appeals-process-final-rule",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "issuing_body": "Office of the Comptroller of the Currency",
+      "title": "OCC Bank Appeals Process final rule defines \"supervised entity\" to include permitted payment stablecoin issuers",
+      "facts": "The Office of the Comptroller of the Currency filed for public inspection on December 29, 2026, with a Federal Register publication date of December 30, 2026, a final rule titled \"Bank Appeals Process.\" The rule codifies the agency's process for appealing material supervisory determinations as a regulation rather than guidance and provides for \"establishing an Appeals Board to decide appealed matters.\" The rule text states that the definition of \"supervised entity\" \"includes national banks, Federal savings associations, U.S. agencies or branches of foreign banks, permitted payment stablecoin issuers, and foreign payment stablecoin issuers subject to the OCC's regulatory authority,\" and states that this definition is intentionally broader than the Riegle Act, which covers insured depository institutions and insured credit unions. The DATES section states that the final rule is effective 60 days after the date of publication in the Federal Register.",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26516/bank-appeals-process",
+      "source_label": "Federal Register public inspection - OCC final rule, FR Doc. 2026-26516",
+      "tags": [
+        "payments",
+        "stablecoin",
+        "crypto",
+        "fintech",
+        "final-rule",
+        "occ",
+        "supervisory-appeals",
+        "federal-register"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "permitted payment stablecoin issuers, national banks, federal savings associations, US branches of foreign banks"
+    },
+    {
+      "id": "2026-12-29-bia-agua-caliente-compact-amendment",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "issuing_body": "Bureau of Indian Affairs",
+      "title": "BIA: First Amendment to the California-Agua Caliente Band of Cahuilla Indians class III gaming compact approved by operation of law",
+      "facts": "The Bureau of Indian Affairs filed for public inspection on December 29, 2026, with a Federal Register publication date of December 30, 2026, a notice announcing \"the approval by operation of law\" of the First Amendment to the Tribal-State Gaming Compact between the State of California and the Agua Caliente Band of Cahuilla Indians, \"governing the operation and regulation of class III gaming activities.\" The notice states that the Secretary of the Interior took no action within the 45-day review period, so the amendment \"is considered to have been approved, but only to the extent it is consistent with IGRA,\" citing 25 U.S.C. 2710(d)(8)(C). The notice states that the First Amendment, which revises the Tribe's 2016 compact, increases the number of gaming machines the Tribe can operate, updates the revenue sharing provisions, and extends the term to December 31, 2061. The notice names no specific games or activities beyond class III gaming activities.",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26504/indian-gaming-agua-caliente-band-of-cahuilla-indians-and-state-of-california-gaming-compact",
+      "source_label": "Federal Register public inspection - Bureau of Indian Affairs notice, FR Doc. 2026-26504",
+      "tags": [
+        "gaming",
+        "tribal-gaming",
+        "igra",
+        "class-iii",
+        "compact-amendment",
+        "california",
+        "federal-register"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "tribal gaming operators, commercial casino operators, state and tribal gaming regulators, gaming equipment suppliers"
+    },
+    {
+      "id": "2026-12-29-bia-santa-ynez-chumash-compact-amendment",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "issuing_body": "Bureau of Indian Affairs",
+      "title": "BIA: Second Amendment to the California-Santa Ynez Band of Chumash Indians class III gaming compact approved by operation of law",
+      "facts": "The Bureau of Indian Affairs filed for public inspection on December 29, 2026, with a Federal Register publication date of December 30, 2026, a notice announcing \"the approval by operation of law\" of the Second Amendment to the Tribal-State Gaming Compact between the State of California and the Santa Ynez Band of Chumash Indians, \"governing the operation and regulation of class III gaming activities.\" The notice states that the Secretary of the Interior took no action within the 45-day review period, so the amendment \"is considered to have been approved, but only to the extent it is consistent with IGRA,\" citing 25 U.S.C. 2710(d)(8)(C). The notice states that the Second Amendment, which revises the Tribe's 2015 compact, increases the number of gaming machines the Tribe can operate, and extends the term to December 31, 2061. The notice names no specific games or activities beyond class III gaming activities.",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26506/indian-gaming-approval-by-operation-of-santa-ynez-band-of-chumash-indians-and-state-of-california",
+      "source_label": "Federal Register public inspection - Bureau of Indian Affairs notice, FR Doc. 2026-26506",
+      "tags": [
+        "gaming",
+        "tribal-gaming",
+        "igra",
+        "class-iii",
+        "compact-amendment",
+        "california",
+        "federal-register"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "tribal gaming operators, commercial casino operators, state and tribal gaming regulators, gaming equipment suppliers"
+    },
+    {
+      "id": "2026-12-29-bia-pechanga-compact-amendment",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "issuing_body": "Bureau of Indian Affairs",
+      "title": "BIA: First Amendment to the California-Pechanga Band of Indians class III gaming compact approved by operation of law",
+      "facts": "The Bureau of Indian Affairs filed for public inspection on December 29, 2026, with a Federal Register publication date of December 30, 2026, a notice announcing \"the approval by operation of law\" of the First Amendment to the Tribal-State Gaming Compact between the State of California and the Pechanga Band of Indians, \"governing the operation and regulation of class III gaming activities.\" The notice states that the Secretary of the Interior took no action within the 45-day review period, so the amendment \"is considered to have been approved, but only to the extent it is consistent with IGRA,\" citing 25 U.S.C. 2710(d)(8)(C). The notice states that the First Amendment, which revises the Tribe's 2016 compact, increases the number of gaming machines the Tribe can operate, updates the revenue sharing provisions, and extends the term to December 31, 2060. The notice names no specific games or activities beyond class III gaming activities.",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26512/indian-gaming-approval-by-operation-of-law-of-the-pechanga-band-of-indians-and-state-of-california",
+      "source_label": "Federal Register public inspection - Bureau of Indian Affairs notice, FR Doc. 2026-26512",
+      "tags": [
+        "gaming",
+        "tribal-gaming",
+        "igra",
+        "class-iii",
+        "compact-amendment",
+        "california",
+        "federal-register"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "tribal gaming operators, commercial casino operators, state and tribal gaming regulators, gaming equipment suppliers"
+    },
+    {
+      "id": "2026-12-29-bia-san-manuel-compact-amendment",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "issuing_body": "Bureau of Indian Affairs",
+      "title": "BIA: Second Amendment to the California-Yuhaaviatam of San Manuel Nation class III gaming compact approved by operation of law",
+      "facts": "The Bureau of Indian Affairs filed for public inspection on December 29, 2026, with a Federal Register publication date of December 30, 2026, a notice announcing \"the approval by operation of law\" of the Second Amendment to the Tribal-State Gaming Compact between the State of California and the Yuhaaviatam of San Manuel Nation, \"governing the operation and regulation of class III gaming activities.\" The notice states that the Secretary of the Interior took no action within the 45-day review period, so the amendment \"is considered to have been approved, but only to the extent it is consistent with IGRA,\" citing 25 U.S.C. 2710(d)(8)(C). The notice states that the Second Amendment, which revises the Tribe's 2017 compact, increases the number of gaming machines the Tribe can operate, updates the revenue sharing provisions, and extends the term to December 31, 2051. The notice names no specific games or activities beyond class III gaming activities.",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26514/indian-gaming-approval-by-operation-of-law-of-the-yuhaaviatam-of-san-manuel-nation-and-state-of",
+      "source_label": "Federal Register public inspection - Bureau of Indian Affairs notice, FR Doc. 2026-26514",
+      "tags": [
+        "gaming",
+        "tribal-gaming",
+        "igra",
+        "class-iii",
+        "compact-amendment",
+        "california",
+        "federal-register"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "tribal gaming operators, commercial casino operators, state and tribal gaming regulators, gaming equipment suppliers"
+    },
+    {
+      "id": "2026-12-29-bia-fort-mojave-compact",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "issuing_body": "Bureau of Indian Affairs",
+      "title": "BIA: new California-Fort Mojave Indian Tribe of Arizona, California & Nevada class III gaming compact approved by operation of law",
+      "facts": "The Bureau of Indian Affairs filed for public inspection on December 29, 2026, with a Federal Register publication date of December 30, 2026, a notice announcing \"the approval by operation of law\" of the Tribal-State Gaming Compact between the State of California and the Fort Mojave Indian Tribe of Arizona, California & Nevada, \"governing the operation and regulation of class III gaming activities.\" The notice states that the Secretary of the Interior took no action within the 45-day review period, so the compact \"is considered to have been approved, but only to the extent it is consistent with IGRA,\" citing 25 U.S.C. 2710(d)(8)(C). The notice states that the Compact \"replaces the Tribe's 2004 compact with the State and updates the revenue sharing structure in exchange for meaningful concessions.\" The notice states that the Compact takes effect on the date of publication in the Federal Register, and names no specific games or activities beyond class III gaming activities.",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26513/indian-gaming-approval-by-operation-of-law-of-the-fort-mojave-indian-tribe-of-arizona-california-and",
+      "source_label": "Federal Register public inspection - Bureau of Indian Affairs notice, FR Doc. 2026-26513",
+      "tags": [
+        "gaming",
+        "tribal-gaming",
+        "igra",
+        "class-iii",
+        "new-compact",
+        "california",
+        "federal-register"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "tribal gaming operators, commercial casino operators, state and tribal gaming regulators, gaming equipment suppliers"
+    },
+    {
+      "id": "2026-12-29-bia-yurok-compact",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "issuing_body": "Bureau of Indian Affairs",
+      "title": "BIA: new California-Yurok Tribe of the Yurok Reservation class III gaming compact approved by operation of law",
+      "facts": "The Bureau of Indian Affairs filed for public inspection on December 29, 2026, with a Federal Register publication date of December 30, 2026, a notice announcing \"the approval by operation of law\" of the Tribal-State Gaming Compact between the State of California and the Yurok Tribe of the Yurok Reservation, \"governing the operation and regulation of class III gaming activities.\" The notice states that the Secretary of the Interior took no action within the 45-day review period, so the compact \"is considered to have been approved, but only to the extent it is consistent with IGRA,\" citing 25 U.S.C. 2710(d)(8)(C). The notice states that the Compact \"replaces the Tribe's 2007 compact with the State and updates the revenue sharing structure in exchange for meaningful concessions.\" The notice states that the Compact takes effect on the date of publication in the Federal Register, and names no specific games or activities beyond class III gaming activities.",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26515/indian-gaming-approval-by-operation-of-law-of-the-yurok-tribe-of-the-yurok-reservation-and-state-of",
+      "source_label": "Federal Register public inspection - Bureau of Indian Affairs notice, FR Doc. 2026-26515",
+      "tags": [
+        "gaming",
+        "tribal-gaming",
+        "igra",
+        "class-iii",
+        "new-compact",
+        "california",
+        "federal-register"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "tribal gaming operators, commercial casino operators, state and tribal gaming regulators, gaming equipment suppliers"
+    }
+  ]
+}
