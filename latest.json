@@ -1,8 +1,185 @@
 {
-  "generated": "2026-12-28T10:46:49Z",
+  "generated": "2026-12-29T22:52:02Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 536,
+  "count": 543,
   "items": [
+    {
+      "id": "2026-12-29-treasury-genius-act-state-regime-final-rule",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "title": "Treasury files GENIUS Act final rule on State-level regime substantial similarity, with a 12-month transitional safe harbor for existing State-approved stablecoin issuers",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-29-treasury-genius-act-state-regime-final-rule",
+      "issuing_body": "U.S. Department of the Treasury",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26548/broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is-substantially",
+      "source_label": "Federal Register public inspection - Treasury final rule, FR Doc. 2026-26548",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "payment stablecoin issuers, State-licensed trust companies and money transmitters, banks and fintechs with stablecoin programs",
+      "tags": [
+        "crypto",
+        "payments",
+        "stablecoin",
+        "genius-act",
+        "final-rule",
+        "treasury",
+        "federal-register"
+      ]
+    },
+    {
+      "id": "2026-12-29-occ-bank-appeals-process-final-rule",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "title": "OCC Bank Appeals Process final rule defines \"supervised entity\" to include permitted payment stablecoin issuers",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-29-occ-bank-appeals-process-final-rule",
+      "issuing_body": "Office of the Comptroller of the Currency",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26516/bank-appeals-process",
+      "source_label": "Federal Register public inspection - OCC final rule, FR Doc. 2026-26516",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "permitted payment stablecoin issuers, national banks, federal savings associations, US branches of foreign banks",
+      "tags": [
+        "payments",
+        "stablecoin",
+        "crypto",
+        "fintech",
+        "final-rule",
+        "occ",
+        "supervisory-appeals",
+        "federal-register"
+      ]
+    },
+    {
+      "id": "2026-12-29-bia-agua-caliente-compact-amendment",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "title": "BIA: First Amendment to the California-Agua Caliente Band of Cahuilla Indians class III gaming compact approved by operation of law",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-29-bia-agua-caliente-compact-amendment",
+      "issuing_body": "Bureau of Indian Affairs",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26504/indian-gaming-agua-caliente-band-of-cahuilla-indians-and-state-of-california-gaming-compact",
+      "source_label": "Federal Register public inspection - Bureau of Indian Affairs notice, FR Doc. 2026-26504",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "tribal gaming operators, commercial casino operators, state and tribal gaming regulators, gaming equipment suppliers",
+      "tags": [
+        "gaming",
+        "tribal-gaming",
+        "igra",
+        "class-iii",
+        "compact-amendment",
+        "california",
+        "federal-register"
+      ]
+    },
+    {
+      "id": "2026-12-29-bia-santa-ynez-chumash-compact-amendment",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "title": "BIA: Second Amendment to the California-Santa Ynez Band of Chumash Indians class III gaming compact approved by operation of law",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-29-bia-santa-ynez-chumash-compact-amendment",
+      "issuing_body": "Bureau of Indian Affairs",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26506/indian-gaming-approval-by-operation-of-santa-ynez-band-of-chumash-indians-and-state-of-california",
+      "source_label": "Federal Register public inspection - Bureau of Indian Affairs notice, FR Doc. 2026-26506",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "tribal gaming operators, commercial casino operators, state and tribal gaming regulators, gaming equipment suppliers",
+      "tags": [
+        "gaming",
+        "tribal-gaming",
+        "igra",
+        "class-iii",
+        "compact-amendment",
+        "california",
+        "federal-register"
+      ]
+    },
+    {
+      "id": "2026-12-29-bia-pechanga-compact-amendment",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "title": "BIA: First Amendment to the California-Pechanga Band of Indians class III gaming compact approved by operation of law",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-29-bia-pechanga-compact-amendment",
+      "issuing_body": "Bureau of Indian Affairs",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26512/indian-gaming-approval-by-operation-of-law-of-the-pechanga-band-of-indians-and-state-of-california",
+      "source_label": "Federal Register public inspection - Bureau of Indian Affairs notice, FR Doc. 2026-26512",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "tribal gaming operators, commercial casino operators, state and tribal gaming regulators, gaming equipment suppliers",
+      "tags": [
+        "gaming",
+        "tribal-gaming",
+        "igra",
+        "class-iii",
+        "compact-amendment",
+        "california",
+        "federal-register"
+      ]
+    },
+    {
+      "id": "2026-12-29-bia-san-manuel-compact-amendment",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "title": "BIA: Second Amendment to the California-Yuhaaviatam of San Manuel Nation class III gaming compact approved by operation of law",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-29-bia-san-manuel-compact-amendment",
+      "issuing_body": "Bureau of Indian Affairs",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26514/indian-gaming-approval-by-operation-of-law-of-the-yuhaaviatam-of-san-manuel-nation-and-state-of",
+      "source_label": "Federal Register public inspection - Bureau of Indian Affairs notice, FR Doc. 2026-26514",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "tribal gaming operators, commercial casino operators, state and tribal gaming regulators, gaming equipment suppliers",
+      "tags": [
+        "gaming",
+        "tribal-gaming",
+        "igra",
+        "class-iii",
+        "compact-amendment",
+        "california",
+        "federal-register"
+      ]
+    },
+    {
+      "id": "2026-12-29-bia-fort-mojave-compact",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "title": "BIA: new California-Fort Mojave Indian Tribe of Arizona, California & Nevada class III gaming compact approved by operation of law",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-29-bia-fort-mojave-compact",
+      "issuing_body": "Bureau of Indian Affairs",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26513/indian-gaming-approval-by-operation-of-law-of-the-fort-mojave-indian-tribe-of-arizona-california-and",
+      "source_label": "Federal Register public inspection - Bureau of Indian Affairs notice, FR Doc. 2026-26513",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "tribal gaming operators, commercial casino operators, state and tribal gaming regulators, gaming equipment suppliers",
+      "tags": [
+        "gaming",
+        "tribal-gaming",
+        "igra",
+        "class-iii",
+        "new-compact",
+        "california",
+        "federal-register"
+      ]
+    },
+    {
+      "id": "2026-12-29-bia-yurok-compact",
+      "date": "2026-12-29",
+      "published": "2026-12-29T13:45:00Z",
+      "title": "BIA: new California-Yurok Tribe of the Yurok Reservation class III gaming compact approved by operation of law",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-29-bia-yurok-compact",
+      "issuing_body": "Bureau of Indian Affairs",
+      "source_url": "https://www.federalregister.gov/public-inspection/2026-26515/indian-gaming-approval-by-operation-of-law-of-the-yurok-tribe-of-the-yurok-reservation-and-state-of",
+      "source_label": "Federal Register public inspection - Bureau of Indian Affairs notice, FR Doc. 2026-26515",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "tribal gaming operators, commercial casino operators, state and tribal gaming regulators, gaming equipment suppliers",
+      "tags": [
+        "gaming",
+        "tribal-gaming",
+        "igra",
+        "class-iii",
+        "new-compact",
+        "california",
+        "federal-register"
+      ]
+    },
     {
       "id": "2026-12-28-sec-coinbase-derivatives-perpetual-sfp-expiration",
       "date": "2026-12-28",
@@ -11895,39 +12072,6 @@
         "DeFi",
         "AML",
         "source:secondary"
-      ]
-    },
-    {
-      "id": "2026-07-01-ofac-isis-k-crypto-pixwave-sdn",
-      "date": "2026-07-01",
-      "published": "2026-07-01T12:00:00Z",
-      "title": "OFAC adds Monero (XMR) and 100+ TRON addresses to ISIS-K SDN entry; designates Brazilian payments company Pixwave under SDGT and narco-trafficking EO",
-      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-07-01-ofac-isis-k-crypto-pixwave-sdn",
-      "issuing_body": "U.S. Department of the Treasury, Office of Foreign Assets Control (OFAC)",
-      "source_url": "https://ofac.treasury.gov/recent-actions/20260701",
-      "source_label": "OFAC Recent Actions — July 1, 2026 (primary source; retrieved)",
-      "source_type": "primary_source",
-      "primary_source_status": "retrieved",
-      "relevant_to": "crypto exchanges, virtual asset service providers (VASPs), payment processors, money transmitters, and any US person transacting in Monero or TRON-chain assets (including USDT-TRC20)",
-      "tags": [
-        "OFAC",
-        "sanctions",
-        "AML",
-        "SDN",
-        "crypto",
-        "payments",
-        "fintech",
-        "ISIS-K",
-        "SDGT",
-        "Monero",
-        "XMR",
-        "TRON",
-        "TRX",
-        "USDT-TRC20",
-        "Pixwave",
-        "Brazil",
-        "narco-trafficking",
-        "EO14059"
       ]
     }
   ]
