@@ -1,0 +1,91 @@
+{
+  "_note": "RegRisk Radar evening drop for 2026-12-30. The 'b' suffix is required per RADAR.md: incoming/2026-12-30.json was written and merged by batch_2026-12-30-am at 10:51Z. Facts-only, public-safe fields only; no gated-layer field.",
+  "entries": [
+    {
+      "id": "2026-12-30-2230-nydfs-part-202-payment-stablecoin-issuers",
+      "date": "2026-12-30",
+      "published": "2026-12-30T00:00:00Z",
+      "issuing_body": "New York State Department of Financial Services",
+      "title": "NYDFS adopts 23 NYCRR Part 202, \"Authorized Payment Stablecoin Issuers\", effective January 18, 2027",
+      "facts": "The New York State Department of Financial Services announced on December 30, 2026 the adoption of a new regulation, 23 NYCRR Part 202, \"Authorized Payment Stablecoin Issuers.\" Section 202.17 states that the Part becomes effective on January 18, 2027, which the Department states is the same effective date as the federal GENIUS Act, and the Department states the adopted regulation will appear in the New York State Register on January 13, 2027. Section 202.3(a) provides that limited purpose trust companies, applicants for a limited purpose trust company charter, and other entities the superintendent determines eligible may apply. Section 202.3(g)(2) requires existing approved issuers to comply in all respects within 12 months of the effective date, and section 202.9(b)(1) gives existing issuers 180 days after the effective date to submit a GENIUS Act certification. Section 202.14(b) withdraws the superintendent's June 8, 2022 industry letter \"Guidance on the Issuance of U.S. Dollar-Backed Stablecoins\" as of the effective date. The regulation was promulgated by Acting Superintendent Kaitlin Asrow, and the Department states it is preparing to file its certification to the federal State Certification Review Committee.",
+      "source_url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261230",
+      "source_label": "NYDFS press release, December 30, 2026",
+      "tags": [
+        "crypto",
+        "payments",
+        "stablecoin",
+        "genius-act",
+        "nydfs",
+        "new-york",
+        "final-rule"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "stablecoin issuers, limited purpose trust companies, custodians, payment processors"
+    },
+    {
+      "id": "2026-12-30-2230-nydfs-updated-coin-listing-guidance",
+      "date": "2026-12-30",
+      "published": "2026-12-30T00:00:00Z",
+      "issuing_body": "New York State Department of Financial Services",
+      "title": "NYDFS industry letter permits self-certification of GENIUS Act payment stablecoins and replaces its prior coin-listing guidance effective January 18, 2027",
+      "facts": "The New York State Department of Financial Services issued an industry letter dated December 30, 2026, \"Updated Guidance Regarding Listing of Virtual Currencies,\" addressed to all virtual currency business entities licensed under 23 NYCRR Part 200 or chartered as limited purpose trust companies under the New York Banking Law. The letter states that it updates and replaces, effective January 18, 2027, the Department's prior guidance regarding listing of virtual currencies. It provides that such an entity may self-certify payment stablecoins, as defined in the GENIUS Act at 12 U.S.C. 5901(22), issued by a Federal qualified payment stablecoin issuer, a State qualified payment stablecoin issuer, or a foreign payment stablecoin issuer whose regulator's regime the Secretary of the Treasury determines is comparable. The letter states that self-certification is not available for exchange coins, bridged coins, native assets of protocols with stated decentralization concerns, or coins whose circulating supply is below 35 percent of total supply. An entity that wishes to self-certify must have a coin-listing policy that has received the prior written approval of the Department and must give at least 10 business days' prior written notice to the Department before listing any specific coin; without an approved policy it may list only coins included on the Department's Greenlist. The letter states that every such entity must maintain a coin-delisting policy submitted for Department approval and must give customers at least 30 calendar days' prior written notice of a delisting.",
+      "source_url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261230-Updated-Guidance-Regarding-Listing-of-Virtual-Currencies",
+      "source_label": "NYDFS industry letter, December 30, 2026",
+      "tags": [
+        "crypto",
+        "stablecoin",
+        "genius-act",
+        "nydfs",
+        "new-york",
+        "coin-listing",
+        "guidance"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "virtual currency exchanges, BitLicensees, limited purpose trust companies, token issuers"
+    },
+    {
+      "id": "2026-12-30-2230-scotus-kalshi-assad-distributed-jan-15-conference",
+      "date": "2026-12-30",
+      "published": "2026-12-30T00:00:00Z",
+      "issuing_body": "Supreme Court of the United States",
+      "title": "Supreme Court distributes the KalshiEX certiorari petition in No. 26-770 for its January 15, 2027 conference",
+      "facts": "The Supreme Court of the United States docket in KalshiEX LLC v. George Assad, et al., No. 26-770, records an entry dated December 30, 2026 reading \"DISTRIBUTED for Conference of 1/15/2027.\" The docket records that the petition for a writ of certiorari was filed December 15, 2026 with a response due January 19, 2027, and was docketed December 18, 2026 from the U.S. Court of Appeals for the Ninth Circuit, No. 25-7516, decided August 28, 2026, rehearing denied November 4, 2026. The docket further records a brief for the state respondents and a brief of respondent Nevada Resort Association, both filed December 21, 2026; a waiver of the 14-day waiting period for the distribution of the petition pursuant to Rule 15.5, filed by petitioner on December 28, 2026; and the reply of KalshiEX LLC, submitted December 29, 2026. Counsel of record for the petitioner is Paul D. Clement.",
+      "source_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-770.html",
+      "source_label": "Supreme Court of the United States, docket No. 26-770",
+      "tags": [
+        "gaming",
+        "prediction-markets",
+        "litigation",
+        "supreme-court",
+        "kalshi",
+        "nevada"
+      ],
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, sportsbooks, exchanges, state gaming regulators"
+    },
+    {
+      "id": "2026-12-30-2230-cftc-selig-second-circuit-appeal-intent",
+      "date": "2026-12-29",
+      "published": "2026-12-29T00:00:00Z",
+      "issuing_body": "Commodity Futures Trading Commission",
+      "title": "CFTC Chairman states the Commission plans to take the single-stock perpetual futures issues to the Second Circuit",
+      "facts": "Following the December 29, 2026 order of the U.S. District Court for the Southern District of New York, before Judge Lorna G. Schofield, concerning the Commodity Futures Trading Commission's November 3, 2026 approvals of single-stock perpetual futures at KalshiEX, Bitnomial Exchange and Coinbase Derivatives, CFTC Chairman Michael Selig stated on December 29, 2026 that the Commission plans to take the issues to the U.S. Court of Appeals for the Second Circuit. The Block reported on December 29, 2026 that Selig said the agency planned to take the issue to the Second Circuit. Cointelegraph reported on December 30, 2026 that Selig said the agency plans to challenge the ruling in the Second Circuit, and that the court gave the Commission and its chairman until January 5 to comply. Bitcoin Magazine reported on December 30, 2026 that as of 3:43 p.m. Eastern time on December 29, 2026 the case docket showed no notice of appeal from the Commission. No Commodity Futures Trading Commission press release or public statement dated after December 22, 2026 appeared on the agency's press release or speeches and testimony pages as of December 30, 2026.",
+      "source_url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+      "source_label": "The Block, December 29, 2026 (coverage; no primary source published)",
+      "tags": [
+        "crypto",
+        "derivatives",
+        "prediction-markets",
+        "litigation",
+        "cftc",
+        "appeal"
+      ],
+      "source_type": "media_coverage",
+      "primary_source_status": "unavailable",
+      "relevant_to": "derivatives exchanges, crypto trading platforms, prediction-market platforms"
+    }
+  ]
+}
