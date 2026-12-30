@@ -5,7 +5,7 @@
     <link>https://tg3online.github.io/regrisk-radar/</link>
     <description>Daily facts-only regulatory radar — crypto, gaming, payments &amp; fintech. Verified against primary sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:51:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:50:55 +0000</lastBuildDate>
     <atom:link href="https://tg3online.github.io/regrisk-radar/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>SDNY order grants interim relief staying the CFTC&#x27;s November 3, 2026 approvals of single-stock perpetual futures at KalshiEX, Bitnomial and Coinbase Derivatives</title>
@@ -50,6 +50,54 @@ RegRisk Radar is regulatory-risk intelligence provided for general informational
 Primary source: Federal Register, 91 FR 87442 (Dec. 29, 2026), FR Doc. 2026-26491 — https://www.federalregister.gov/documents/2026/12/29/2026-26491/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple
 
 Relevant to: digital-asset firms, crypto exchanges and custodians, financial-sector cybersecurity and government-affairs teams
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>NYDFS adopts 23 NYCRR Part 202, &quot;Authorized Payment Stablecoin Issuers&quot;, effective January 18, 2027</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-30-2230-nydfs-part-202-payment-stablecoin-issuers</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-30-2230-nydfs-part-202-payment-stablecoin-issuers</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>New York State Department of Financial Services</category>
+      <description>The New York State Department of Financial Services announced on December 30, 2026 the adoption of a new regulation, 23 NYCRR Part 202, &quot;Authorized Payment Stablecoin Issuers.&quot; Section 202.17 states that the Part becomes effective on January 18, 2027, which the Department states is the same effective date as the federal GENIUS Act, and the Department states the adopted regulation will appear in the New York State Register on January 13, 2027. Section 202.3(a) provides that limited purpose trust companies, applicants for a limited purpose trust company charter, and other entities the superintendent determines eligible may apply. Section 202.3(g)(2) requires existing approved issuers to comply in all respects within 12 months of the effective date, and section 202.9(b)(1) gives existing issuers 180 days after the effective date to submit a GENIUS Act certification. Section 202.14(b) withdraws the superintendent&#x27;s June 8, 2022 industry letter &quot;Guidance on the Issuance of U.S. Dollar-Backed Stablecoins&quot; as of the effective date. The regulation was promulgated by Acting Superintendent Kaitlin Asrow, and the Department states it is preparing to file its certification to the federal State Certification Review Committee.
+
+Primary source: NYDFS press release, December 30, 2026 — https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261230
+
+Relevant to: stablecoin issuers, limited purpose trust companies, custodians, payment processors
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>NYDFS industry letter permits self-certification of GENIUS Act payment stablecoins and replaces its prior coin-listing guidance effective January 18, 2027</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-30-2230-nydfs-updated-coin-listing-guidance</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-30-2230-nydfs-updated-coin-listing-guidance</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>New York State Department of Financial Services</category>
+      <description>The New York State Department of Financial Services issued an industry letter dated December 30, 2026, &quot;Updated Guidance Regarding Listing of Virtual Currencies,&quot; addressed to all virtual currency business entities licensed under 23 NYCRR Part 200 or chartered as limited purpose trust companies under the New York Banking Law. The letter states that it updates and replaces, effective January 18, 2027, the Department&#x27;s prior guidance regarding listing of virtual currencies. It provides that such an entity may self-certify payment stablecoins, as defined in the GENIUS Act at 12 U.S.C. 5901(22), issued by a Federal qualified payment stablecoin issuer, a State qualified payment stablecoin issuer, or a foreign payment stablecoin issuer whose regulator&#x27;s regime the Secretary of the Treasury determines is comparable. The letter states that self-certification is not available for exchange coins, bridged coins, native assets of protocols with stated decentralization concerns, or coins whose circulating supply is below 35 percent of total supply. An entity that wishes to self-certify must have a coin-listing policy that has received the prior written approval of the Department and must give at least 10 business days&#x27; prior written notice to the Department before listing any specific coin; without an approved policy it may list only coins included on the Department&#x27;s Greenlist. The letter states that every such entity must maintain a coin-delisting policy submitted for Department approval and must give customers at least 30 calendar days&#x27; prior written notice of a delisting.
+
+Primary source: NYDFS industry letter, December 30, 2026 — https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261230-Updated-Guidance-Regarding-Listing-of-Virtual-Currencies
+
+Relevant to: virtual currency exchanges, BitLicensees, limited purpose trust companies, token issuers
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>Supreme Court distributes the KalshiEX certiorari petition in No. 26-770 for its January 15, 2027 conference</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-30-2230-scotus-kalshi-assad-distributed-jan-15-conference</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-30-2230-scotus-kalshi-assad-distributed-jan-15-conference</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Supreme Court of the United States</category>
+      <description>The Supreme Court of the United States docket in KalshiEX LLC v. George Assad, et al., No. 26-770, records an entry dated December 30, 2026 reading &quot;DISTRIBUTED for Conference of 1/15/2027.&quot; The docket records that the petition for a writ of certiorari was filed December 15, 2026 with a response due January 19, 2027, and was docketed December 18, 2026 from the U.S. Court of Appeals for the Ninth Circuit, No. 25-7516, decided August 28, 2026, rehearing denied November 4, 2026. The docket further records a brief for the state respondents and a brief of respondent Nevada Resort Association, both filed December 21, 2026; a waiver of the 14-day waiting period for the distribution of the petition pursuant to Rule 15.5, filed by petitioner on December 28, 2026; and the reply of KalshiEX LLC, submitted December 29, 2026. Counsel of record for the petitioner is Paul D. Clement.
+
+Primary source: Supreme Court of the United States, docket No. 26-770 — https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-770.html
+
+Relevant to: prediction-market platforms, sportsbooks, exchanges, state gaming regulators
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 
@@ -178,6 +226,22 @@ RegRisk Radar is regulatory-risk intelligence provided for general informational
 Primary source: Federal Register public inspection - Bureau of Indian Affairs notice, FR Doc. 2026-26515 — https://www.federalregister.gov/public-inspection/2026-26515/indian-gaming-approval-by-operation-of-law-of-the-yurok-tribe-of-the-yurok-reservation-and-state-of
 
 Relevant to: tribal gaming operators, commercial casino operators, state and tribal gaming regulators, gaming equipment suppliers
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>CFTC Chairman states the Commission plans to take the single-stock perpetual futures issues to the Second Circuit</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2026-12-30-2230-cftc-selig-second-circuit-appeal-intent</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-12-30-2230-cftc-selig-second-circuit-appeal-intent</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commodity Futures Trading Commission</category>
+      <description>Following the December 29, 2026 order of the U.S. District Court for the Southern District of New York, before Judge Lorna G. Schofield, concerning the Commodity Futures Trading Commission&#x27;s November 3, 2026 approvals of single-stock perpetual futures at KalshiEX, Bitnomial Exchange and Coinbase Derivatives, CFTC Chairman Michael Selig stated on December 29, 2026 that the Commission plans to take the issues to the U.S. Court of Appeals for the Second Circuit. The Block reported on December 29, 2026 that Selig said the agency planned to take the issue to the Second Circuit. Cointelegraph reported on December 30, 2026 that Selig said the agency plans to challenge the ruling in the Second Circuit, and that the court gave the Commission and its chairman until January 5 to comply. Bitcoin Magazine reported on December 30, 2026 that as of 3:43 p.m. Eastern time on December 29, 2026 the case docket showed no notice of appeal from the Commission. No Commodity Futures Trading Commission press release or public statement dated after December 22, 2026 appeared on the agency&#x27;s press release or speeches and testimony pages as of December 30, 2026.
+
+Coverage: The Block, December 29, 2026 (coverage; no primary source published) — https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004
+
+Relevant to: derivatives exchanges, crypto trading platforms, prediction-market platforms
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 
@@ -8706,38 +8770,6 @@ RegRisk Radar is regulatory-risk intelligence provided for general informational
 Coverage (reporting filing): CoinDesk (citing N.C. General Assembly budget bill SB 257) — https://www.coindesk.com/news-analysis/2026/07/02/kalshi-and-prediction-market-sector-embroiled-in-mixed-bag-of-legal-fights-across-u-s
 
 Relevant to: prediction-market platforms, sports-betting operators, tax and compliance teams
-
-For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
-
-RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
-    </item>
-    <item>
-      <title>SCOTUS rules 6-3 that for-cause removal protections for SEC and CFTC commissioners are unconstitutional (Trump v. Slaughter, No. 25-332)</title>
-      <link>https://tg3online.github.io/regrisk-radar/#2026-07-03-scotus-trump-v-slaughter</link>
-      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-07-03-scotus-trump-v-slaughter</guid>
-      <pubDate>Fri, 03 Jul 2026 21:45:00 +0000</pubDate>
-      <category>U.S. Supreme Court</category>
-      <description>On June 29, 2026, the Supreme Court of the United States issued its 6-3 opinion in Trump v. Slaughter (No. 25-332), authored by Chief Justice Roberts, overturning Humphrey&#x27;s Executor v. United States (1935). The Court held that the for-cause removal protection in the FTC&#x27;s enabling statute — and by structural extension the SEC and CFTC, which operate under identical removal provisions — is contrary to the separation of powers under the Constitution. Effective immediately, the President may remove SEC and CFTC commissioners without cause. A companion order in Trump v. Cook (No. 25A312, June 29, 2026) denied a government application to stay a preliminary injunction protecting Federal Reserve Governor Lisa Cook; the Federal Reserve&#x27;s statutory structure was not directly addressed by the majority opinion. The opinion is published on the Court&#x27;s official slip opinion list for October Term 2025.
-
-Primary source: U.S. Supreme Court — Official Slip Opinion List, October Term 2025 (primary source; retrieved July 3, 2026); Opinion PDF: https://www.supremecourt.gov/opinions/25pdf/25-322_new_4gcj.pdf — https://www.supremecourt.gov/opinions/slipopinion/25
-
-Relevant to: crypto exchanges, digital asset issuers, fintech platforms, prediction-market operators, CFTC-registered entities, and all operators subject to SEC or CFTC jurisdiction
-
-For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
-
-RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
-    </item>
-    <item>
-      <title>Digital Asset Market Clarity Act (H.R. 3633) misses July 4 Senate floor vote target as bipartisan talks collapse</title>
-      <link>https://tg3online.github.io/regrisk-radar/#2026-07-03-clarity-act-senate-floor-vote-stalled</link>
-      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2026-07-03-clarity-act-senate-floor-vote-stalled</guid>
-      <pubDate>Fri, 03 Jul 2026 21:18:36 +0000</pubDate>
-      <category>U.S. Senate</category>
-      <description>As of July 2, 2026, the Digital Asset Market Clarity Act (H.R. 3633) did not receive a Senate floor vote before the July 4 recess deadline targeted by White House crypto adviser Patrick Witt. According to the Bitcoin Foundation (July 2, 2026; corroborated by Elliptic, Crypto.news, PYMNTS, and Yahoo Finance/BeInCrypto), bipartisan negotiations failed to secure the minimum 7 Democratic votes needed to clear the Senate&#x27;s 60-vote cloture threshold. Outstanding disputes included DeFi oversight provisions, stablecoin rewards provisions, AML reporting requirements, and Section 604 (Blockchain Regulatory Certainty Act). The bill remains on the Senate Legislative Calendar (General Orders, Calendar No. 423) and is not dead; a floor vote has been pushed to after the July 4 recess at earliest. Multiple trade outlets reported prediction market passage odds fell from approximately 74% approximately one month prior to approximately 48% as of the July 2 reporting date.
-
-Coverage: Bitcoin Foundation, July 2, 2026 (corroborated by Elliptic, Crypto.news, PYMNTS, Yahoo Finance/BeInCrypto) — https://bitcoinfoundation.org/news/regulation/clarity-act-blocked-before-july-4-senate-delay-sparks-uncertainty-what-happens-next/
-
-Relevant to: crypto exchanges, token platforms, stablecoin issuers, DeFi protocols, fintech and payments operators awaiting US market structure clarity
 
 For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
 
