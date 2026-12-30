@@ -8,6 +8,67 @@
   },
   "items": [
     {
+      "id": "2026-12-30-sdny-cmaa-v-cftc-stock-perpetuals-stay",
+      "date": "2026-12-30",
+      "published": "2026-12-30T11:20:00Z",
+      "issuing_body": "U.S. District Court for the Southern District of New York",
+      "title": "SDNY order grants interim relief staying the CFTC's November 3, 2026 approvals of single-stock perpetual futures at KalshiEX, Bitnomial and Coinbase Derivatives",
+      "facts": "On December 29, 2026, Judge Lorna G. Schofield of the U.S. District Court for the Southern District of New York filed an Opinion and Order, Document 110, in Capital Markets Alliance Association v. Commodity Futures Trading Commission, No. 1:26-cv-09608 (LGS). The order states that the decision grants the plaintiff's interim request to stay the CFTC's November 3, 2026 approvals of Stock Perpetuals pending a final decision by the court. Those approvals followed applications filed on September 18, 2026 by three designated contract markets, KalshiEX LLC, Bitnomial Exchange LLC and Coinbase Derivatives LLC, which were deemed approved after a 45-day review period. The defendants are the Commodity Futures Trading Commission and Chairman Michael S. Selig in his official capacity. The order states that the court finds it substantially likely that single-stock perpetual contracts are not security futures and are instead security-based swaps outside the Commission's jurisdiction, on the reasoning that they are not contracts of sale for future delivery because they carry no expiration or delivery obligation, and separately that the agency changed position without explanation. A temporary restraining order had been denied on November 3, 2026, and a preliminary-injunction hearing was held on December 1, 2026. The order runs to 30 pages; this entry reports its caption, procedural history and stated findings from pages 1 to 19, which were read directly. Its concluding ordered paragraphs were not retrieved and are not reported here.",
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf",
+      "source_label": "Opinion and Order, Document 110, Capital Markets Alliance Association v. CFTC, No. 1:26-cv-09608 (LGS) (S.D.N.Y. Dec. 29, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "crypto derivatives exchanges, designated contract markets, prediction-market platforms, brokers offering perpetual futures",
+      "tags": [
+        "crypto",
+        "derivatives",
+        "prediction-markets",
+        "litigation",
+        "cftc",
+        "sec"
+      ]
+    },
+    {
+      "id": "2026-12-30-mass-suffolk-kalshi-motion-to-dismiss-denied",
+      "date": "2026-12-30",
+      "published": "2026-12-30T11:20:00Z",
+      "issuing_body": "Massachusetts Superior Court, Suffolk County",
+      "title": "Massachusetts Suffolk Superior Court denies KalshiEX LLC's motion to dismiss the Attorney General's complaint; all eight counts proceed",
+      "facts": "Trade press reported on December 29, 2026 that Justice Christopher K. Barry-Smith of the Massachusetts Superior Court, Suffolk County, denied KalshiEX LLC's motion to dismiss the Commonwealth's complaint and allowed all eight counts brought by Attorney General Andrea Joy Campbell to proceed. The reports state that the order is dated December 22, 2026 and became publicly available on December 29, 2026. The counts, as reported, include offering sports wagering without a license, soliciting and accepting payment for a chance to win a prize contrary to state consumer-protection regulations, offering and advertising sports contracts to underage consumers and to persons on the self-exclusion list, failing to implement required responsible-gambling measures, offering prohibited markets on Massachusetts collegiate sports, and two marketing counts. The Attorney General filed the underlying suit in Suffolk Superior Court on September 12, 2025. Reports further state that on December 14, 2026 the Massachusetts Supreme Judicial Court affirmed the lower court's preliminary injunction. The court's order itself was not retrieved for this entry: a copy published online by a trade outlet returned no machine-readable text, and the Attorney General's newsroom could not be reached. The facts above rest on four independent reports, which agree on the court, the judge, the order date and the disposition.",
+      "source_url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+      "source_label": "The Block (Dec. 29, 2026), reporting the Suffolk Superior Court order of Dec. 22, 2026; order not retrieved",
+      "source_type": "coverage_reporting_filing",
+      "primary_source_status": "cited_by_coverage_not_retrieved",
+      "relevant_to": "prediction-market platforms, sports-wagering operators, consumer-marketing and responsible-gambling compliance teams",
+      "tags": [
+        "gaming",
+        "prediction-markets",
+        "state-ag",
+        "massachusetts",
+        "consumer-protection"
+      ]
+    },
+    {
+      "id": "2026-12-30-treasury-digital-assets-firms-intake-form-pra-extension",
+      "date": "2026-12-30",
+      "published": "2026-12-30T11:20:00Z",
+      "issuing_body": "U.S. Department of the Treasury, Departmental Offices",
+      "title": "Treasury seeks OMB clearance to extend the Digital Assets Criteria Form, the intake form for digital-asset firms seeking non-public cyber threat information; comments due January 28, 2027",
+      "facts": "A Treasury Departmental Offices notice published at 91 FR 87442 on December 29, 2026, FR Doc. 2026-26491, submits three information collections to the Office of Management and Budget for review. One is the Information-Sharing Initiative: Digital Assets Criteria Form, OMB Control Number 1505-0286, whose form is titled Intake Form for Digital Assets Firms and which is submitted as an extension without change. The notice states that Treasury uses the form to assess whether digital asset firms qualify for access to non-public cyber threat information, refers to digital asset activities, cites 6 U.S.C. 665d and Treasury's role as Sector Risk Management Agency for the Financial Services Sector, and reports 100 respondents and 300 total annual burden hours. The notice states that comments should be received on or before January 28, 2027. The other two collections in the same notice are OMB Control Number 1505-0230, notice to account holder for garnishment of accounts containing Federal benefit payments, and OMB Control Number 1505-0285, the Trump Accounts qualified class contribution application. The notice is signed by Juliana L. Pearson, Treasury PRA Clearance Officer.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26491/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple",
+      "source_label": "Federal Register, 91 FR 87442 (Dec. 29, 2026), FR Doc. 2026-26491",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "digital-asset firms, crypto exchanges and custodians, financial-sector cybersecurity and government-affairs teams",
+      "tags": [
+        "crypto",
+        "digital-assets",
+        "treasury",
+        "cybersecurity",
+        "comment-deadline"
+      ]
+    },
+    {
       "id": "2026-12-29-treasury-genius-act-state-regime-final-rule",
       "date": "2026-12-29",
       "published": "2026-12-29T13:45:00Z",

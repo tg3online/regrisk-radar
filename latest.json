@@ -1,8 +1,69 @@
 {
-  "generated": "2026-12-29T22:52:02Z",
+  "generated": "2026-12-30T10:51:04Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 543,
+  "count": 546,
   "items": [
+    {
+      "id": "2026-12-30-sdny-cmaa-v-cftc-stock-perpetuals-stay",
+      "date": "2026-12-30",
+      "published": "2026-12-30T11:20:00Z",
+      "title": "SDNY order grants interim relief staying the CFTC's November 3, 2026 approvals of single-stock perpetual futures at KalshiEX, Bitnomial and Coinbase Derivatives",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-30-sdny-cmaa-v-cftc-stock-perpetuals-stay",
+      "issuing_body": "U.S. District Court for the Southern District of New York",
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf",
+      "source_label": "Opinion and Order, Document 110, Capital Markets Alliance Association v. CFTC, No. 1:26-cv-09608 (LGS) (S.D.N.Y. Dec. 29, 2026)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "crypto derivatives exchanges, designated contract markets, prediction-market platforms, brokers offering perpetual futures",
+      "tags": [
+        "crypto",
+        "derivatives",
+        "prediction-markets",
+        "litigation",
+        "cftc",
+        "sec"
+      ]
+    },
+    {
+      "id": "2026-12-30-mass-suffolk-kalshi-motion-to-dismiss-denied",
+      "date": "2026-12-30",
+      "published": "2026-12-30T11:20:00Z",
+      "title": "Massachusetts Suffolk Superior Court denies KalshiEX LLC's motion to dismiss the Attorney General's complaint; all eight counts proceed",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-30-mass-suffolk-kalshi-motion-to-dismiss-denied",
+      "issuing_body": "Massachusetts Superior Court, Suffolk County",
+      "source_url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+      "source_label": "The Block (Dec. 29, 2026), reporting the Suffolk Superior Court order of Dec. 22, 2026; order not retrieved",
+      "source_type": "coverage_reporting_filing",
+      "primary_source_status": "cited_by_coverage_not_retrieved",
+      "relevant_to": "prediction-market platforms, sports-wagering operators, consumer-marketing and responsible-gambling compliance teams",
+      "tags": [
+        "gaming",
+        "prediction-markets",
+        "state-ag",
+        "massachusetts",
+        "consumer-protection"
+      ]
+    },
+    {
+      "id": "2026-12-30-treasury-digital-assets-firms-intake-form-pra-extension",
+      "date": "2026-12-30",
+      "published": "2026-12-30T11:20:00Z",
+      "title": "Treasury seeks OMB clearance to extend the Digital Assets Criteria Form, the intake form for digital-asset firms seeking non-public cyber threat information; comments due January 28, 2027",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-30-treasury-digital-assets-firms-intake-form-pra-extension",
+      "issuing_body": "U.S. Department of the Treasury, Departmental Offices",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26491/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple",
+      "source_label": "Federal Register, 91 FR 87442 (Dec. 29, 2026), FR Doc. 2026-26491",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "digital-asset firms, crypto exchanges and custodians, financial-sector cybersecurity and government-affairs teams",
+      "tags": [
+        "crypto",
+        "digital-assets",
+        "treasury",
+        "cybersecurity",
+        "comment-deadline"
+      ]
+    },
     {
       "id": "2026-12-29-treasury-genius-act-state-regime-final-rule",
       "date": "2026-12-29",
