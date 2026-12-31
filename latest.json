@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-30T22:50:55Z",
+  "generated": "2026-12-31T22:51:39Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 548,
+  "count": 550,
   "items": [
     {
       "id": "2026-12-30-sdny-cmaa-v-cftc-stock-perpetuals-stay",
@@ -127,6 +127,50 @@
         "supreme-court",
         "kalshi",
         "nevada"
+      ]
+    },
+    {
+      "id": "2026-12-31-s4035-death-bets-act-signed",
+      "date": "2026-12-31",
+      "published": "2026-12-30T00:00:00Z",
+      "title": "White House statement lists S. 4035, the \"DEATH BETS Act\", among 65 congressional bills signed into law",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-31-s4035-death-bets-act-signed",
+      "issuing_body": "The White House",
+      "source_url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+      "source_label": "\"President Trump Signed 65 Congressional Bills Into Law\", The White House, Briefings and Statements, dated December 30, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "prediction-market platforms, event-contract exchanges, designated contract markets, sportsbooks",
+      "tags": [
+        "gaming",
+        "crypto",
+        "prediction-markets",
+        "event-contracts",
+        "commodity-exchange-act",
+        "legislation"
+      ]
+    },
+    {
+      "id": "2026-12-31-eo-somalia-payment-transfer-prohibition",
+      "date": "2026-12-31",
+      "published": "2026-12-30T00:00:00Z",
+      "title": "Executive Order dated December 30, 2026 prohibits any payment or transfer of funds to Somalia from or through the United States",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2026-12-31-eo-somalia-payment-transfer-prohibition",
+      "issuing_body": "The White House",
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+      "source_label": "Executive Order, \"Addressing Threats to the United States Posed by the Situation in Somalia\", The White House, dated December 30, 2026",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "money transmitters, remittance providers, banks, payment processors",
+      "tags": [
+        "payments",
+        "fintech",
+        "money-transmission",
+        "remittances",
+        "sanctions",
+        "ieepa",
+        "executive-order",
+        "somalia"
       ]
     },
     {
