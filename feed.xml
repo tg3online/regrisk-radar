@@ -5,8 +5,40 @@
     <link>https://tg3online.github.io/regrisk-radar/</link>
     <description>Daily facts-only regulatory radar — crypto, gaming, payments &amp; fintech. Verified against primary sources.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:51:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:49:08 +0000</lastBuildDate>
     <atom:link href="https://tg3online.github.io/regrisk-radar/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Coinbase Derivatives certifies to the CFTC that 58 listed perpetual-style stock and ETF contracts will carry an expiration date of the third Friday of December 2036, effective January 1, 2027</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2027-01-01-coinbase-derivatives-cftc-perpetual-expiration-2036</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2027-01-01-coinbase-derivatives-cftc-perpetual-expiration-2036</guid>
+      <pubDate>Fri, 01 Jan 2027 22:55:00 +0000</pubDate>
+      <category>Coinbase Derivatives Exchange, LLC (filer); Commodity Futures Trading Commission (recipient)</category>
+      <description>Coinbase Derivatives Submission #2026-140, dated December 31, 2026, was sent via CFTC Portal to the Commission&#x27;s Office of the Secretariat as a &quot;CFTC Regulation 41.24(a) Certification. Security Futures Product Rule Submission: Amendments to Contract Terms and Conditions Under CDE Rule 1210(e).&quot; The submission states that the amendments &quot;will become effective on January 1, 2027,&quot; described in the letter as the day following the Commission&#x27;s receipt of the submission. The amendments revise each listed contract&#x27;s Product Appendix to designate it a Perpetual-Style Contract and to &quot;designate an Expiration Date of the third Friday of December 2036,&quot; or the preceding day the Primary Listing Exchange is open, with trading terminating at 3:00 p.m. ET on the trading day immediately preceding the Expiration Date. Appendix D lists 58 contracts, numbered 1 to 58, including ETF Share Perpetual Futures on the Invesco QQQ Trust (No. 56) and the SPDR S&amp;P 500 ETF (No. 57). Appendix C states that there is no scheduled last trading day for the perpetual contracts, and the filing also corrects a rule cross-reference for contract No. 58. The submission is signed by Jane Downey, Chief Regulatory Officer, and certifies that notice and a copy were posted on the exchange&#x27;s website.
+
+Primary source: Coinbase Derivatives Submission #2026-140, CFTC Regulation 41.24(a) certification, Dec. 31, 2026 (filing PDF, filer-hosted copy; retrieved) — https://assets.ctfassets.net/k3n74unfin40/2sNKhLf3TaCXJudzesqJ7V/adc496a5372d8324e522b751389b54cb/2026-140_CDE_41.24_a__Amendments_to_Contract_Terms_and_Conditions_Under_CDE_Rule_1210_e_.pdf
+
+Relevant to: crypto derivatives exchanges, designated contract markets, security futures intermediaries, brokers offering perpetual stock and ETF futures
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
+    <item>
+      <title>CFPB announces that Brian Johnson has been sworn in as Director of the Consumer Financial Protection Bureau</title>
+      <link>https://tg3online.github.io/regrisk-radar/#2027-01-01-cfpb-brian-johnson-sworn-in-director</link>
+      <guid isPermaLink="false">https://tg3online.github.io/regrisk-radar/#2027-01-01-cfpb-brian-johnson-sworn-in-director</guid>
+      <pubDate>Fri, 01 Jan 2027 22:55:00 +0000</pubDate>
+      <category>Consumer Financial Protection Bureau</category>
+      <description>A Consumer Financial Protection Bureau newsroom release dated December 31, 2026 and titled &quot;Brian Johnson Sworn in as CFPB Director&quot; states that Brian Johnson was sworn in as Director of the Bureau, appointed by President Trump. The release states that he previously served as CFPB Deputy Director during the first Trump administration and that he came to the Bureau from Capital One. It quotes Johnson: &quot;Under my watch, the CFPB will encourage economic growth by reducing unnecessary regulatory burdens.&quot;
+
+Primary source: CFPB newsroom release, &quot;Brian Johnson Sworn in as CFPB Director,&quot; Dec. 31, 2026 (retrieved) — https://www.consumerfinance.gov/about-us/newsroom/brian-johnson-sworn-in-as-cfpb-director/
+
+Relevant to: consumer-finance and payments firms, BNPL providers, open-banking and section 1033 participants, earned-wage-access providers
+
+For operator-impact analysis and watchlist implications, join RegRisk Radar. https://regriskradar.beehiiv.com/
+
+RegRisk Radar is regulatory-risk intelligence provided for general informational purposes only. It is not legal advice and does not create an attorney-client relationship; it is not investment, tax, or financial advice. Regulatory matters are fact-specific and change quickly — consult qualified counsel about your situation. Primary sources are linked; verify before acting.</description>
+    </item>
     <item>
       <title>SDNY order grants interim relief staying the CFTC&#x27;s November 3, 2026 approvals of single-stock perpetual futures at KalshiEX, Bitnomial and Coinbase Derivatives</title>
       <link>https://tg3online.github.io/regrisk-radar/#2026-12-30-sdny-cmaa-v-cftc-stock-perpetuals-stay</link>

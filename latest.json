@@ -1,8 +1,48 @@
 {
-  "generated": "2026-12-31T22:51:39Z",
+  "generated": "2027-01-01T22:49:08Z",
   "site": "https://tg3online.github.io/regrisk-radar/",
-  "count": 550,
+  "count": 552,
   "items": [
+    {
+      "id": "2027-01-01-coinbase-derivatives-cftc-perpetual-expiration-2036",
+      "date": "2027-01-01",
+      "published": "2027-01-01T22:55:00Z",
+      "title": "Coinbase Derivatives certifies to the CFTC that 58 listed perpetual-style stock and ETF contracts will carry an expiration date of the third Friday of December 2036, effective January 1, 2027",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2027-01-01-coinbase-derivatives-cftc-perpetual-expiration-2036",
+      "issuing_body": "Coinbase Derivatives Exchange, LLC (filer); Commodity Futures Trading Commission (recipient)",
+      "source_url": "https://assets.ctfassets.net/k3n74unfin40/2sNKhLf3TaCXJudzesqJ7V/adc496a5372d8324e522b751389b54cb/2026-140_CDE_41.24_a__Amendments_to_Contract_Terms_and_Conditions_Under_CDE_Rule_1210_e_.pdf",
+      "source_label": "Coinbase Derivatives Submission #2026-140, CFTC Regulation 41.24(a) certification, Dec. 31, 2026 (filing PDF, filer-hosted copy; retrieved)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "crypto derivatives exchanges, designated contract markets, security futures intermediaries, brokers offering perpetual stock and ETF futures",
+      "tags": [
+        "crypto",
+        "derivatives",
+        "perpetual-futures",
+        "security-futures",
+        "cftc",
+        "self-certification"
+      ]
+    },
+    {
+      "id": "2027-01-01-cfpb-brian-johnson-sworn-in-director",
+      "date": "2027-01-01",
+      "published": "2027-01-01T22:55:00Z",
+      "title": "CFPB announces that Brian Johnson has been sworn in as Director of the Consumer Financial Protection Bureau",
+      "permalink": "https://tg3online.github.io/regrisk-radar/#2027-01-01-cfpb-brian-johnson-sworn-in-director",
+      "issuing_body": "Consumer Financial Protection Bureau",
+      "source_url": "https://www.consumerfinance.gov/about-us/newsroom/brian-johnson-sworn-in-as-cfpb-director/",
+      "source_label": "CFPB newsroom release, \"Brian Johnson Sworn in as CFPB Director,\" Dec. 31, 2026 (retrieved)",
+      "source_type": "primary_source",
+      "primary_source_status": "retrieved",
+      "relevant_to": "consumer-finance and payments firms, BNPL providers, open-banking and section 1033 participants, earned-wage-access providers",
+      "tags": [
+        "fintech",
+        "payments",
+        "cfpb",
+        "agency-leadership"
+      ]
+    },
     {
       "id": "2026-12-30-sdny-cmaa-v-cftc-stock-perpetuals-stay",
       "date": "2026-12-30",
